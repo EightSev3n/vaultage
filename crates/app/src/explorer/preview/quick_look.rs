@@ -46,7 +46,7 @@ impl PreviewPane {
         cx: &mut Context<Self>,
     ) -> Option<AnyElement> {
         let leaving = match &self.props.look_leaving {
-            _ if self.props.look_open => None,
+            _ if self.props.look_open && !self.props.showcase => None,
             Some(id) => Some(id.clone()),
             None => return None,
         };
@@ -538,6 +538,14 @@ impl PreviewPane {
                             .mx(theme::s_4())
                             .bg(theme::line()),
                     )
+                    .child(super::super::view::buttons::ghost_button_keyed(
+                        "quick-look-showcase",
+                        crate::assets::Icon::Fullscreen,
+                        true,
+                        format!("{} (F)", t!("preview.showcase")),
+                        "F",
+                        cx.listener(|_, _: &ClickEvent, _, cx| cx.emit(PreviewEvent::Showcase)),
+                    ))
                     .child(super::super::view::buttons::ghost_button_keyed(
                         "quick-look-close",
                         crate::assets::Icon::Close,

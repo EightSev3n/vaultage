@@ -207,6 +207,9 @@ impl Explorer {
             self.render_context_menu(cx),
             self.preview
                 .update(cx, |p, cx| p.render_quick_look(window, cx)),
+            // The showcase takes the whole window in place of the card (F in Quick Look).
+            self.preview
+                .update(cx, |p, cx| p.render_showcase(window, cx)),
             self.render_confirm(window, cx),
             self.render_conflicts(window, cx),
         ]

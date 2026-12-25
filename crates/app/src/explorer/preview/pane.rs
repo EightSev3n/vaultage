@@ -47,6 +47,8 @@ use crate::theme;
 pub(crate) struct PreviewProps {
     /// Quick Look is open.
     pub(crate) look_open: bool,
+    /// Quick Look is showing the showcase: the whole window, not the card.
+    pub(crate) showcase: bool,
     /// Quick Look was dismissed and fades out: the animation id of its ghost.
     pub(crate) look_leaving: Option<gpui::ElementId>,
     /// The window's size and scale factor.
@@ -134,6 +136,8 @@ pub(crate) enum PreviewEvent {
     Step { forward: bool },
     /// Quick Look's Close, or a click on the veil around it.
     CloseLook,
+    /// Quick Look's showcase button: the card at full window, or back to the card.
+    Showcase,
     /// A press on the boundary under the preview's frame, which goes no further: what a press
     /// anywhere in the preview does (it leaves the path and filter boxes, and in split view the
     /// side becomes the active one).

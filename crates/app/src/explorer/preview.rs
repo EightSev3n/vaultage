@@ -76,6 +76,7 @@ mod pane;
 mod pdf_pane;
 mod quick_look;
 mod select;
+mod showcase;
 mod text;
 mod video;
 mod zoom;
@@ -392,6 +393,8 @@ pub(crate) fn saved_since(shown: &Entry, now: &Entry) -> Saved {
 pub(crate) struct QuickLook {
     /// Quick Look is open.
     pub(crate) open: bool,
+    /// Quick Look is showing the showcase: the whole window, not the card.
+    pub(crate) showcase: bool,
     /// Quick Look was just dismissed and is fading out (see `motion::Leaving`).
     pub(crate) closing: Option<crate::motion::Leaving<()>>,
 }
@@ -477,6 +480,7 @@ impl Explorer {
     fn preview_props(&self) -> PreviewProps {
         PreviewProps {
             look_open: self.quick_look.open,
+            showcase: self.quick_look.showcase,
             look_leaving: self
                 .quick_look
                 .closing
@@ -626,6 +630,7 @@ impl Explorer {
             }
             PreviewEvent::Step { forward } => self.look_step(*forward, cx),
             PreviewEvent::CloseLook => self.close_quick_look(cx),
+            PreviewEvent::Showcase => self.toggle_showcase(cx),
             PreviewEvent::Pressed => self.pressed_preview(window, cx),
             PreviewEvent::SplitMoved => Self::save_preview_split(cx),
             PreviewEvent::TextMenu { position } => {
@@ -894,6 +899,8 @@ impl Explorer {
         if self.quick_look.open {
             self.quick_look.closing = None;
         } else {
+            // Closing the card or the showcase always starts from the card next time.
+            self.quick_look.showcase = false;
             crate::motion::Leaving::start(self, (), |this| &mut this.quick_look.closing, cx);
             if self.quick_look.closing.is_some() {
                 cx.spawn(async move |this, cx| {
@@ -911,6 +918,30 @@ impl Explorer {
                 self.after_quick_look(cx);
             }
         }
+        self.push_preview_props(cx);
+        cx.notify();
+    }
+
+    /// F in Quick Look: the card takes the whole window as the showcase, and F again brings the
+    /// card back. Anywhere but in Quick Look the key passes on.
+    pub(super) fn toggle_showcase(&mut self, cx: &mut Context<Self>) {
+        if !self.quick_look.open {
+            cx.propagate();
+            return;
+        }
+        self.quick_look.showcase = !self.quick_look.showcase;
+        self.push_preview_props(cx);
+        cx.notify();
+    }
+
+    /// F in Quick Look's card: the showcase, or back from it. A video playing in the card keeps
+    /// F for its own fullscreen; anywhere else the key goes on to the list.
+    pub(super) fn showcase_key(&mut self, cx: &mut Context<Self>) {
+        if !self.quick_look.open || self.preview.read(cx).video_fullscreen() {
+            cx.propagate();
+            return;
+        }
+        self.quick_look.showcase = !self.quick_look.showcase;
         self.push_preview_props(cx);
         cx.notify();
     }

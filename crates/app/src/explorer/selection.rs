@@ -656,6 +656,11 @@ impl Explorer {
         if self.video_leave_fullscreen(cx) {
             return;
         }
+        // The showcase comes back to the card before Quick Look closes.
+        if self.quick_look.open && self.quick_look.showcase {
+            self.toggle_showcase(cx);
+            return;
+        }
         if self.quick_look.open {
             self.toggle_quick_look(cx);
             return;
@@ -1354,6 +1359,13 @@ impl Explorer {
         if (text.eq_ignore_ascii_case("k") && self.video_toggle_play(cx))
             || (text.eq_ignore_ascii_case("f") && self.video_toggle_fullscreen(cx))
         {
+            cx.stop_propagation();
+            return;
+        }
+        // F while Quick Look shows anything else: the showcase, the card taken to the whole
+        // window, and back.
+        if text.eq_ignore_ascii_case("f") && self.quick_look.open {
+            self.showcase_key(cx);
             cx.stop_propagation();
             return;
         }
