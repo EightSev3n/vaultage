@@ -528,6 +528,12 @@ pub(crate) static COMMANDS: &[Command] = &[
         ["ctrl-shift-9"],
         crate::explorer::ViewPhotos
     ),
+    command!(
+        "view_constellation",
+        EXPLORER,
+        ["ctrl-shift-8"],
+        crate::explorer::ViewConstellation
+    ),
     command!("toggle_tree", EXPLORER, [], crate::explorer::ToggleTree),
     command!("select_all", LIST, ["ctrl-a"], crate::explorer::SelectAll),
     // Ctrl+numpad plus, as in Explorer: every Details column to fit its content.

@@ -1538,6 +1538,10 @@ view.photos:
   uk: Фотографії
   sk: Fotografie
   cs: Fotografie
+view.constellation:
+  en: "Constellation"
+view.constellation_count:
+  en: "%{count} items"
 view.photo_size:
   en: "Picture size"
   zh-TW: "相片大小"

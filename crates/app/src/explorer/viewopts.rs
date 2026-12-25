@@ -27,7 +27,9 @@ use gpui::{
 use rust_i18n::t;
 
 use super::toolbar::{Choice, Mark, ToolbarStop as _, ViewSwitch};
-use super::{Explorer, IconSize, ViewColumns, ViewDetails, ViewList, ViewMode, ViewPhotos};
+use super::{
+    Explorer, IconSize, ViewColumns, ViewConstellation, ViewDetails, ViewList, ViewMode, ViewPhotos,
+};
 use crate::a11y::A11yExt as _;
 use crate::assets::Icon;
 use crate::settings::{Density, Settings};
@@ -40,12 +42,13 @@ fn panel_w() -> gpui::Pixels {
 }
 
 /// The layouts, in the order the flyout and the view switcher show them.
-const LAYOUTS: [ViewMode; 5] = [
+const LAYOUTS: [ViewMode; 6] = [
     ViewMode::Details,
     ViewMode::List,
     ViewMode::Icons,
     ViewMode::Columns,
     ViewMode::Photos,
+    ViewMode::Constellation,
 ];
 
 /// Height of a segment in the view switcher (shared with its other segments).
@@ -106,11 +109,14 @@ impl Explorer {
             ViewMode::Details | ViewMode::List if !self.pane.split => {
                 choices.extend(DENSITIES.map(Choice::Density));
             }
-            ViewMode::Details | ViewMode::List | ViewMode::Columns => {}
+            ViewMode::Details | ViewMode::List | ViewMode::Columns | ViewMode::Constellation => {}
         }
         // The photo wall has its timeline instead of groups; the List view runs through the
         // list's order, without groups.
-        if !matches!(mode, ViewMode::Columns | ViewMode::Photos | ViewMode::List) {
+        if !matches!(
+            mode,
+            ViewMode::Columns | ViewMode::Photos | ViewMode::List | ViewMode::Constellation
+        ) {
             choices.push(Choice::Switch(ViewSwitch::GroupRows));
         }
         if mode == ViewMode::Details {
@@ -307,6 +313,15 @@ impl Explorer {
                 cx.listener(|this, _: &ClickEvent, _, cx| this.show_icons(cx)),
             ))
             .child(layout_tile(
+                "vo-constellation",
+                (ViewMode::Constellation, mode),
+                t!("view.constellation"),
+                mark(Choice::Layout(ViewMode::Constellation)),
+                cx.listener(|this, _: &ClickEvent, w, cx| {
+                    this.view_constellation(&ViewConstellation, w, cx)
+                }),
+            ))
+            .child(layout_tile(
                 "vo-columns",
                 (ViewMode::Columns, mode),
                 t!("settings.view_columns"),
@@ -461,6 +476,7 @@ const fn view_icon(mode: ViewMode) -> Icon {
         ViewMode::Columns => Icon::ViewColumns,
         ViewMode::Photos => Icon::ViewPhotos,
         ViewMode::List => Icon::ViewFlow,
+        ViewMode::Constellation => Icon::ViewGrid,
     }
 }
 

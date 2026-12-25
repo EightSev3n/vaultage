@@ -289,6 +289,8 @@ actions!(
         ViewPhotos,
         /// List (Ctrl+Shift+5, as in File Explorer, #364).
         ViewList,
+        /// The constellation: the folder as a field of bars in perspective (Ctrl+Shift+8).
+        ViewConstellation,
         /// Details view: folders expand in the list (setting, also in the view options flyout).
         ToggleTree,
         CopyToPeer,
@@ -406,6 +408,7 @@ pub(crate) fn bind_keys(cx: &mut App) {
         ("ctrl-shift-4", Box::new(ViewIconsSmall)),
         ("ctrl-shift-5", Box::new(ViewList)),
         ("ctrl-shift-9", Box::new(ViewPhotos)),
+        ("ctrl-shift-8", Box::new(ViewConstellation)),
     ]
     .into_iter()
     .filter_map(|(keys, action)| {
@@ -757,6 +760,8 @@ pub(crate) enum ViewMode {
     /// List (#364): small icons and names running down a column and on into the next, the list
     /// scrolling sideways, as File Explorer's List.
     List,
+    /// Constellation: the folder as a field of bars on a diamond lattice, drawn in perspective.
+    Constellation,
 }
 
 /// Events handled by the tab strip (`Workspace`).
@@ -1207,6 +1212,8 @@ pub(crate) struct Explorer {
     pub(crate) icons: icons::IconZoom,
     /// The photo wall: its layout, the pictures' headers and its timeline (`photos.rs`).
     photos: photos::PhotoWall,
+    /// The constellation's view: where the field is turned, what is under the pointer.
+    constellation: view::Constellation,
     /// The List view: its geometry as last laid out and its column width (`flow.rs`).
     list_flow: flow::FlowState,
     /// The view options flyout (`viewopts.rs` keeps it).
@@ -1680,6 +1687,7 @@ impl Explorer {
             },
             icons: icons::IconZoom::at(defaults.2),
             photos: photos::PhotoWall::default(),
+            constellation: view::Constellation::default(),
             list_flow: flow::FlowState::default(),
             view_options: viewopts::ViewOptions::new(),
             sort_options: sortopts::SortOptions::new(),

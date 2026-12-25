@@ -545,6 +545,12 @@ impl Explorer {
                     C::ViewPhotos,
                     mode == ViewMode::Photos,
                 ),
+                checked_item(
+                    lab("view_constellation", t!("view.constellation")),
+                    None,
+                    C::ViewConstellation,
+                    mode == ViewMode::Constellation,
+                ),
             ],
             shell: false,
             lazy: None,
@@ -1366,6 +1372,7 @@ const fn command_pref(command: MenuCommand) -> Option<&'static str> {
         | C::ViewIcons
         | C::ViewColumns
         | C::ViewPhotos
+        | C::ViewConstellation
         | C::SortBy(_)
         | C::SortDirection(_)
         | C::FolderOrder(_)

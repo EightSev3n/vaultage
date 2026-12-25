@@ -48,6 +48,7 @@ impl DefaultView {
             ViewMode::Icons => Self::Icons,
             ViewMode::Columns => Self::Columns,
             ViewMode::Photos => Self::Photos,
+            ViewMode::Constellation => Self::Photos,
         }
     }
 

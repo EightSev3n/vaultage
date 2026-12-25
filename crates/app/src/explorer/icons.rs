@@ -331,7 +331,7 @@ pub(crate) fn zoom(view: ViewMode, size: IconSize, steps: i32, list: bool) -> Op
         ViewMode::Details => ZoomTarget::Details,
         ViewMode::List => ZoomTarget::List,
         ViewMode::Icons => ZoomTarget::Icons(size),
-        ViewMode::Columns => return None,
+        ViewMode::Columns | ViewMode::Constellation => return None,
         // The photo wall zooms within itself, from the smallest size to the largest.
         ViewMode::Photos => {
             let mut at = size;

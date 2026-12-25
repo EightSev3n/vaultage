@@ -252,6 +252,8 @@ pub(crate) enum MenuCommand {
     ViewColumns,
     /// The photo wall (#289).
     ViewPhotos,
+    /// The constellation: the folder as a field of bars.
+    ViewConstellation,
     /// Background menu "Sort by": sort by this column, as the Sort button's flyout does.
     SortBy(arke_core::SortColumn),
     /// Background menu "Sort by": ascending (`true`) or descending.
@@ -403,6 +405,7 @@ pub(crate) const fn glyph_for(command: MenuCommand) -> Option<Icon> {
         C::ViewIcons => Icon::ViewGrid,
         C::ViewColumns => Icon::ViewColumns,
         C::ViewPhotos => Icon::ViewPhotos,
+        C::ViewConstellation => Icon::ViewGrid,
         C::RevealInExplorer => Icon::Explorer,
         C::TogglePin => Icon::Pin,
         C::NewTextFile | C::NewFileIn => Icon::Plus,
@@ -469,6 +472,7 @@ pub(crate) const fn command_id(command: MenuCommand) -> Option<&'static str> {
         C::ViewDetails => "view_details",
         C::ViewList => "view_list",
         C::ViewPhotos => "view_photos",
+        C::ViewConstellation => "view_constellation",
         C::ToggleSync => "toggle_sync_browsing",
         C::ToggleCompare => "compare_folders",
         C::Paste => "paste",

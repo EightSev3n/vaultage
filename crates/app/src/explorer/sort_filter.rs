@@ -73,7 +73,7 @@ pub(super) fn grouped_sort(
     if !grouping.on
         || matches!(
             view_mode,
-            ViewMode::Columns | ViewMode::Photos | ViewMode::List
+            ViewMode::Columns | ViewMode::Photos | ViewMode::List | ViewMode::Constellation
         )
     {
         return sort;

@@ -1904,6 +1904,7 @@ impl Explorer {
                     Some(super::super::facts::empty_hint(cx)),
                 ),
                 Some(_) if view_len == Some(0) => message(t!("info.loading").to_string().into()),
+                Some(_) if self.view_mode == ViewMode::Constellation => self.constellation_view(cx),
                 Some(_) if self.view_mode == ViewMode::Photos => {
                     let wall = self.photos_list(focused, cx);
                     self.with_similar_below(wall, focused, cx)
