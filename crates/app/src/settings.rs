@@ -1587,7 +1587,7 @@ impl Default for Settings {
             sort_by: SortBy::default(),
             sort_descending: false,
             folders: FolderOrder::default(),
-            default_view: ViewMode::default(),
+            default_view: ViewMode::Constellation,
             default_icon_size: IconSize::default(),
             remember_folder_views: true,
             keep_running: true,

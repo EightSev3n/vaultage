@@ -749,7 +749,6 @@ pub(crate) enum TypingIn {
 #[serde(rename_all = "snake_case")]
 pub(crate) enum ViewMode {
     /// Details: one row per item.
-    #[default]
     Details,
     /// Large icons: grid with thumbnails for images.
     Icons,
@@ -761,6 +760,7 @@ pub(crate) enum ViewMode {
     /// scrolling sideways, as File Explorer's List.
     List,
     /// Constellation: the folder as a field of bars on a diamond lattice, drawn in perspective.
+    #[default]
     Constellation,
 }
 

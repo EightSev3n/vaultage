@@ -37,6 +37,8 @@ pub(in crate::workspace) enum DefaultView {
     Columns,
     /// The photo wall (#289), its pictures at twice the icon size's width.
     Photos,
+    /// The constellation: the folder as a field of bars.
+    Constellation,
 }
 
 impl DefaultView {
@@ -48,7 +50,7 @@ impl DefaultView {
             ViewMode::Icons => Self::Icons,
             ViewMode::Columns => Self::Columns,
             ViewMode::Photos => Self::Photos,
-            ViewMode::Constellation => Self::Photos,
+            ViewMode::Constellation => Self::Constellation,
         }
     }
 
@@ -60,6 +62,7 @@ impl DefaultView {
             Self::Icons => ViewMode::Icons,
             Self::Columns => ViewMode::Columns,
             Self::Photos => ViewMode::Photos,
+            Self::Constellation => ViewMode::Constellation,
         };
     }
 
@@ -70,13 +73,14 @@ impl DefaultView {
 }
 
 /// The views a folder can open in.
-pub(super) fn default_view_options() -> [(DefaultView, Cow<'static, str>); 5] {
+pub(super) fn default_view_options() -> [(DefaultView, Cow<'static, str>); 6] {
     [
         (DefaultView::Details, t!("settings.view_details")),
         (DefaultView::List, t!("view.list")),
         (DefaultView::Icons, t!("view.icons")),
         (DefaultView::Columns, t!("settings.view_columns")),
         (DefaultView::Photos, t!("settings.view_photos")),
+        (DefaultView::Constellation, t!("view.constellation")),
     ]
 }
 
