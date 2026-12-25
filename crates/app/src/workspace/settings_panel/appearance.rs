@@ -65,11 +65,12 @@ pub(super) fn theme(p: &Page<'_>, _: &mut Context<SettingsPanel>) -> AnyElement 
 }
 
 /// The dark themes: near-black, the gray of Arke 0.4, and pure black.
-pub(super) fn dark_style_options() -> [(DarkShade, Cow<'static, str>); 3] {
+pub(super) fn dark_style_options() -> [(DarkShade, Cow<'static, str>); 4] {
     [
         (DarkShade::Black, t!("settings.theme_dark")),
         (DarkShade::Gray, t!("settings.theme_gray")),
         (DarkShade::Pure, t!("settings.theme_pure_black")),
+        (DarkShade::Console, t!("settings.theme_console")),
     ]
 }
 

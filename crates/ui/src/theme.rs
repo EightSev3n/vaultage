@@ -982,6 +982,36 @@ pub(crate) const GRAY: Palette = Palette {
 /// Dark, pure black (#2402): the window is #000000 throughout, which an OLED panel shows by
 /// turning its pixels off. Menus, dialogs and the like stay a step above it, and lines, washes
 /// and the selection are stronger, as black gives them less to stand on.
+/// Dark, console: TMOG's phosphor console. A blue-black ground, a steel-blue ink and a cyan
+/// signal, with the file-kind colors left to the constellation's palette.
+pub(crate) const CONSOLE: Palette = Palette {
+    ground: hex(0x070b0f),
+    surface: hex(0x0e151c),
+    overlay: hex(0x111a22),
+    ink: hex(0xedf5fa),
+    signal: hex(0x16c5ff),
+    danger: hex(0xff4f55),
+    danger_surface: hex(0x2a1418),
+    synced: hex(0x45ed73),
+    diff_unique: hex(0x16c5ff),
+    diff_changed: hex(0xffe016),
+    on_signal: hex(0x04121a),
+    veil: hex(0x000000),
+    frame_tint: 0.,
+    a_muted: 0.66,
+    a_subtle: 0.50,
+    a_disabled: 0.30,
+    a_line: 0.16,
+    a_line_strong: 0.26,
+    a_wash: 0.05,
+    a_wash_strong: 0.09,
+    a_signal_wash: 0.16,
+    a_selected: 0.22,
+    a_fill_disabled: 0.10,
+    kind_l: 0.74,
+    kind_c: 0.14,
+};
+
 pub(crate) const PURE: Palette = Palette {
     ground: hex(0x000000),
     surface: hex(0x000000),
@@ -1008,6 +1038,8 @@ pub enum DarkStyle {
     /// #000000 ([`PURE`]). Nothing may lighten it, so while it shows there is no material and no
     /// background tint, and the frame is the paper's color.
     Pure,
+    /// The phosphor console ([`CONSOLE`]): a blue-black ground with a cyan signal.
+    Console,
 }
 
 impl DarkStyle {
@@ -1016,6 +1048,7 @@ impl DarkStyle {
             Self::Black => &DARK,
             Self::Gray => &GRAY,
             Self::Pure => &PURE,
+            Self::Console => &CONSOLE,
         }
     }
 }
@@ -1046,6 +1079,13 @@ const PURE_SHADE: DarkShade = DarkShade {
     mica_paper: 0x0000_0000,
     frame_over_mica: 1.,
     selection: 0.15,
+};
+
+const CONSOLE_SHADE: DarkShade = DarkShade {
+    // The console is opaque, never over a material.
+    mica_paper: 0x0000_0000,
+    frame_over_mica: 1.,
+    selection: 0.16,
 };
 
 static IS_DARK: AtomicBool = AtomicBool::new(false);
@@ -1533,7 +1573,7 @@ pub fn set_dark_style(style: DarkStyle) -> bool {
 
 fn dark_style() -> DarkStyle {
     let stored = DARK_STYLE.load(Ordering::Relaxed);
-    [DarkStyle::Gray, DarkStyle::Pure]
+    [DarkStyle::Gray, DarkStyle::Pure, DarkStyle::Console]
         .into_iter()
         .find(|style| *style as u8 == stored)
         .unwrap_or_default()
@@ -1553,6 +1593,7 @@ fn dark_shade() -> &'static DarkShade {
         DarkStyle::Black => &BLACK_SHADE,
         DarkStyle::Gray => &GRAY_SHADE,
         DarkStyle::Pure => &PURE_SHADE,
+        DarkStyle::Console => &CONSOLE_SHADE,
     }
 }
 

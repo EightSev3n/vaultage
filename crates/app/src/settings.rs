@@ -376,10 +376,12 @@ impl From<Tint> for String {
 #[derive(Clone, Copy, Debug, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub(crate) enum DarkShade {
-    #[default]
     Black,
     Gray,
     Pure,
+    /// The TMOG-style phosphor console: a blue-black ground with a cyan signal.
+    #[default]
+    Console,
 }
 
 /// Whose icons files, folders and drives have (#500).

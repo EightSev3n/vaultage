@@ -15,7 +15,8 @@ use crate::theme;
 /// Actual accent color for the setting; `None` is the default Arke orange.
 pub(crate) fn chosen_accent(accent: crate::settings::Accent) -> Option<u32> {
     match accent {
-        crate::settings::Accent::Arke => None,
+        // Vaultage's default is the console cyan; the Console theme carries its own.
+        crate::settings::Accent::Arke => Some(0x16c5ff),
         // Fall back to the default if the system color cannot be read.
         crate::settings::Accent::Windows => crate::platform::sys::system_accent(),
         crate::settings::Accent::Color(color) => Some(color),
@@ -29,6 +30,7 @@ pub(super) const fn dark_style(shade: crate::settings::DarkShade) -> theme::Dark
         DarkShade::Black => theme::DarkStyle::Black,
         DarkShade::Gray => theme::DarkStyle::Gray,
         DarkShade::Pure => theme::DarkStyle::Pure,
+        DarkShade::Console => theme::DarkStyle::Console,
     }
 }
 

@@ -401,6 +401,24 @@ settings.theme_gray:
   uk: Темно-сіра
   sk: Tmavosivý
   cs: Tmavě šedý
+settings.theme_console:
+  en: Console
+  zh-TW: 控制台
+  zh-CN: 控制台
+  de: Konsole
+  es: Consola
+  pt-BR: Console
+  ja: コンソール
+  ru: "Консоль"
+  fr: "Console"
+  ko: "콘솔"
+  th: "คอนโซล"
+  vi: Bảng điều khiển
+  it: Console
+  pl: Konsola
+  uk: "Консоль"
+  sk: Konzola
+  cs: Konzole
 settings.theme_pure_black:
   en: Pure black
   zh-TW: 純黑

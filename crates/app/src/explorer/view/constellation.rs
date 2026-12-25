@@ -57,7 +57,7 @@ pub(crate) struct Constellation {
     /// The last drag position while a drag turns the field.
     drag: RefCell<Option<(f32, f32)>>,
     /// The bounds the field was last drawn in, so a click can be hit-tested.
-    pub(crate) bounds: RefCell<Option<Bounds<Pixels>>>,
+    pub(crate) bounds: Rc<RefCell<Option<Bounds<Pixels>>>>,
 }
 
 /// One bar: where it stands on the lattice and what it is.
@@ -162,8 +162,10 @@ impl Explorer {
         let canvas_bars = Rc::clone(&bars);
         let selected_c = Rc::clone(&selected);
         let hovered_c = hovered;
-        let entity = cx.entity().downgrade();
         let cursor_c = cursor;
+
+        // The field's own bounds, from the canvas that draws it, so a press can be hit-tested.
+        let bounds_rc = Rc::clone(&self.constellation.bounds);
 
         div()
             .debug_selector(|| "constellation".to_owned())
@@ -196,12 +198,7 @@ impl Explorer {
                     .child(
                         canvas(
                             move |bounds, _window, _cx| {
-                                // Remember where the field is, so a click can hit-test it.
-                                if let Some(entity) = entity.upgrade() {
-                                    entity.update(_cx, |this, _| {
-                                        *this.constellation.bounds.borrow_mut() = Some(bounds);
-                                    });
-                                }
+                                *bounds_rc.borrow_mut() = Some(bounds);
                                 (bounds, view, hovered_c, selected_c.clone(), canvas_bars.clone())
                             },
                             move |_bounds, state, window, cx| {
@@ -268,6 +265,8 @@ impl Explorer {
     /// The bar under a point of the window, if any: the nearest bar whose column contains it.
     fn constellation_bar_at(&self, x: f32, y: f32) -> Option<usize> {
         let bounds = (*self.constellation.bounds.borrow())?;
+        // The press is in window coordinates; the canvas stored its own bounds, so both are in
+        // the same space.
         let entries = self.view()?;
         let bars = self.constellation_bars(&entries);
         let view = *self.constellation.view.borrow();
@@ -401,6 +400,15 @@ fn paint_field(
     }
     let geom = FieldGeom::new(bounds, view, bars.len());
     let half = ((bars.len() as f32).sqrt().ceil().max(1.) - 1.) / 2.;
+
+    // A dark slab behind the field: the bars are light on light and need something to stand on.
+    window.paint_quad(fill(
+        Bounds::new(
+            bounds.origin,
+            bounds.size,
+        ),
+        gpui::hsla(0.72, 0.25, 0.07, 1.0),
+    ));
 
     // The floor: a faint slab under the field, so the bars stand on something.
     let corners = [
