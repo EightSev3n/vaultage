@@ -278,41 +278,41 @@ ctx.split_off:
   sk: Späť na jeden panel
   cs: Zpět na jeden panel
 menu.set_background:
-  en: Set as Arke background
-  zh-TW: "設為 Arke 背景"
-  zh-CN: 设为 Arke 背景
-  de: Als Arke-Hintergrund festlegen
-  es: Establecer como fondo de Arke
-  pt-BR: Definir como plano de fundo do Arke
-  ja: Arke の背景に設定
-  ru: "Сделать фоном Arke"
-  fr: "Définir comme arrière-plan d'Arke"
-  ko: "Arke 배경으로 설정"
-  th: "ตั้งเป็นพื้นหลังของ Arke"
-  vi: Đặt làm nền của Arke
-  it: Imposta come sfondo di Arke
-  pl: Ustaw jako tło Arke
-  uk: Зробити фоном Arke
-  sk: Nastaviť ako pozadie Arke
-  cs: Nastavit jako pozadí Arke
+  en: Set as Vaultage background
+  zh-TW: "設為 Vaultage 背景"
+  zh-CN: 设为 Vaultage 背景
+  de: Als Vaultage-Hintergrund festlegen
+  es: Establecer como fondo de Vaultage
+  pt-BR: Definir como plano de fundo do Vaultage
+  ja: Vaultage の背景に設定
+  ru: "Сделать фоном Vaultage"
+  fr: "Définir comme arrière-plan d'Vaultage"
+  ko: "Vaultage 배경으로 설정"
+  th: "ตั้งเป็นพื้นหลังของ Vaultage"
+  vi: Đặt làm nền của Vaultage
+  it: Imposta come sfondo di Vaultage
+  pl: Ustaw jako tło Vaultage
+  uk: Зробити фоном Vaultage
+  sk: Nastaviť ako pozadie Vaultage
+  cs: Nastavit jako pozadí Vaultage
 menu.import_settings:
-  en: Import as Arke settings
-  zh-TW: 匯入 Arke 設定
-  zh-CN: 导入 Arke 设置
-  de: Als Arke-Einstellungen importieren
-  es: Importar como configuración de Arke
-  pt-BR: Importar como configurações do Arke
-  ja: Arke の設定としてインポート
-  ru: "Импортировать как параметры Arke"
-  fr: "Importer comme paramètres d'Arke"
-  ko: "Arke 설정으로 가져오기"
-  th: "นำเข้าเป็นการตั้งค่าของ Arke"
-  vi: Nhập làm cài đặt Arke
-  it: Importa come impostazioni di Arke
-  pl: Importuj jako ustawienia Arke
-  uk: Імпортувати як налаштування Arke
-  sk: Importovať ako nastavenia Arke
-  cs: Importovat jako nastavení Arke
+  en: Import as Vaultage settings
+  zh-TW: 匯入 Vaultage 設定
+  zh-CN: 导入 Vaultage 设置
+  de: Als Vaultage-Einstellungen importieren
+  es: Importar como configuración de Vaultage
+  pt-BR: Importar como configurações do Vaultage
+  ja: Vaultage の設定としてインポート
+  ru: "Импортировать как параметры Vaultage"
+  fr: "Importer comme paramètres d'Vaultage"
+  ko: "Vaultage 설정으로 가져오기"
+  th: "นำเข้าเป็นการตั้งค่าของ Vaultage"
+  vi: Nhập làm cài đặt Vaultage
+  it: Importa come impostazioni di Vaultage
+  pl: Importuj jako ustawienia Vaultage
+  uk: Імпортувати як налаштування Vaultage
+  sk: Importovať ako nastavenia Vaultage
+  cs: Importovat jako nastavení Vaultage
 openwith.title:
   en: Open with
   zh-TW: 「以…開啟」的程式
@@ -2370,59 +2370,59 @@ tray.open:
   sk: Nové okno
   cs: Nové okno
 tray.takeover:
-  en: Open folders in Arke
-  zh-TW: 用 Arke 開啟資料夾
-  zh-CN: 用 Arke 打开文件夹
-  de: Ordner in Arke öffnen
-  es: Abrir carpetas en Arke
-  pt-BR: Abrir pastas no Arke
-  ja: フォルダーを Arke で開く
-  ru: "Открывать папки в Arke"
-  fr: "Ouvrir les dossiers dans Arke"
-  ko: "Arke에서 폴더 열기"
-  th: "เปิดโฟลเดอร์ใน Arke"
-  vi: Mở thư mục bằng Arke
-  it: Apri le cartelle in Arke
-  pl: Otwieraj foldery w Arke
-  uk: Відкривати папки в Arke
-  sk: Otvárať priečinky v Arke
-  cs: Otevírat složky v Arke
+  en: Open folders in Vaultage
+  zh-TW: 用 Vaultage 開啟資料夾
+  zh-CN: 用 Vaultage 打开文件夹
+  de: Ordner in Vaultage öffnen
+  es: Abrir carpetas en Vaultage
+  pt-BR: Abrir pastas no Vaultage
+  ja: フォルダーを Vaultage で開く
+  ru: "Открывать папки в Vaultage"
+  fr: "Ouvrir les dossiers dans Vaultage"
+  ko: "Vaultage에서 폴더 열기"
+  th: "เปิดโฟลเดอร์ใน Vaultage"
+  vi: Mở thư mục bằng Vaultage
+  it: Apri le cartelle in Vaultage
+  pl: Otwieraj foldery w Vaultage
+  uk: Відкривати папки в Vaultage
+  sk: Otvárať priečinky v Vaultage
+  cs: Otevírat složky v Vaultage
 tray.quit:
-  en: Quit Arke
-  zh-TW: 結束 Arke
-  zh-CN: 退出 Arke
-  de: Arke beenden
-  es: Salir de Arke
-  pt-BR: Sair do Arke
-  ja: Arke を終了
-  ru: "Выйти из Arke"
-  fr: "Quitter Arke"
-  ko: "Arke 종료"
-  th: "ออกจาก Arke"
-  vi: Thoát Arke
-  it: Esci da Arke
-  pl: Zakończ Arke
-  uk: Вийти з Arke
-  sk: Ukončiť Arke
-  cs: Ukončit Arke
+  en: Quit Vaultage
+  zh-TW: 結束 Vaultage
+  zh-CN: 退出 Vaultage
+  de: Vaultage beenden
+  es: Salir de Vaultage
+  pt-BR: Sair do Vaultage
+  ja: Vaultage を終了
+  ru: "Выйти из Vaultage"
+  fr: "Quitter Vaultage"
+  ko: "Vaultage 종료"
+  th: "ออกจาก Vaultage"
+  vi: Thoát Vaultage
+  it: Esci da Vaultage
+  pl: Zakończ Vaultage
+  uk: Вийти з Vaultage
+  sk: Ukončiť Vaultage
+  cs: Ukončit Vaultage
 tray.update:
-  en: "Update to Arke %{version}"
-  zh-TW: "更新到 Arke %{version}"
-  zh-CN: "更新到 Arke %{version}"
-  de: Auf Arke %{version} aktualisieren
-  es: Actualizar a Arke %{version}
-  pt-BR: Atualizar para o Arke %{version}
-  ja: Arke %{version} に更新
-  ru: "Обновить до Arke %{version}"
-  fr: "Mettre à jour vers Arke %{version}"
-  ko: "Arke %{version}(으)로 업데이트"
-  th: "อัปเดตเป็น Arke %{version}"
-  vi: Cập nhật lên Arke %{version}
-  it: Aggiorna ad Arke %{version}
-  pl: Zaktualizuj do Arke %{version}
-  uk: Оновити до Arke %{version}
-  sk: Aktualizovať na Arke %{version}
-  cs: Aktualizovat na Arke %{version}
+  en: "Update to Vaultage %{version}"
+  zh-TW: "更新到 Vaultage %{version}"
+  zh-CN: "更新到 Vaultage %{version}"
+  de: Auf Vaultage %{version} aktualisieren
+  es: Actualizar a Vaultage %{version}
+  pt-BR: Atualizar para o Vaultage %{version}
+  ja: Vaultage %{version} に更新
+  ru: "Обновить до Vaultage %{version}"
+  fr: "Mettre à jour vers Vaultage %{version}"
+  ko: "Vaultage %{version}(으)로 업데이트"
+  th: "อัปเดตเป็น Vaultage %{version}"
+  vi: Cập nhật lên Vaultage %{version}
+  it: Aggiorna ad Vaultage %{version}
+  pl: Zaktualizuj do Vaultage %{version}
+  uk: Оновити до Vaultage %{version}
+  sk: Aktualizovať na Vaultage %{version}
+  cs: Aktualizovat na Vaultage %{version}
 menu.host_blocked:
   en: "The Windows menu was blocked (usually by antivirus)"
   zh-TW: "Windows 選單遭到封鎖（通常是防毒軟體）"

@@ -50,3 +50,22 @@ AGPL-3.0-only, with Arke's additional terms kept: the copyright notice stays in 
 the app's About page, this version says it is modified, and it carries its own name and logo. See
 `NOTICE`, `TRADEMARK.md` and `LICENSE`. Arke's name and logo are not used as the name or logo of
 this fork.
+
+## Rebrand
+
+The build is now Vaultage-branded:
+
+- Window title (`app_windows.rs`), the fallback title (`navigation.rs`) and the About page name
+  (`settings_panel/about.rs`) say Vaultage; the About page also carries the AGPL fork notice.
+- Windows resources (`arke.rc`): ProductName / FileDescription "Vaultage", InternalName
+  "vaultage", OriginalFilename "vaultage.exe".
+- App icon: `assets/brand/arke.ico`, `arke-32.png` and `arke-96.png` are now the Vaultage mark
+  (a dark vault door with four coloured bars, the Constellation palette).
+- The taskbar AppUserModelID is `Vaultage.Vaultage` (`platform/src/windows/app_id.rs`).
+- Settings and data live under `%APPDATA%\Vaultage` and `%LOCALAPPDATA%\Vaultage`
+  (`platform/src/paths.rs`), so an existing Arke profile is not touched.
+- All UI strings in `crates/app/locales/*.yml` name Vaultage (the upstream Arke copyright and the
+  NOTICE / TRADEMARK files are unchanged).
+
+The executable is still built as `arke.exe` (the package and binary names are untouched, so
+scripts and the installer keep working); copy it to `vaultage.exe` if you want the name to match.

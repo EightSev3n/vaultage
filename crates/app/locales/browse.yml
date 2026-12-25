@@ -3553,23 +3553,23 @@ list.blank_disc:
   sk: Tento disk je prázdny
   cs: Tento disk je prázdný
 list.blank_disc_hint:
-  en: Arke can't burn discs yet.
-  zh-TW: Arke 還不能燒錄光碟。
-  zh-CN: Arke 暂时还不能刻录光盘。
-  de: Arke kann noch keine Discs brennen.
-  es: Arke todavía no puede grabar discos.
-  pt-BR: O Arke ainda não consegue gravar discos.
-  ja: Arke はまだディスクに書き込めません。
-  ru: "Arke пока не умеет записывать диски."
-  fr: "Arke ne peut pas encore graver de disques."
-  ko: "Arke는 아직 디스크에 쓸 수 없습니다."
-  th: "Arke ยังไม่สามารถเขียนดิสก์ได้"
-  vi: Arke chưa thể ghi đĩa.
-  it: Arke non può ancora masterizzare dischi.
-  pl: Arke nie potrafi jeszcze nagrywać płyt.
-  uk: Arke поки що не вміє записувати диски.
-  sk: Arke zatiaľ nevie napaľovať disky.
-  cs: Arke zatím neumí vypalovat disky.
+  en: Vaultage can't burn discs yet.
+  zh-TW: Vaultage 還不能燒錄光碟。
+  zh-CN: Vaultage 暂时还不能刻录光盘。
+  de: Vaultage kann noch keine Discs brennen.
+  es: Vaultage todavía no puede grabar discos.
+  pt-BR: O Vaultage ainda não consegue gravar discos.
+  ja: Vaultage はまだディスクに書き込めません。
+  ru: "Vaultage пока не умеет записывать диски."
+  fr: "Vaultage ne peut pas encore graver de disques."
+  ko: "Vaultage는 아직 디스크에 쓸 수 없습니다."
+  th: "Vaultage ยังไม่สามารถเขียนดิสก์ได้"
+  vi: Vaultage chưa thể ghi đĩa.
+  it: Vaultage non può ancora masterizzare dischi.
+  pl: Vaultage nie potrafi jeszcze nagrywać płyt.
+  uk: Vaultage поки що не вміє записувати диски.
+  sk: Vaultage zatiaľ nevie napaľovať disky.
+  cs: Vaultage zatím neumí vypalovat disky.
 list.burn_in_explorer:
   en: Burn with File Explorer
   zh-TW: 用檔案總管燒錄
@@ -6007,23 +6007,23 @@ search.index_live:
   sk: "Tento počítač: položky: %{count} · naživo"
   cs: "Tento počítač: položky: %{count} · živě"
 search.service_install:
-  en: "Live updates: install a background service so changes made while Arke is closed are picked up too (needs administrator approval)"
-  zh-TW: "即時更新：安裝背景服務，Arke 關閉期間的變更也能補上（需要系統管理員同意）"
-  zh-CN: "实时更新：安装后台服务，Arke 关闭期间的更改也能补上（需要管理员批准）"
-  de: "Live-Updates: Installieren Sie einen Hintergrunddienst, damit auch Änderungen bei geschlossenem Arke erfasst werden (erfordert Administratorgenehmigung)"
-  es: "Actualizaciones en vivo: instale un servicio en segundo plano para detectar también los cambios hechos con Arke cerrado (requiere aprobación de administrador)"
-  pt-BR: "Atualizações em tempo real: instale um serviço em segundo plano para captar também as alterações feitas com o Arke fechado (requer aprovação de administrador)"
-  ja: "ライブ更新: バックグラウンド サービスをインストールすると、Arke を閉じている間の変更も反映されます（管理者の承認が必要）"
-  ru: "Обновления в реальном времени: установите фоновую службу, чтобы учитывались и изменения, сделанные при закрытом Arke (требуется разрешение администратора)"
-  fr: "Mises à jour en direct : installez un service en arrière-plan pour que les modifications faites pendant qu'Arke est fermé soient aussi prises en compte (nécessite l'approbation d'un administrateur)"
-  ko: "실시간 업데이트: 백그라운드 서비스를 설치하면 Arke가 닫혀 있는 동안의 변경 사항도 반영됩니다(관리자 승인 필요)"
-  th: "อัปเดตแบบเรียลไทม์: ติดตั้งบริการเบื้องหลังเพื่อให้รับการเปลี่ยนแปลงที่เกิดขึ้นขณะปิด Arke ด้วย (ต้องได้รับอนุมัติจากผู้ดูแลระบบ)"
-  vi: "Cập nhật trực tiếp: cài đặt dịch vụ nền để cả các thay đổi khi Arke đang đóng cũng được ghi nhận (cần quản trị viên phê duyệt)"
-  it: "Aggiornamenti in tempo reale: installa un servizio in background per rilevare anche le modifiche fatte quando Arke è chiuso (richiede l’approvazione di un amministratore)"
-  pl: "Aktualizacje na żywo: zainstaluj usługę w tle, aby uwzględniać także zmiany wprowadzone, gdy Arke jest zamknięty (wymaga zgody administratora)"
-  uk: "Оновлення наживо: установіть фонову службу, щоб зміни, внесені, коли Arke закрито, теж враховувалися (потрібне підтвердження адміністратора)"
-  sk: "Aktualizácie naživo: nainštalujte službu na pozadí, aby sa zachytili aj zmeny vykonané, keď je Arke zatvorený (vyžaduje schválenie správcom)"
-  cs: "Živé aktualizace: nainstalujte službu na pozadí, aby se zachytily i změny provedené při zavřeném Arke (vyžaduje schválení správce)"
+  en: "Live updates: install a background service so changes made while Vaultage is closed are picked up too (needs administrator approval)"
+  zh-TW: "即時更新：安裝背景服務，Vaultage 關閉期間的變更也能補上（需要系統管理員同意）"
+  zh-CN: "实时更新：安装后台服务，Vaultage 关闭期间的更改也能补上（需要管理员批准）"
+  de: "Live-Updates: Installieren Sie einen Hintergrunddienst, damit auch Änderungen bei geschlossenem Vaultage erfasst werden (erfordert Administratorgenehmigung)"
+  es: "Actualizaciones en vivo: instale un servicio en segundo plano para detectar también los cambios hechos con Vaultage cerrado (requiere aprobación de administrador)"
+  pt-BR: "Atualizações em tempo real: instale um serviço em segundo plano para captar também as alterações feitas com o Vaultage fechado (requer aprovação de administrador)"
+  ja: "ライブ更新: バックグラウンド サービスをインストールすると、Vaultage を閉じている間の変更も反映されます（管理者の承認が必要）"
+  ru: "Обновления в реальном времени: установите фоновую службу, чтобы учитывались и изменения, сделанные при закрытом Vaultage (требуется разрешение администратора)"
+  fr: "Mises à jour en direct : installez un service en arrière-plan pour que les modifications faites pendant qu'Vaultage est fermé soient aussi prises en compte (nécessite l'approbation d'un administrateur)"
+  ko: "실시간 업데이트: 백그라운드 서비스를 설치하면 Vaultage가 닫혀 있는 동안의 변경 사항도 반영됩니다(관리자 승인 필요)"
+  th: "อัปเดตแบบเรียลไทม์: ติดตั้งบริการเบื้องหลังเพื่อให้รับการเปลี่ยนแปลงที่เกิดขึ้นขณะปิด Vaultage ด้วย (ต้องได้รับอนุมัติจากผู้ดูแลระบบ)"
+  vi: "Cập nhật trực tiếp: cài đặt dịch vụ nền để cả các thay đổi khi Vaultage đang đóng cũng được ghi nhận (cần quản trị viên phê duyệt)"
+  it: "Aggiornamenti in tempo reale: installa un servizio in background per rilevare anche le modifiche fatte quando Vaultage è chiuso (richiede l’approvazione di un amministratore)"
+  pl: "Aktualizacje na żywo: zainstaluj usługę w tle, aby uwzględniać także zmiany wprowadzone, gdy Vaultage jest zamknięty (wymaga zgody administratora)"
+  uk: "Оновлення наживо: установіть фонову службу, щоб зміни, внесені, коли Vaultage закрито, теж враховувалися (потрібне підтвердження адміністратора)"
+  sk: "Aktualizácie naživo: nainštalujte službu na pozadí, aby sa zachytili aj zmeny vykonané, keď je Vaultage zatvorený (vyžaduje schválenie správcom)"
+  cs: "Živé aktualizace: nainstalujte službu na pozadí, aby se zachytily i změny provedené při zavřeném Vaultage (vyžaduje schválení správce)"
 search.service_live:
   en: "Updating live. Click to remove the background service."
   zh-TW: "即時更新中。按一下移除背景服務。"

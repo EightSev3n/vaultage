@@ -6,23 +6,23 @@ _version: 2
 # %{name} is substituted; %USERPROFILE% (no braces) is left as is.
 
 start.too_old:
-  en: "This version of Windows is too old for Arke. It needs Windows 10 version 1809, Windows Server 2019 or later."
-  zh-TW: "這個 Windows 版本太舊，無法執行 Arke。需要 Windows 10 1809、Windows Server 2019 或更新的版本。"
-  zh-CN: "此 Windows 版本太旧，无法运行 Arke。需要 Windows 10 1809、Windows Server 2019 或更新的版本。"
-  de: "Diese Windows-Version ist zu alt für Arke. Erforderlich ist Windows 10 Version 1809, Windows Server 2019 oder neuer."
-  es: "Esta versión de Windows es demasiado antigua para Arke. Se necesita Windows 10 versión 1809, Windows Server 2019 o posterior."
-  pt-BR: "Esta versão do Windows é antiga demais para o Arke. É necessário o Windows 10 versão 1809, o Windows Server 2019 ou mais recente."
-  ja: "この Windows は古いため、Arke を実行できません。Windows 10 バージョン 1809、Windows Server 2019 以降が必要です。"
-  ru: "Эта версия Windows слишком старая для Arke. Требуется Windows 10 версии 1809, Windows Server 2019 или новее."
-  fr: "Cette version de Windows est trop ancienne pour Arke. Il faut Windows 10 version 1809, Windows Server 2019 ou une version ultérieure."
-  ko: "이 Windows 버전은 너무 오래되어 Arke를 실행할 수 없습니다. Windows 10 버전 1809, Windows Server 2019 이상이 필요합니다."
-  th: "Windows รุ่นนี้เก่าเกินไปสำหรับ Arke ต้องใช้ Windows 10 เวอร์ชัน 1809, Windows Server 2019 หรือใหม่กว่า"
-  vi: "Phiên bản Windows này quá cũ để chạy Arke. Cần Windows 10 phiên bản 1809, Windows Server 2019 trở lên."
-  it: "Questa versione di Windows è troppo vecchia per Arke. Serve Windows 10 versione 1809, Windows Server 2019 o successiva."
-  pl: "Ta wersja systemu Windows jest za stara dla Arke. Wymagany jest Windows 10 w wersji 1809, Windows Server 2019 lub nowszy."
-  uk: "Ця версія Windows застаріла для Arke. Потрібна Windows 10 версії 1809, Windows Server 2019 або новіша."
-  sk: Táto verzia systému Windows je pre Arke príliš stará. Vyžaduje Windows 10 verzie 1809, Windows Server 2019 alebo novší.
-  cs: Tato verze systému Windows je pro Arke příliš stará. Vyžaduje Windows 10 verze 1809, Windows Server 2019 nebo novější.
+  en: "This version of Windows is too old for Vaultage. It needs Windows 10 version 1809, Windows Server 2019 or later."
+  zh-TW: "這個 Windows 版本太舊，無法執行 Vaultage。需要 Windows 10 1809、Windows Server 2019 或更新的版本。"
+  zh-CN: "此 Windows 版本太旧，无法运行 Vaultage。需要 Windows 10 1809、Windows Server 2019 或更新的版本。"
+  de: "Diese Windows-Version ist zu alt für Vaultage. Erforderlich ist Windows 10 Version 1809, Windows Server 2019 oder neuer."
+  es: "Esta versión de Windows es demasiado antigua para Vaultage. Se necesita Windows 10 versión 1809, Windows Server 2019 o posterior."
+  pt-BR: "Esta versão do Windows é antiga demais para o Vaultage. É necessário o Windows 10 versão 1809, o Windows Server 2019 ou mais recente."
+  ja: "この Windows は古いため、Vaultage を実行できません。Windows 10 バージョン 1809、Windows Server 2019 以降が必要です。"
+  ru: "Эта версия Windows слишком старая для Vaultage. Требуется Windows 10 версии 1809, Windows Server 2019 или новее."
+  fr: "Cette version de Windows est trop ancienne pour Vaultage. Il faut Windows 10 version 1809, Windows Server 2019 ou une version ultérieure."
+  ko: "이 Windows 버전은 너무 오래되어 Vaultage를 실행할 수 없습니다. Windows 10 버전 1809, Windows Server 2019 이상이 필요합니다."
+  th: "Windows รุ่นนี้เก่าเกินไปสำหรับ Vaultage ต้องใช้ Windows 10 เวอร์ชัน 1809, Windows Server 2019 หรือใหม่กว่า"
+  vi: "Phiên bản Windows này quá cũ để chạy Vaultage. Cần Windows 10 phiên bản 1809, Windows Server 2019 trở lên."
+  it: "Questa versione di Windows è troppo vecchia per Vaultage. Serve Windows 10 versione 1809, Windows Server 2019 o successiva."
+  pl: "Ta wersja systemu Windows jest za stara dla Vaultage. Wymagany jest Windows 10 w wersji 1809, Windows Server 2019 lub nowszy."
+  uk: "Ця версія Windows застаріла для Vaultage. Потрібна Windows 10 версії 1809, Windows Server 2019 або новіша."
+  sk: Táto verzia systému Windows je pre Vaultage príliš stará. Vyžaduje Windows 10 verzie 1809, Windows Server 2019 alebo novší.
+  cs: Tato verze systému Windows je pro Vaultage příliš stará. Vyžaduje Windows 10 verze 1809, Windows Server 2019 nebo novější.
 update.title:
   en: Updates
   zh-TW: 更新
@@ -60,23 +60,23 @@ update.desc_short:
   sk: Kanál vydaní, automatická kontrola a inštalácia nových verzií
   cs: Kanál vydání, automatická kontrola a instalace nových verzí
 update.desc:
-  en: "Current version: Arke %{version}"
-  zh-TW: "目前版本：Arke %{version}"
-  zh-CN: "当前版本：Arke %{version}"
-  de: "Aktuelle Version: Arke %{version}"
-  es: "Versión actual: Arke %{version}"
-  pt-BR: "Versão atual: Arke %{version}"
-  ja: "現在のバージョン: Arke %{version}"
-  ru: "Текущая версия: Arke %{version}"
-  fr: "Version actuelle : Arke %{version}"
-  ko: "현재 버전: Arke %{version}"
-  th: "เวอร์ชันปัจจุบัน: Arke %{version}"
-  vi: "Phiên bản hiện tại: Arke %{version}"
-  it: "Versione corrente: Arke %{version}"
-  pl: "Bieżąca wersja: Arke %{version}"
-  uk: "Поточна версія: Arke %{version}"
-  sk: "Aktuálna verzia: Arke %{version}"
-  cs: "Aktuální verze: Arke %{version}"
+  en: "Current version: Vaultage %{version}"
+  zh-TW: "目前版本：Vaultage %{version}"
+  zh-CN: "当前版本：Vaultage %{version}"
+  de: "Aktuelle Version: Vaultage %{version}"
+  es: "Versión actual: Vaultage %{version}"
+  pt-BR: "Versão atual: Vaultage %{version}"
+  ja: "現在のバージョン: Vaultage %{version}"
+  ru: "Текущая версия: Vaultage %{version}"
+  fr: "Version actuelle : Vaultage %{version}"
+  ko: "현재 버전: Vaultage %{version}"
+  th: "เวอร์ชันปัจจุบัน: Vaultage %{version}"
+  vi: "Phiên bản hiện tại: Vaultage %{version}"
+  it: "Versione corrente: Vaultage %{version}"
+  pl: "Bieżąca wersja: Vaultage %{version}"
+  uk: "Поточна версія: Vaultage %{version}"
+  sk: "Aktuálna verzia: Vaultage %{version}"
+  cs: "Aktuální verze: Vaultage %{version}"
 update.channel:
   en: Channel
   zh-TW: "更新通道"
@@ -132,23 +132,23 @@ update.auto:
   sk: Aktualizovať automaticky
   cs: Aktualizovat automaticky
 update.auto_desc:
-  en: "Checks about once an hour and downloads in the background; installs the next time Arke restarts"
-  zh-TW: "大約每小時檢查一次並在背景下載，下次 Arke 重新啟動時安裝"
-  zh-CN: "大约每小时检查一次并在后台下载，下次 Arke 重启时安装"
-  de: Sucht etwa einmal pro Stunde und lädt im Hintergrund herunter; installiert beim nächsten Neustart von Arke
-  es: Comprueba aproximadamente una vez por hora y descarga en segundo plano; se instala al reiniciar Arke
-  pt-BR: Verifica cerca de uma vez por hora e baixa em segundo plano; instala na próxima vez que o Arke reiniciar
-  ja: 約 1 時間ごとに確認してバックグラウンドでダウンロードし、次回 Arke の再起動時にインストールします
-  ru: "Проверяет примерно раз в час и скачивает в фоне; устанавливает при следующем перезапуске Arke"
-  fr: "Vérifie environ une fois par heure et télécharge en arrière-plan ; installe au prochain redémarrage d'Arke"
-  ko: "약 1시간마다 확인하고 백그라운드에서 다운로드하며, 다음에 Arke를 다시 시작할 때 설치합니다"
-  th: "ตรวจสอบประมาณชั่วโมงละครั้งและดาวน์โหลดในพื้นหลัง แล้วติดตั้งเมื่อเริ่ม Arke ใหม่ครั้งถัดไป"
-  vi: Kiểm tra khoảng mỗi giờ một lần và tải xuống trong nền; cài đặt vào lần khởi động lại Arke tiếp theo
-  it: Controlla circa una volta all’ora e scarica in background; installa al prossimo riavvio di Arke
-  pl: Sprawdza mniej więcej co godzinę i pobiera w tle; instaluje przy następnym uruchomieniu Arke
-  uk: Перевіряє приблизно щогодини й завантажує у фоновому режимі; установлює під час наступного перезапуску Arke
-  sk: Kontroluje približne raz za hodinu a sťahuje na pozadí; nainštaluje sa pri ďalšom reštarte Arke
-  cs: Kontroluje zhruba každou hodinu a stahuje na pozadí; nainstaluje se při dalším restartu Arke
+  en: "Checks about once an hour and downloads in the background; installs the next time Vaultage restarts"
+  zh-TW: "大約每小時檢查一次並在背景下載，下次 Vaultage 重新啟動時安裝"
+  zh-CN: "大约每小时检查一次并在后台下载，下次 Vaultage 重启时安装"
+  de: Sucht etwa einmal pro Stunde und lädt im Hintergrund herunter; installiert beim nächsten Neustart von Vaultage
+  es: Comprueba aproximadamente una vez por hora y descarga en segundo plano; se instala al reiniciar Vaultage
+  pt-BR: Verifica cerca de uma vez por hora e baixa em segundo plano; instala na próxima vez que o Vaultage reiniciar
+  ja: 約 1 時間ごとに確認してバックグラウンドでダウンロードし、次回 Vaultage の再起動時にインストールします
+  ru: "Проверяет примерно раз в час и скачивает в фоне; устанавливает при следующем перезапуске Vaultage"
+  fr: "Vérifie environ une fois par heure et télécharge en arrière-plan ; installe au prochain redémarrage d'Vaultage"
+  ko: "약 1시간마다 확인하고 백그라운드에서 다운로드하며, 다음에 Vaultage를 다시 시작할 때 설치합니다"
+  th: "ตรวจสอบประมาณชั่วโมงละครั้งและดาวน์โหลดในพื้นหลัง แล้วติดตั้งเมื่อเริ่ม Vaultage ใหม่ครั้งถัดไป"
+  vi: Kiểm tra khoảng mỗi giờ một lần và tải xuống trong nền; cài đặt vào lần khởi động lại Vaultage tiếp theo
+  it: Controlla circa una volta all’ora e scarica in background; installa al prossimo riavvio di Vaultage
+  pl: Sprawdza mniej więcej co godzinę i pobiera w tle; instaluje przy następnym uruchomieniu Vaultage
+  uk: Перевіряє приблизно щогодини й завантажує у фоновому режимі; установлює під час наступного перезапуску Vaultage
+  sk: Kontroluje približne raz za hodinu a sťahuje na pozadí; nainštaluje sa pri ďalšom reštarte Vaultage
+  cs: Kontroluje zhruba každou hodinu a stahuje na pozadí; nainstaluje se při dalším restartu Vaultage
 update.check:
   en: Check now
   zh-TW: "立即檢查"
@@ -222,23 +222,23 @@ update.up_to_date:
   sk: Máte najnovšiu verziu
   cs: Máte nejnovější verzi
 update.available:
-  en: "Arke %{version} is available"
+  en: "Vaultage %{version} is available"
   zh-TW: 有新版 %{version}
   zh-CN: 有新版本 %{version}
-  de: Arke %{version} ist verfügbar
-  es: Arke %{version} está disponible
-  pt-BR: O Arke %{version} está disponível
-  ja: Arke %{version} が利用できます
-  ru: "Доступна версия Arke %{version}"
-  fr: "Arke %{version} est disponible"
-  ko: "Arke %{version}을(를) 사용할 수 있습니다"
-  th: "มี Arke %{version} พร้อมให้อัปเดต"
-  vi: Đã có Arke %{version}
-  it: Arke %{version} è disponibile
-  pl: Dostępna jest wersja Arke %{version}
-  uk: "Доступна нова версія: Arke %{version}"
-  sk: Je dostupná verzia Arke %{version}
-  cs: Je dostupná verze Arke %{version}
+  de: Vaultage %{version} ist verfügbar
+  es: Vaultage %{version} está disponible
+  pt-BR: O Vaultage %{version} está disponível
+  ja: Vaultage %{version} が利用できます
+  ru: "Доступна версия Vaultage %{version}"
+  fr: "Vaultage %{version} est disponible"
+  ko: "Vaultage %{version}을(를) 사용할 수 있습니다"
+  th: "มี Vaultage %{version} พร้อมให้อัปเดต"
+  vi: Đã có Vaultage %{version}
+  it: Vaultage %{version} è disponibile
+  pl: Dostępna jest wersja Vaultage %{version}
+  uk: "Доступна нова версія: Vaultage %{version}"
+  sk: Je dostupná verzia Vaultage %{version}
+  cs: Je dostupná verze Vaultage %{version}
 update.notes:
   en: What's new
   zh-TW: "看改了什麼"
@@ -312,23 +312,23 @@ update.downloading_short:
   sk: Sťahovanie…
   cs: Stahování…
 update.ready:
-  en: "%{version} downloaded; restart Arke to update"
-  zh-TW: "%{version} 已下載，重新啟動 Arke 後套用"
-  zh-CN: "%{version} 已下载，重启 Arke 后生效"
-  de: "%{version} heruntergeladen; Arke neu starten, um zu aktualisieren"
-  es: "%{version} descargada; reinicie Arke para actualizar"
-  pt-BR: "%{version} baixada; reinicie o Arke para atualizar"
-  ja: "%{version} をダウンロードしました。更新するには Arke を再起動してください"
-  ru: "Версия %{version} скачана; перезапустите Arke, чтобы обновить"
-  fr: "%{version} téléchargée ; redémarrez Arke pour mettre à jour"
-  ko: "%{version}을(를) 다운로드했습니다. 업데이트하려면 Arke를 다시 시작하세요"
-  th: "ดาวน์โหลด %{version} แล้ว เริ่ม Arke ใหม่เพื่ออัปเดต"
-  vi: Đã tải xuống %{version}; hãy khởi động lại Arke để cập nhật
-  it: "%{version} scaricata: riavvia Arke per aggiornare"
-  pl: Pobrano %{version}; uruchom ponownie Arke, aby zaktualizować
-  uk: "%{version} завантажено; перезапустіть Arke, щоб оновити"
-  sk: Verzia %{version} je stiahnutá; aktualizujte reštartovaním Arke
-  cs: Verze %{version} je stažena; aktualizujte restartováním Arke
+  en: "%{version} downloaded; restart Vaultage to update"
+  zh-TW: "%{version} 已下載，重新啟動 Vaultage 後套用"
+  zh-CN: "%{version} 已下载，重启 Vaultage 后生效"
+  de: "%{version} heruntergeladen; Vaultage neu starten, um zu aktualisieren"
+  es: "%{version} descargada; reinicie Vaultage para actualizar"
+  pt-BR: "%{version} baixada; reinicie o Vaultage para atualizar"
+  ja: "%{version} をダウンロードしました。更新するには Vaultage を再起動してください"
+  ru: "Версия %{version} скачана; перезапустите Vaultage, чтобы обновить"
+  fr: "%{version} téléchargée ; redémarrez Vaultage pour mettre à jour"
+  ko: "%{version}을(를) 다운로드했습니다. 업데이트하려면 Vaultage를 다시 시작하세요"
+  th: "ดาวน์โหลด %{version} แล้ว เริ่ม Vaultage ใหม่เพื่ออัปเดต"
+  vi: Đã tải xuống %{version}; hãy khởi động lại Vaultage để cập nhật
+  it: "%{version} scaricata: riavvia Vaultage per aggiornare"
+  pl: Pobrano %{version}; uruchom ponownie Vaultage, aby zaktualizować
+  uk: "%{version} завантажено; перезапустіть Vaultage, щоб оновити"
+  sk: Verzia %{version} je stiahnutá; aktualizujte reštartovaním Vaultage
+  cs: Verze %{version} je stažena; aktualizujte restartováním Vaultage
 update.ready_short:
   en: Restart to update
   zh-TW: "重新啟動以更新"
@@ -420,23 +420,23 @@ update.now:
   sk: Aktualizovať
   cs: Aktualizovat
 update.admin_auto:
-  en: "Downloads by itself, but Arke is in a folder that needs permission to change, so installing waits for your OK"
-  zh-TW: "會自動下載，但 Arke 裝在需要權限的資料夾，安裝時要你同意"
-  zh-CN: "会自动下载，但 Arke 装在需要权限的文件夹，安装时要你同意"
-  de: "Lädt von selbst herunter; Arke liegt aber in einem Ordner, der Rechte verlangt, daher wartet die Installation auf Ihre Zustimmung"
-  es: "Se descarga sola, pero Arke está en una carpeta que requiere permiso, así que la instalación espera su confirmación"
-  pt-BR: "Baixa sozinha, mas o Arke está em uma pasta que exige permissão, então a instalação espera a sua confirmação"
-  ja: "自動でダウンロードしますが、Arke のフォルダーの変更には許可が必要なため、インストールは確認を待ちます"
-  ru: "Скачивает сама, но папка Arke требует разрешения, поэтому установка ждёт вашего согласия"
-  fr: "Télécharge automatiquement, mais le dossier d'Arke exige une autorisation : l'installation attend votre accord"
-  ko: "자동으로 다운로드하지만, Arke가 권한이 필요한 폴더에 있어 설치할 때 동의가 필요합니다"
-  th: "ดาวน์โหลดเอง แต่ Arke อยู่ในโฟลเดอร์ที่ต้องใช้สิทธิ์ การติดตั้งจึงรอให้คุณอนุญาต"
-  vi: "Tự tải xuống, nhưng Arke nằm trong thư mục cần quyền nên việc cài đặt chờ bạn đồng ý"
-  it: "Scarica da solo, ma Arke è in una cartella che richiede l'autorizzazione, quindi l'installazione attende la tua conferma"
-  pl: "Pobiera samodzielnie, ale Arke jest w folderze wymagającym uprawnień, więc instalacja czeka na Twoją zgodę"
-  uk: "Завантажує сама, але Arke міститься в папці, що потребує дозволу, тож встановлення чекає на вашу згоду"
-  sk: "Sťahuje sama, ale Arke je v priečinku, ktorý vyžaduje povolenie, preto inštalácia čaká na váš súhlas"
-  cs: "Stahuje sama, ale Arke je ve složce, která vyžaduje oprávnění, proto instalace čeká na váš souhlas"
+  en: "Downloads by itself, but Vaultage is in a folder that needs permission to change, so installing waits for your OK"
+  zh-TW: "會自動下載，但 Vaultage 裝在需要權限的資料夾，安裝時要你同意"
+  zh-CN: "会自动下载，但 Vaultage 装在需要权限的文件夹，安装时要你同意"
+  de: "Lädt von selbst herunter; Vaultage liegt aber in einem Ordner, der Rechte verlangt, daher wartet die Installation auf Ihre Zustimmung"
+  es: "Se descarga sola, pero Vaultage está en una carpeta que requiere permiso, así que la instalación espera su confirmación"
+  pt-BR: "Baixa sozinha, mas o Vaultage está em uma pasta que exige permissão, então a instalação espera a sua confirmação"
+  ja: "自動でダウンロードしますが、Vaultage のフォルダーの変更には許可が必要なため、インストールは確認を待ちます"
+  ru: "Скачивает сама, но папка Vaultage требует разрешения, поэтому установка ждёт вашего согласия"
+  fr: "Télécharge automatiquement, mais le dossier d'Vaultage exige une autorisation : l'installation attend votre accord"
+  ko: "자동으로 다운로드하지만, Vaultage가 권한이 필요한 폴더에 있어 설치할 때 동의가 필요합니다"
+  th: "ดาวน์โหลดเอง แต่ Vaultage อยู่ในโฟลเดอร์ที่ต้องใช้สิทธิ์ การติดตั้งจึงรอให้คุณอนุญาต"
+  vi: "Tự tải xuống, nhưng Vaultage nằm trong thư mục cần quyền nên việc cài đặt chờ bạn đồng ý"
+  it: "Scarica da solo, ma Vaultage è in una cartella che richiede l'autorizzazione, quindi l'installazione attende la tua conferma"
+  pl: "Pobiera samodzielnie, ale Vaultage jest w folderze wymagającym uprawnień, więc instalacja czeka na Twoją zgodę"
+  uk: "Завантажує сама, але Vaultage міститься в папці, що потребує дозволу, тож встановлення чекає на вашу згоду"
+  sk: "Sťahuje sama, ale Vaultage je v priečinku, ktorý vyžaduje povolenie, preto inštalácia čaká na váš súhlas"
+  cs: "Stahuje sama, ale Vaultage je ve složce, která vyžaduje oprávnění, proto instalace čeká na váš souhlas"
 update.admin_how:
   en: How to make it fully automatic
   zh-TW: 怎麼改成全自動
@@ -456,23 +456,23 @@ update.admin_how:
   sk: Ako to nastaviť úplne automaticky
   cs: Jak to nastavit zcela automaticky
 update.admin_reinstall:
-  en: "To update automatically again, reinstall Arke in its default folder (%LOCALAPPDATA%\\Programs\\Arke)."
-  zh-TW: "若要恢復自動更新，請把 Arke 重新安裝到預設資料夾（%LOCALAPPDATA%\\Programs\\Arke）。"
-  zh-CN: "若要恢复自动更新，请将 Arke 重新安装到默认文件夹（%LOCALAPPDATA%\\Programs\\Arke）。"
-  de: "Um wieder automatisch zu aktualisieren, installieren Sie Arke im Standardordner neu (%LOCALAPPDATA%\\Programs\\Arke)."
-  es: "Para volver a actualizar automáticamente, reinstale Arke en su carpeta predeterminada (%LOCALAPPDATA%\\Programs\\Arke)."
-  pt-BR: "Para voltar a atualizar automaticamente, reinstale o Arke na pasta padrão (%LOCALAPPDATA%\\Programs\\Arke)."
-  ja: "自動更新に戻すには、Arke を既定のフォルダー（%LOCALAPPDATA%\\Programs\\Arke）に再インストールしてください。"
-  ru: "Чтобы снова обновляться автоматически, переустановите Arke в папку по умолчанию (%LOCALAPPDATA%\\Programs\\Arke)."
-  fr: "Pour retrouver les mises à jour automatiques, réinstallez Arke dans son dossier par défaut (%LOCALAPPDATA%\\Programs\\Arke)."
-  ko: "다시 자동으로 업데이트하려면 Arke를 기본 폴더(%LOCALAPPDATA%\\Programs\\Arke)에 다시 설치하세요."
-  th: "หากต้องการให้อัปเดตอัตโนมัติอีกครั้ง ให้ติดตั้ง Arke ใหม่ในโฟลเดอร์เริ่มต้น (%LOCALAPPDATA%\\Programs\\Arke)"
-  vi: "Để tự động cập nhật trở lại, hãy cài lại Arke vào thư mục mặc định (%LOCALAPPDATA%\\Programs\\Arke)."
-  it: "Per tornare agli aggiornamenti automatici, reinstalla Arke nella cartella predefinita (%LOCALAPPDATA%\\Programs\\Arke)."
-  pl: "Aby znów aktualizować automatycznie, zainstaluj ponownie Arke w folderze domyślnym (%LOCALAPPDATA%\\Programs\\Arke)."
-  uk: "Щоб знову оновлюватися автоматично, перевстановіть Arke у типову папку (%LOCALAPPDATA%\\Programs\\Arke)."
-  sk: "Ak chcete znova aktualizovať automaticky, nainštalujte Arke znova do predvoleného priečinka (%LOCALAPPDATA%\\Programs\\Arke)."
-  cs: "Chcete-li znovu aktualizovat automaticky, nainstalujte Arke znovu do výchozí složky (%LOCALAPPDATA%\\Programs\\Arke)."
+  en: "To update automatically again, reinstall Vaultage in its default folder (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  zh-TW: "若要恢復自動更新，請把 Vaultage 重新安裝到預設資料夾（%LOCALAPPDATA%\\Programs\\Vaultage）。"
+  zh-CN: "若要恢复自动更新，请将 Vaultage 重新安装到默认文件夹（%LOCALAPPDATA%\\Programs\\Vaultage）。"
+  de: "Um wieder automatisch zu aktualisieren, installieren Sie Vaultage im Standardordner neu (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  es: "Para volver a actualizar automáticamente, reinstale Vaultage en su carpeta predeterminada (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  pt-BR: "Para voltar a atualizar automaticamente, reinstale o Vaultage na pasta padrão (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  ja: "自動更新に戻すには、Vaultage を既定のフォルダー（%LOCALAPPDATA%\\Programs\\Vaultage）に再インストールしてください。"
+  ru: "Чтобы снова обновляться автоматически, переустановите Vaultage в папку по умолчанию (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  fr: "Pour retrouver les mises à jour automatiques, réinstallez Vaultage dans son dossier par défaut (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  ko: "다시 자동으로 업데이트하려면 Vaultage를 기본 폴더(%LOCALAPPDATA%\\Programs\\Vaultage)에 다시 설치하세요."
+  th: "หากต้องการให้อัปเดตอัตโนมัติอีกครั้ง ให้ติดตั้ง Vaultage ใหม่ในโฟลเดอร์เริ่มต้น (%LOCALAPPDATA%\\Programs\\Vaultage)"
+  vi: "Để tự động cập nhật trở lại, hãy cài lại Vaultage vào thư mục mặc định (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  it: "Per tornare agli aggiornamenti automatici, reinstalla Vaultage nella cartella predefinita (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  pl: "Aby znów aktualizować automatycznie, zainstaluj ponownie Vaultage w folderze domyślnym (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  uk: "Щоб знову оновлюватися автоматично, перевстановіть Vaultage у типову папку (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  sk: "Ak chcete znova aktualizovať automaticky, nainštalujte Vaultage znova do predvoleného priečinka (%LOCALAPPDATA%\\Programs\\Vaultage)."
+  cs: "Chcete-li znovu aktualizovat automaticky, nainstalujte Vaultage znovu do výchozí složky (%LOCALAPPDATA%\\Programs\\Vaultage)."
 update.found_downloading:
   en: "Found %{version}, downloading in the background %{percent}%"
   zh-TW: 找到 %{version}，背景下載中 %{percent}%
@@ -528,23 +528,23 @@ update.last_checked:
   sk: "Naposledy skontrolované: %{when}"
   cs: "Naposledy zkontrolováno: %{when}"
 update.ahead_of_stable:
-  en: "This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released"
-  zh-TW: 這個測試版比正式版新；%{version} 正式版推出時，Arke 會自動換到正式版通道
-  zh-CN: 此测试版比正式版新；%{version} 正式版发布时，Arke 会自动切换到正式版通道
-  de: "Diese Testversion ist neuer als die stabile Version; Arke wechselt zum stabilen Kanal, sobald %{version} erscheint"
-  es: "Esta versión de prueba es más reciente que la estable; Arke cambia al canal estable cuando se publique %{version}"
-  pt-BR: "Esta versão de teste é mais nova que a estável; o Arke muda para o canal estável quando a %{version} for lançada"
-  ja: "このテスト版は安定版より新しいです。%{version} が公開されると、Arke は安定版チャンネルに切り替わります"
-  ru: "Эта тестовая версия новее стабильного выпуска; Arke перейдет на стабильный канал, когда выйдет %{version}"
-  fr: "Cette version de test est plus récente que la version stable ; Arke passera au canal stable à la sortie de %{version}"
-  ko: "이 테스트 버전은 안정 버전보다 최신입니다. %{version}이(가) 릴리스되면 Arke가 Stable 채널로 전환됩니다"
-  th: "รุ่นทดสอบนี้ใหม่กว่ารุ่น Stable โดย Arke จะสลับไปใช้ช่องทาง Stable เมื่อ %{version} เปิดตัว"
-  vi: Bản thử nghiệm này mới hơn bản ổn định; Arke sẽ chuyển sang kênh ổn định khi %{version} được phát hành
-  it: Questa versione di prova è più recente di quella stabile; Arke passa al canale stabile quando viene rilasciata la %{version}
-  pl: Ta wersja testowa jest nowsza niż wydanie stabilne; Arke przełączy się na kanał stabilny, gdy zostanie wydana wersja %{version}
-  uk: Ця тестова версія новіша за стабільну; коли вийде %{version}, Arke перейде на стабільний канал
-  sk: Táto testovacia verzia je novšia ako stabilné vydanie; Arke prejde na stabilný kanál po vydaní verzie %{version}
-  cs: Tato testovací verze je novější než stabilní vydání; Arke přepne na stabilní kanál, jakmile bude vydána verze %{version}
+  en: "This test version is newer than the stable release; Vaultage switches to the stable channel when %{version} is released"
+  zh-TW: 這個測試版比正式版新；%{version} 正式版推出時，Vaultage 會自動換到正式版通道
+  zh-CN: 此测试版比正式版新；%{version} 正式版发布时，Vaultage 会自动切换到正式版通道
+  de: "Diese Testversion ist neuer als die stabile Version; Vaultage wechselt zum stabilen Kanal, sobald %{version} erscheint"
+  es: "Esta versión de prueba es más reciente que la estable; Vaultage cambia al canal estable cuando se publique %{version}"
+  pt-BR: "Esta versão de teste é mais nova que a estável; o Vaultage muda para o canal estável quando a %{version} for lançada"
+  ja: "このテスト版は安定版より新しいです。%{version} が公開されると、Vaultage は安定版チャンネルに切り替わります"
+  ru: "Эта тестовая версия новее стабильного выпуска; Vaultage перейдет на стабильный канал, когда выйдет %{version}"
+  fr: "Cette version de test est plus récente que la version stable ; Vaultage passera au canal stable à la sortie de %{version}"
+  ko: "이 테스트 버전은 안정 버전보다 최신입니다. %{version}이(가) 릴리스되면 Vaultage가 Stable 채널로 전환됩니다"
+  th: "รุ่นทดสอบนี้ใหม่กว่ารุ่น Stable โดย Vaultage จะสลับไปใช้ช่องทาง Stable เมื่อ %{version} เปิดตัว"
+  vi: Bản thử nghiệm này mới hơn bản ổn định; Vaultage sẽ chuyển sang kênh ổn định khi %{version} được phát hành
+  it: Questa versione di prova è più recente di quella stabile; Vaultage passa al canale stabile quando viene rilasciata la %{version}
+  pl: Ta wersja testowa jest nowsza niż wydanie stabilne; Vaultage przełączy się na kanał stabilny, gdy zostanie wydana wersja %{version}
+  uk: Ця тестова версія новіша за стабільну; коли вийде %{version}, Vaultage перейде на стабільний канал
+  sk: Táto testovacia verzia je novšia ako stabilné vydanie; Vaultage prejde na stabilný kanál po vydaní verzie %{version}
+  cs: Tato testovací verze je novější než stabilní vydání; Vaultage přepne na stabilní kanál, jakmile bude vydána verze %{version}
 update.failed:
   en: "Couldn't update"
   zh-TW: 無法更新
@@ -582,23 +582,23 @@ update.rolled_back:
   sk: nová verzia sa nemohla spustiť (mohol ju zablokovať antivírusový program), preto Arke zostáva na tejto verzii. Povoľte arke.exe v antivírusovom programe a aktualizujte znova. (%{error})
   cs: nová verze se nemohla spustit (mohl ji zablokovat antivirový program), proto Arke zůstává u této verze. Povolte arke.exe v antivirovém programu a aktualizujte znovu. (%{error})
 update.setup_canceled:
-  en: "the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry."
-  zh-TW: 安裝程式在安裝前就結束了（例如在 Windows 的權限確認視窗按了「否」），Arke 維持在目前版本。再更新一次即可重試。
-  zh-CN: 安装程序在安装前就退出了（例如在 Windows 的权限确认窗口点了“否”），Arke 保持在当前版本。再更新一次即可重试。
-  de: Das Installationsprogramm wurde vor der Installation beendet (z. B. weil die Windows-Bestätigung abgelehnt wurde); Arke bleibt auf dieser Version. Aktualisieren Sie erneut, um es noch einmal zu versuchen.
-  es: el instalador se detuvo antes de instalar (por ejemplo, se rechazó el aviso de aprobación de Windows), por lo que Arke se queda en esta versión. Actualice de nuevo para reintentar.
-  pt-BR: o instalador parou antes de instalar (por exemplo, a solicitação de aprovação do Windows foi recusada), então o Arke permanece nesta versão. Atualize novamente para tentar de novo.
-  ja: インストールの前にインストーラーが停止しました（Windows の承認画面が拒否された場合など）。Arke はこのバージョンのままです。もう一度更新してください。
-  ru: "установщик остановился до установки (например, был отклонен запрос Windows на разрешение), поэтому Arke остается на этой версии. Обновитесь снова, чтобы повторить."
-  fr: "le programme d'installation s'est arrêté avant d'installer (par exemple, la demande d'autorisation de Windows a été refusée), Arke reste donc sur cette version. Relancez la mise à jour pour réessayer."
-  ko: "설치하기 전에 설치 프로그램이 중지되어(예: Windows 승인 창을 거부함) Arke는 현재 버전을 유지합니다. 다시 시도하려면 한 번 더 업데이트하세요."
-  th: "ตัวติดตั้งหยุดก่อนติดตั้ง (เช่น ปฏิเสธข้อความขออนุมัติของ Windows) Arke จึงยังคงใช้รุ่นนี้ อัปเดตอีกครั้งเพื่อลองใหม่"
-  vi: trình cài đặt đã dừng trước khi cài đặt (ví dụ như bạn từ chối hộp thoại phê duyệt của Windows), nên Arke vẫn ở phiên bản này. Hãy cập nhật lại để thử lần nữa.
-  it: il programma di installazione si è fermato prima di installare (ad esempio la richiesta di approvazione di Windows è stata rifiutata), quindi Arke resta su questa versione. Aggiorna di nuovo per riprovare.
-  pl: instalator zakończył działanie przed instalacją (na przykład odrzucono monit systemu Windows o zgodę), więc Arke pozostaje przy tej wersji. Zaktualizuj ponownie, aby spróbować jeszcze raz.
-  uk: інсталятор зупинився до встановлення (наприклад, ви відхилили запит Windows на підтвердження), тож Arke залишається на цій версії. Оновіть ще раз, щоб повторити спробу.
-  sk: inštalátor sa ukončil pred inštaláciou (napríklad bola zamietnutá výzva Windows na schválenie), preto Arke zostáva na tejto verzii. Skúste aktualizovať znova.
-  cs: instalační program skončil před instalací (například byla zamítnuta výzva systému Windows ke schválení), proto Arke zůstává u této verze. Opakujte aktualizaci.
+  en: "the installer stopped before installing (for example, the Windows approval prompt was declined), so Vaultage stays on this version. Update again to retry."
+  zh-TW: 安裝程式在安裝前就結束了（例如在 Windows 的權限確認視窗按了「否」），Vaultage 維持在目前版本。再更新一次即可重試。
+  zh-CN: 安装程序在安装前就退出了（例如在 Windows 的权限确认窗口点了“否”），Vaultage 保持在当前版本。再更新一次即可重试。
+  de: Das Installationsprogramm wurde vor der Installation beendet (z. B. weil die Windows-Bestätigung abgelehnt wurde); Vaultage bleibt auf dieser Version. Aktualisieren Sie erneut, um es noch einmal zu versuchen.
+  es: el instalador se detuvo antes de instalar (por ejemplo, se rechazó el aviso de aprobación de Windows), por lo que Vaultage se queda en esta versión. Actualice de nuevo para reintentar.
+  pt-BR: o instalador parou antes de instalar (por exemplo, a solicitação de aprovação do Windows foi recusada), então o Vaultage permanece nesta versão. Atualize novamente para tentar de novo.
+  ja: インストールの前にインストーラーが停止しました（Windows の承認画面が拒否された場合など）。Vaultage はこのバージョンのままです。もう一度更新してください。
+  ru: "установщик остановился до установки (например, был отклонен запрос Windows на разрешение), поэтому Vaultage остается на этой версии. Обновитесь снова, чтобы повторить."
+  fr: "le programme d'installation s'est arrêté avant d'installer (par exemple, la demande d'autorisation de Windows a été refusée), Vaultage reste donc sur cette version. Relancez la mise à jour pour réessayer."
+  ko: "설치하기 전에 설치 프로그램이 중지되어(예: Windows 승인 창을 거부함) Vaultage는 현재 버전을 유지합니다. 다시 시도하려면 한 번 더 업데이트하세요."
+  th: "ตัวติดตั้งหยุดก่อนติดตั้ง (เช่น ปฏิเสธข้อความขออนุมัติของ Windows) Vaultage จึงยังคงใช้รุ่นนี้ อัปเดตอีกครั้งเพื่อลองใหม่"
+  vi: trình cài đặt đã dừng trước khi cài đặt (ví dụ như bạn từ chối hộp thoại phê duyệt của Windows), nên Vaultage vẫn ở phiên bản này. Hãy cập nhật lại để thử lần nữa.
+  it: il programma di installazione si è fermato prima di installare (ad esempio la richiesta di approvazione di Windows è stata rifiutata), quindi Vaultage resta su questa versione. Aggiorna di nuovo per riprovare.
+  pl: instalator zakończył działanie przed instalacją (na przykład odrzucono monit systemu Windows o zgodę), więc Vaultage pozostaje przy tej wersji. Zaktualizuj ponownie, aby spróbować jeszcze raz.
+  uk: інсталятор зупинився до встановлення (наприклад, ви відхилили запит Windows на підтвердження), тож Vaultage залишається на цій версії. Оновіть ще раз, щоб повторити спробу.
+  sk: inštalátor sa ukončil pred inštaláciou (napríklad bola zamietnutá výzva Windows na schválenie), preto Vaultage zostáva na tejto verzii. Skúste aktualizovať znova.
+  cs: instalační program skončil před instalací (například byla zamítnuta výzva systému Windows ke schválení), proto Vaultage zůstává u této verze. Opakujte aktualizaci.
 update.canceled_short:
   en: Not updated
   zh-TW: 未更新
@@ -744,23 +744,23 @@ update.managed:
   sk: Aktualizácie prichádzajú cez %{manager}. Aktualizujte príkazom `%{command}`.
   cs: Aktualizace zajišťuje %{manager}. Aktualizujte příkazem `%{command}`.
 update.repository:
-  en: "%{manager} sees new versions of Arke once Arke's package repository is added."
-  zh-TW: "加入 Arke 的套件庫後，%{manager} 才會收到 Arke 的新版本。"
-  zh-CN: "添加 Arke 的软件源后，%{manager} 才会收到 Arke 的新版本。"
-  de: "%{manager} sieht neue Versionen von Arke erst, wenn die Paketquelle von Arke hinzugefügt ist."
-  es: "%{manager} verá las nuevas versiones de Arke cuando se añada el repositorio de paquetes de Arke."
-  pt-BR: "O %{manager} só vê novas versões do Arke depois que o repositório de pacotes do Arke for adicionado."
-  ja: "Arke のパッケージリポジトリを追加すると、%{manager} で Arke の新しいバージョンを受け取れます。"
-  ru: "%{manager} увидит новые версии Arke, когда будет добавлен репозиторий пакетов Arke."
-  fr: "%{manager} voit les nouvelles versions d'Arke une fois le dépôt de paquets d'Arke ajouté."
-  ko: "Arke 패키지 저장소를 추가해야 %{manager}에서 Arke의 새 버전을 받을 수 있습니다."
-  th: "%{manager} จะเห็น Arke เวอร์ชันใหม่เมื่อเพิ่มที่เก็บแพ็กเกจของ Arke แล้ว"
-  vi: "%{manager} chỉ thấy các phiên bản mới của Arke sau khi kho gói của Arke được thêm vào."
-  it: "%{manager} vede le nuove versioni di Arke solo dopo aver aggiunto il repository dei pacchetti di Arke."
-  pl: "%{manager} zobaczy nowe wersje Arke po dodaniu repozytorium pakietów Arke."
-  uk: "%{manager} побачить нові версії Arke, щойно буде додано репозиторій пакетів Arke."
-  sk: "%{manager} uvidí nové verzie Arke po pridaní balíčkového repozitára Arke."
-  cs: "%{manager} uvidí nové verze Arke, až bude přidáno úložiště balíčků Arke."
+  en: "%{manager} sees new versions of Vaultage once Vaultage's package repository is added."
+  zh-TW: "加入 Vaultage 的套件庫後，%{manager} 才會收到 Vaultage 的新版本。"
+  zh-CN: "添加 Vaultage 的软件源后，%{manager} 才会收到 Vaultage 的新版本。"
+  de: "%{manager} sieht neue Versionen von Vaultage erst, wenn die Paketquelle von Vaultage hinzugefügt ist."
+  es: "%{manager} verá las nuevas versiones de Vaultage cuando se añada el repositorio de paquetes de Vaultage."
+  pt-BR: "O %{manager} só vê novas versões do Vaultage depois que o repositório de pacotes do Vaultage for adicionado."
+  ja: "Vaultage のパッケージリポジトリを追加すると、%{manager} で Vaultage の新しいバージョンを受け取れます。"
+  ru: "%{manager} увидит новые версии Vaultage, когда будет добавлен репозиторий пакетов Vaultage."
+  fr: "%{manager} voit les nouvelles versions d'Vaultage une fois le dépôt de paquets d'Vaultage ajouté."
+  ko: "Vaultage 패키지 저장소를 추가해야 %{manager}에서 Vaultage의 새 버전을 받을 수 있습니다."
+  th: "%{manager} จะเห็น Vaultage เวอร์ชันใหม่เมื่อเพิ่มที่เก็บแพ็กเกจของ Vaultage แล้ว"
+  vi: "%{manager} chỉ thấy các phiên bản mới của Vaultage sau khi kho gói của Vaultage được thêm vào."
+  it: "%{manager} vede le nuove versioni di Vaultage solo dopo aver aggiunto il repository dei pacchetti di Vaultage."
+  pl: "%{manager} zobaczy nowe wersje Vaultage po dodaniu repozytorium pakietów Vaultage."
+  uk: "%{manager} побачить нові версії Vaultage, щойно буде додано репозиторій пакетів Vaultage."
+  sk: "%{manager} uvidí nové verzie Vaultage po pridaní balíčkového repozitára Vaultage."
+  cs: "%{manager} uvidí nové verze Vaultage, až bude přidáno úložiště balíčků Vaultage."
 update.repository_how:
   en: "How to add it"
   zh-TW: "如何加入"
@@ -816,23 +816,23 @@ update.bad_hash:
   sk: stiahnutý súbor nezodpovedá kontrolnému súčtu
   cs: stažený soubor neodpovídá kontrolnímu součtu
 update.bad_signature:
-  en: the download isn't signed by Arke, so it wasn't installed
-  zh-TW: "下載的檔案沒有 Arke 的簽章，所以沒有安裝"
-  zh-CN: 下载的文件没有 Arke 的签名，所以没有安装
-  de: Der Download ist nicht von Arke signiert und wurde daher nicht installiert
-  es: la descarga no está firmada por Arke, así que no se instaló
-  pt-BR: o download não está assinado pelo Arke, por isso não foi instalado
-  ja: ダウンロードしたファイルに Arke の署名がないため、インストールしませんでした
-  ru: "скачанный файл не подписан Arke, поэтому он не был установлен"
-  fr: "le téléchargement n'est pas signé par Arke, il n'a donc pas été installé"
-  ko: "다운로드한 파일에 Arke의 서명이 없어 설치하지 않았습니다"
-  th: "ไฟล์ที่ดาวน์โหลดไม่ได้ลงนามโดย Arke จึงไม่ได้ติดตั้ง"
-  vi: tệp tải xuống không được Arke ký, nên đã không được cài đặt
-  it: il file scaricato non è firmato da Arke, quindi non è stato installato
-  pl: pobrany plik nie jest podpisany przez Arke, więc nie został zainstalowany
-  uk: завантажений файл не підписано Arke, тому його не встановлено
-  sk: stiahnutý súbor nie je podpísaný Arke, preto sa nenainštaloval
-  cs: stažený soubor není podepsán Arke, proto nebyl nainstalován
+  en: the download isn't signed by Vaultage, so it wasn't installed
+  zh-TW: "下載的檔案沒有 Vaultage 的簽章，所以沒有安裝"
+  zh-CN: 下载的文件没有 Vaultage 的签名，所以没有安装
+  de: Der Download ist nicht von Vaultage signiert und wurde daher nicht installiert
+  es: la descarga no está firmada por Vaultage, así que no se instaló
+  pt-BR: o download não está assinado pelo Vaultage, por isso não foi instalado
+  ja: ダウンロードしたファイルに Vaultage の署名がないため、インストールしませんでした
+  ru: "скачанный файл не подписан Vaultage, поэтому он не был установлен"
+  fr: "le téléchargement n'est pas signé par Vaultage, il n'a donc pas été installé"
+  ko: "다운로드한 파일에 Vaultage의 서명이 없어 설치하지 않았습니다"
+  th: "ไฟล์ที่ดาวน์โหลดไม่ได้ลงนามโดย Vaultage จึงไม่ได้ติดตั้ง"
+  vi: tệp tải xuống không được Vaultage ký, nên đã không được cài đặt
+  it: il file scaricato non è firmato da Vaultage, quindi non è stato installato
+  pl: pobrany plik nie jest podpisany przez Vaultage, więc nie został zainstalowany
+  uk: завантажений файл не підписано Vaultage, тому його не встановлено
+  sk: stiahnutý súbor nie je podpísaný Vaultage, preto sa nenainštaloval
+  cs: stažený soubor není podepsán Vaultage, proto nebyl nainstalován
 update.route:
   en: Download route
   zh-TW: "下載線路"
@@ -1014,23 +1014,23 @@ update.badge:
   sk: Aktualizovať
   cs: Aktualizace
 update.notice_body:
-  en: "Nothing changes until you choose to update; the new version starts when Arke restarts"
-  zh-TW: "按下更新之前不會有任何變動；Arke 重新啟動後才會換成新版本"
-  zh-CN: "点击更新之前不会有任何变化；Arke 重启后才会换成新版本"
-  de: Es ändert sich nichts, bis Sie aktualisieren; die neue Version startet beim Neustart von Arke
-  es: No cambia nada hasta que decida actualizar; la nueva versión se inicia al reiniciar Arke
-  pt-BR: Nada muda até você escolher atualizar; a nova versão inicia quando o Arke reiniciar
-  ja: 更新を選ぶまで何も変わりません。新しいバージョンは Arke の再起動時に開始されます
-  ru: "Ничего не изменится, пока вы не решите обновиться; новая версия запустится при перезапуске Arke"
-  fr: "Rien ne change tant que vous ne choisissez pas de mettre à jour ; la nouvelle version démarre au redémarrage d'Arke"
-  ko: "업데이트를 선택하기 전까지는 아무것도 바뀌지 않습니다. 새 버전은 Arke를 다시 시작할 때 시작됩니다"
-  th: "จะไม่มีอะไรเปลี่ยนแปลงจนกว่าคุณจะเลือกอัปเดต รุ่นใหม่จะเริ่มทำงานเมื่อเริ่ม Arke ใหม่"
-  vi: Sẽ không có gì thay đổi cho đến khi bạn chọn cập nhật; phiên bản mới bắt đầu chạy khi Arke khởi động lại
-  it: Nulla cambia finché non scegli di aggiornare; la nuova versione si avvia al riavvio di Arke
-  pl: Nic się nie zmieni, dopóki nie wybierzesz aktualizacji; nowa wersja uruchomi się po ponownym uruchomieniu Arke
-  uk: Нічого не зміниться, доки ви не вирішите оновитися; нова версія запуститься після перезапуску Arke
-  sk: Nič sa nezmení, kým sa nerozhodnete aktualizovať; nová verzia sa spustí po reštarte Arke
-  cs: Nic se nezmění, dokud se nerozhodnete aktualizovat; nová verze se spustí po restartu Arke
+  en: "Nothing changes until you choose to update; the new version starts when Vaultage restarts"
+  zh-TW: "按下更新之前不會有任何變動；Vaultage 重新啟動後才會換成新版本"
+  zh-CN: "点击更新之前不会有任何变化；Vaultage 重启后才会换成新版本"
+  de: Es ändert sich nichts, bis Sie aktualisieren; die neue Version startet beim Neustart von Vaultage
+  es: No cambia nada hasta que decida actualizar; la nueva versión se inicia al reiniciar Vaultage
+  pt-BR: Nada muda até você escolher atualizar; a nova versão inicia quando o Vaultage reiniciar
+  ja: 更新を選ぶまで何も変わりません。新しいバージョンは Vaultage の再起動時に開始されます
+  ru: "Ничего не изменится, пока вы не решите обновиться; новая версия запустится при перезапуске Vaultage"
+  fr: "Rien ne change tant que vous ne choisissez pas de mettre à jour ; la nouvelle version démarre au redémarrage d'Vaultage"
+  ko: "업데이트를 선택하기 전까지는 아무것도 바뀌지 않습니다. 새 버전은 Vaultage를 다시 시작할 때 시작됩니다"
+  th: "จะไม่มีอะไรเปลี่ยนแปลงจนกว่าคุณจะเลือกอัปเดต รุ่นใหม่จะเริ่มทำงานเมื่อเริ่ม Vaultage ใหม่"
+  vi: Sẽ không có gì thay đổi cho đến khi bạn chọn cập nhật; phiên bản mới bắt đầu chạy khi Vaultage khởi động lại
+  it: Nulla cambia finché non scegli di aggiornare; la nuova versione si avvia al riavvio di Vaultage
+  pl: Nic się nie zmieni, dopóki nie wybierzesz aktualizacji; nowa wersja uruchomi się po ponownym uruchomieniu Vaultage
+  uk: Нічого не зміниться, доки ви не вирішите оновитися; нова версія запуститься після перезапуску Vaultage
+  sk: Nič sa nezmení, kým sa nerozhodnete aktualizovať; nová verzia sa spustí po reštarte Vaultage
+  cs: Nic se nezmění, dokud se nerozhodnete aktualizovat; nová verze se spustí po restartu Vaultage
 whats_new.title:
   en: "What's new"
   zh-TW: "新功能"
@@ -1050,23 +1050,23 @@ whats_new.title:
   sk: Čo je nové
   cs: Co je nového
 whats_new.in_version:
-  en: "What's new in Arke %{version}"
-  zh-TW: "Arke %{version} 的新功能"
-  zh-CN: "Arke %{version} 的新功能"
-  de: "Neu in Arke %{version}"
-  es: "Novedades de Arke %{version}"
-  pt-BR: "Novidades do Arke %{version}"
-  ja: "Arke %{version} の新機能"
-  ru: "Что нового в Arke %{version}"
-  fr: "Nouveautés d’Arke %{version}"
-  ko: "Arke %{version}의 새로운 기능"
-  th: "มีอะไรใหม่ใน Arke %{version}"
-  vi: "Có gì mới trong Arke %{version}"
-  it: "Novità di Arke %{version}"
-  pl: "Co nowego w Arke %{version}"
-  uk: "Що нового в Arke %{version}"
-  sk: "Čo je nové v Arke %{version}"
-  cs: "Co je nového v Arke %{version}"
+  en: "What's new in Vaultage %{version}"
+  zh-TW: "Vaultage %{version} 的新功能"
+  zh-CN: "Vaultage %{version} 的新功能"
+  de: "Neu in Vaultage %{version}"
+  es: "Novedades de Vaultage %{version}"
+  pt-BR: "Novidades do Vaultage %{version}"
+  ja: "Vaultage %{version} の新機能"
+  ru: "Что нового в Vaultage %{version}"
+  fr: "Nouveautés d’Vaultage %{version}"
+  ko: "Vaultage %{version}의 새로운 기능"
+  th: "มีอะไรใหม่ใน Vaultage %{version}"
+  vi: "Có gì mới trong Vaultage %{version}"
+  it: "Novità di Vaultage %{version}"
+  pl: "Co nowego w Vaultage %{version}"
+  uk: "Що нового в Vaultage %{version}"
+  sk: "Čo je nové v Vaultage %{version}"
+  cs: "Co je nového v Vaultage %{version}"
 whats_new.try:
   en: "Try it"
   zh-TW: "試試看"
@@ -1176,23 +1176,23 @@ whats_new.auto_desc:
   sk: Po aktualizácii raz otvorí kartu, ak nová verzia obsahuje hlavné novinky; ostatné aktualizácie zobrazia iba oznámenie
   cs: Po aktualizaci jednou otevře kartu, pokud nová verze obsahuje hlavní novinky; jiné aktualizace zobrazí jen oznámení
 whats_new.updated:
-  en: "Arke is now %{version}"
-  zh-TW: "Arke 已更新到 %{version}"
-  zh-CN: "Arke 已更新到 %{version}"
-  de: Arke ist jetzt %{version}
-  es: Arke ahora es %{version}
-  pt-BR: O Arke agora é %{version}
-  ja: Arke は %{version} になりました
-  ru: "Теперь Arke версии %{version}"
-  fr: "Arke est maintenant en version %{version}"
-  ko: "Arke가 %{version}이(가) 되었습니다"
-  th: "Arke เป็นรุ่น %{version} แล้ว"
-  vi: Arke hiện là %{version}
-  it: Arke è ora alla versione %{version}
-  pl: Arke ma teraz wersję %{version}
-  uk: Тепер Arke версії %{version}
-  sk: Arke má teraz verziu %{version}
-  cs: Arke je nyní ve verzi %{version}
+  en: "Vaultage is now %{version}"
+  zh-TW: "Vaultage 已更新到 %{version}"
+  zh-CN: "Vaultage 已更新到 %{version}"
+  de: Vaultage ist jetzt %{version}
+  es: Vaultage ahora es %{version}
+  pt-BR: O Vaultage agora é %{version}
+  ja: Vaultage は %{version} になりました
+  ru: "Теперь Vaultage версии %{version}"
+  fr: "Vaultage est maintenant en version %{version}"
+  ko: "Vaultage가 %{version}이(가) 되었습니다"
+  th: "Vaultage เป็นรุ่น %{version} แล้ว"
+  vi: Vaultage hiện là %{version}
+  it: Vaultage è ora alla versione %{version}
+  pl: Vaultage ma teraz wersję %{version}
+  uk: Тепер Vaultage версії %{version}
+  sk: Vaultage má teraz verziu %{version}
+  cs: Vaultage je nyní ve verzi %{version}
 whats_new.since:
   en: "What changed since %{version}"
   zh-TW: "自 %{version} 以來的改動"
@@ -1320,23 +1320,23 @@ whats_new.changelog:
   sk: Úplný zoznam zmien
   cs: Úplný seznam změn
 whats_new.star:
-  en: "If Arke is useful to you, a ⭐ on GitHub helps other people find it."
-  zh-TW: "覺得 Arke 好用的話，到 GitHub 點個 ⭐，能讓更多人找到它。"
-  zh-CN: "觉得 Arke 好用的话，到 GitHub 点个 ⭐，能让更多人找到它。"
-  de: "Wenn Arke Ihnen nützlich ist, hilft ein ⭐ auf GitHub anderen, es zu finden."
-  es: "Si Arke le resulta útil, una ⭐ en GitHub ayuda a que otras personas lo encuentren."
-  pt-BR: "Se o Arke for útil para você, uma ⭐ no GitHub ajuda outras pessoas a encontrá-lo."
-  ja: "Arke が役に立ったら、GitHub で ⭐ を付けると、ほかの人が見つけやすくなります。"
-  ru: "Если Arke вам полезен, звезда ⭐ на GitHub поможет другим найти его."
-  fr: "Si Arke vous est utile, une ⭐ sur GitHub aide d'autres personnes à le trouver."
-  ko: "Arke가 도움이 되었다면 GitHub에서 ⭐를 눌러 다른 사람들이 찾을 수 있게 도와주세요."
-  th: "หาก Arke มีประโยชน์กับคุณ การกด ⭐ บน GitHub ช่วยให้คนอื่นพบ Arke ได้ง่ายขึ้น"
-  vi: Nếu thấy Arke hữu ích, một ⭐ trên GitHub sẽ giúp nhiều người khác tìm thấy nó.
-  it: Se Arke ti è utile, una ⭐ su GitHub aiuta altre persone a trovarlo.
-  pl: Jeśli Arke jest przydatny, ⭐ na GitHubie pomoże innym go znaleźć.
-  uk: Якщо Arke вам корисний, ⭐ на GitHub допоможе іншим його знайти.
-  sk: Ak je Arke pre vás užitočný, ⭐ na GitHube pomôže ďalším ľuďom ho nájsť.
-  cs: Pokud je Arke užitečný, ⭐ na GitHubu pomůže ostatním ho najít.
+  en: "If Vaultage is useful to you, a ⭐ on GitHub helps other people find it."
+  zh-TW: "覺得 Vaultage 好用的話，到 GitHub 點個 ⭐，能讓更多人找到它。"
+  zh-CN: "觉得 Vaultage 好用的话，到 GitHub 点个 ⭐，能让更多人找到它。"
+  de: "Wenn Vaultage Ihnen nützlich ist, hilft ein ⭐ auf GitHub anderen, es zu finden."
+  es: "Si Vaultage le resulta útil, una ⭐ en GitHub ayuda a que otras personas lo encuentren."
+  pt-BR: "Se o Vaultage for útil para você, uma ⭐ no GitHub ajuda outras pessoas a encontrá-lo."
+  ja: "Vaultage が役に立ったら、GitHub で ⭐ を付けると、ほかの人が見つけやすくなります。"
+  ru: "Если Vaultage вам полезен, звезда ⭐ на GitHub поможет другим найти его."
+  fr: "Si Vaultage vous est utile, une ⭐ sur GitHub aide d'autres personnes à le trouver."
+  ko: "Vaultage가 도움이 되었다면 GitHub에서 ⭐를 눌러 다른 사람들이 찾을 수 있게 도와주세요."
+  th: "หาก Vaultage มีประโยชน์กับคุณ การกด ⭐ บน GitHub ช่วยให้คนอื่นพบ Vaultage ได้ง่ายขึ้น"
+  vi: Nếu thấy Vaultage hữu ích, một ⭐ trên GitHub sẽ giúp nhiều người khác tìm thấy nó.
+  it: Se Vaultage ti è utile, una ⭐ su GitHub aiuta altre persone a trovarlo.
+  pl: Jeśli Vaultage jest przydatny, ⭐ na GitHubie pomoże innym go znaleźć.
+  uk: Якщо Vaultage вам корисний, ⭐ на GitHub допоможе іншим його знайти.
+  sk: Ak je Vaultage pre vás užitočný, ⭐ na GitHube pomôže ďalším ľuďom ho nájsť.
+  cs: Pokud je Vaultage užitečný, ⭐ na GitHubu pomůže ostatním ho najít.
 whats_new.highlights:
   en: Highlights of this version
   zh-TW: 這版重點
@@ -1447,23 +1447,23 @@ whats_new.notice_open:
   cs: Zobrazit změny
 
 onboarding.welcome:
-  en: "Welcome to Arke"
-  zh-TW: "歡迎使用 Arke"
-  zh-CN: "欢迎使用 Arke"
-  de: "Willkommen bei Arke"
-  es: "Le damos la bienvenida a Arke"
-  pt-BR: "Boas-vindas ao Arke"
-  ja: "Arke へようこそ"
-  ru: "Добро пожаловать в Arke"
-  fr: "Bienvenue dans Arke"
-  ko: "Arke에 오신 것을 환영합니다"
-  th: "ยินดีต้อนรับสู่ Arke"
-  vi: Chào mừng bạn đến với Arke
-  it: Ti diamo il benvenuto in Arke
-  pl: Witamy w Arke
-  uk: Вітаємо в Arke
-  sk: Vitajte v Arke
-  cs: Vítejte v Arke
+  en: "Welcome to Vaultage"
+  zh-TW: "歡迎使用 Vaultage"
+  zh-CN: "欢迎使用 Vaultage"
+  de: "Willkommen bei Vaultage"
+  es: "Le damos la bienvenida a Vaultage"
+  pt-BR: "Boas-vindas ao Vaultage"
+  ja: "Vaultage へようこそ"
+  ru: "Добро пожаловать в Vaultage"
+  fr: "Bienvenue dans Vaultage"
+  ko: "Vaultage에 오신 것을 환영합니다"
+  th: "ยินดีต้อนรับสู่ Vaultage"
+  vi: Chào mừng bạn đến với Vaultage
+  it: Ti diamo il benvenuto in Vaultage
+  pl: Witamy w Vaultage
+  uk: Вітаємо в Vaultage
+  sk: Vitajte v Vaultage
+  cs: Vítejte v Vaultage
 
 
 onboarding.from_explorer:
@@ -1560,23 +1560,23 @@ onboarding.look_desc:
   sk: "Použije sa hneď, aj na tejto stránke."
   cs: "Použije se hned, i na této stránce."
 onboarding.connect_title:
-  en: "Open folders in Arke?"
-  zh-TW: "要用 Arke 開啟資料夾嗎？"
-  zh-CN: "要用 Arke 打开文件夹吗？"
-  de: "Ordner in Arke öffnen?"
-  es: "¿Abrir carpetas en Arke?"
-  pt-BR: "Abrir pastas no Arke?"
-  ja: "フォルダーを Arke で開きますか?"
-  ru: "Открывать папки в Arke?"
-  fr: "Ouvrir les dossiers dans Arke ?"
-  ko: "Arke에서 폴더를 여시겠습니까?"
-  th: "เปิดโฟลเดอร์ใน Arke ไหม"
-  vi: Mở thư mục bằng Arke?
-  it: Aprire le cartelle in Arke?
-  pl: Otwierać foldery w Arke?
-  uk: Відкривати папки в Arke?
-  sk: Otvárať priečinky v Arke?
-  cs: Otevírat složky v Arke?
+  en: "Open folders in Vaultage?"
+  zh-TW: "要用 Vaultage 開啟資料夾嗎？"
+  zh-CN: "要用 Vaultage 打开文件夹吗？"
+  de: "Ordner in Vaultage öffnen?"
+  es: "¿Abrir carpetas en Vaultage?"
+  pt-BR: "Abrir pastas no Vaultage?"
+  ja: "フォルダーを Vaultage で開きますか?"
+  ru: "Открывать папки в Vaultage?"
+  fr: "Ouvrir les dossiers dans Vaultage ?"
+  ko: "Vaultage에서 폴더를 여시겠습니까?"
+  th: "เปิดโฟลเดอร์ใน Vaultage ไหม"
+  vi: Mở thư mục bằng Vaultage?
+  it: Aprire le cartelle in Vaultage?
+  pl: Otwierać foldery w Vaultage?
+  uk: Відкривати папки в Vaultage?
+  sk: Otvárať priečinky v Vaultage?
+  cs: Otevírat složky v Vaultage?
 
 onboarding.takeover_off:
   en: "Keep File Explorer"
@@ -1617,41 +1617,41 @@ onboarding.takeover_off_linux:
   sk: Ponechať súčasného správcu súborov
   cs: Ponechat stávající správce souborů
 onboarding.takeover_off_desc:
-  en: "Arke opens only when you start it"
-  zh-TW: "只有自己啟動時才開 Arke"
-  zh-CN: "只有你自己启动时才打开 Arke"
-  de: "Arke öffnet sich nur, wenn Sie es starten"
-  es: "Arke solo se abre cuando usted lo inicia"
-  pt-BR: "O Arke só abre quando você o inicia"
-  ja: "Arke は自分で起動したときだけ開きます"
-  ru: "Arke открывается только когда вы его запускаете"
-  fr: "Arke ne s'ouvre que lorsque vous le lancez"
-  ko: "Arke는 직접 실행할 때만 열립니다"
-  th: "Arke จะเปิดเมื่อคุณเริ่มใช้งานเองเท่านั้น"
-  vi: Arke chỉ mở khi bạn tự khởi động nó
-  it: Arke si apre solo quando lo avvii tu
-  pl: Arke otwiera się tylko po jego uruchomieniu
-  uk: Arke відкривається, лише коли ви його запустите
-  sk: Arke sa otvorí iba po jeho spustení
-  cs: Arke se otevře, pouze když ho spustíte
+  en: "Vaultage opens only when you start it"
+  zh-TW: "只有自己啟動時才開 Vaultage"
+  zh-CN: "只有你自己启动时才打开 Vaultage"
+  de: "Vaultage öffnet sich nur, wenn Sie es starten"
+  es: "Vaultage solo se abre cuando usted lo inicia"
+  pt-BR: "O Vaultage só abre quando você o inicia"
+  ja: "Vaultage は自分で起動したときだけ開きます"
+  ru: "Vaultage открывается только когда вы его запускаете"
+  fr: "Vaultage ne s'ouvre que lorsque vous le lancez"
+  ko: "Vaultage는 직접 실행할 때만 열립니다"
+  th: "Vaultage จะเปิดเมื่อคุณเริ่มใช้งานเองเท่านั้น"
+  vi: Vaultage chỉ mở khi bạn tự khởi động nó
+  it: Vaultage si apre solo quando lo avvii tu
+  pl: Vaultage otwiera się tylko po jego uruchomieniu
+  uk: Vaultage відкривається, лише коли ви його запустите
+  sk: Vaultage sa otvorí iba po jeho spustení
+  cs: Vaultage se otevře, pouze když ho spustíte
 onboarding.takeover_folders_desc:
-  en: "Folders from other apps open in Arke"
-  zh-TW: "其他程式打開的資料夾改由 Arke 開啟"
-  zh-CN: "其他程序打开的文件夹改用 Arke 打开"
-  de: "Ordner aus anderen Apps öffnen sich in Arke"
-  es: "Las carpetas de otras aplicaciones se abren en Arke"
-  pt-BR: "Pastas de outros apps abrem no Arke"
-  ja: "ほかのアプリのフォルダーを Arke で開きます"
-  ru: "Папки из других приложений открываются в Arke"
-  fr: "Les dossiers d'autres applications s'ouvrent dans Arke"
-  ko: "다른 앱의 폴더를 Arke에서 엽니다"
-  th: "โฟลเดอร์จากแอปอื่นจะเปิดใน Arke"
-  vi: Thư mục từ các ứng dụng khác sẽ mở trong Arke
-  it: Le cartelle aperte da altre app si aprono in Arke
-  pl: Foldery z innych aplikacji otwierają się w Arke
-  uk: Папки з інших застосунків відкриваються в Arke
-  sk: Priečinky z iných aplikácií sa otvoria v Arke
-  cs: Složky z jiných aplikací se otevřou v Arke
+  en: "Folders from other apps open in Vaultage"
+  zh-TW: "其他程式打開的資料夾改由 Vaultage 開啟"
+  zh-CN: "其他程序打开的文件夹改用 Vaultage 打开"
+  de: "Ordner aus anderen Apps öffnen sich in Vaultage"
+  es: "Las carpetas de otras aplicaciones se abren en Vaultage"
+  pt-BR: "Pastas de outros apps abrem no Vaultage"
+  ja: "ほかのアプリのフォルダーを Vaultage で開きます"
+  ru: "Папки из других приложений открываются в Vaultage"
+  fr: "Les dossiers d'autres applications s'ouvrent dans Vaultage"
+  ko: "다른 앱의 폴더를 Vaultage에서 엽니다"
+  th: "โฟลเดอร์จากแอปอื่นจะเปิดใน Vaultage"
+  vi: Thư mục từ các ứng dụng khác sẽ mở trong Vaultage
+  it: Le cartelle aperte da altre app si aprono in Vaultage
+  pl: Foldery z innych aplikacji otwierają się w Vaultage
+  uk: Папки з інших застосунків відкриваються в Vaultage
+  sk: Priečinky z iných aplikácií sa otvoria v Vaultage
+  cs: Složky z jiných aplikací se otevřou v Vaultage
 onboarding.takeover_all:
   en: "Also Win+E"
   zh-TW: "連 Win+E 也是"
@@ -1671,43 +1671,43 @@ onboarding.takeover_all:
   sk: Aj Win+E
   cs: Také Win+E
 onboarding.takeover_all_desc:
-  en: "Win+E and the File Explorer icon open Arke too"
-  zh-TW: "Win+E 和工作列的檔案總管也開 Arke"
-  zh-CN: "Win+E 和任务栏的文件资源管理器也打开 Arke"
-  de: "Win+E und das Datei-Explorer-Symbol öffnen ebenfalls Arke"
-  es: "Win+E y el icono del Explorador también abren Arke"
-  pt-BR: "Win+E e o ícone do Explorador também abrem o Arke"
-  ja: "Win+E とエクスプローラーのアイコンでも Arke を開きます"
-  ru: "Win+E и значок Проводника тоже открывают Arke"
-  fr: "Win+E et l'icône de l'Explorateur de fichiers ouvrent aussi Arke"
-  ko: "Win+E와 파일 탐색기 아이콘으로도 Arke를 엽니다"
-  th: "Win+E และไอคอน File Explorer จะเปิด Arke ด้วย"
-  vi: Win+E và biểu tượng File Explorer cũng mở Arke
-  it: Win+E e l’icona di Esplora file aprono anche Arke
-  pl: Win+E i ikona Eksploratora plików również otwierają Arke
-  uk: Win+E і значок Провідника теж відкривають Arke
-  sk: Win+E a ikona Prieskumníka otvoria tiež Arke
-  cs: Win+E a ikona Průzkumníku souborů otevřou také Arke
+  en: "Win+E and the File Explorer icon open Vaultage too"
+  zh-TW: "Win+E 和工作列的檔案總管也開 Vaultage"
+  zh-CN: "Win+E 和任务栏的文件资源管理器也打开 Vaultage"
+  de: "Win+E und das Datei-Explorer-Symbol öffnen ebenfalls Vaultage"
+  es: "Win+E y el icono del Explorador también abren Vaultage"
+  pt-BR: "Win+E e o ícone do Explorador também abrem o Vaultage"
+  ja: "Win+E とエクスプローラーのアイコンでも Vaultage を開きます"
+  ru: "Win+E и значок Проводника тоже открывают Vaultage"
+  fr: "Win+E et l'icône de l'Explorateur de fichiers ouvrent aussi Vaultage"
+  ko: "Win+E와 파일 탐색기 아이콘으로도 Vaultage를 엽니다"
+  th: "Win+E และไอคอน File Explorer จะเปิด Vaultage ด้วย"
+  vi: Win+E và biểu tượng File Explorer cũng mở Vaultage
+  it: Win+E e l’icona di Esplora file aprono anche Vaultage
+  pl: Win+E i ikona Eksploratora plików również otwierają Vaultage
+  uk: Win+E і значок Провідника теж відкривають Vaultage
+  sk: Win+E a ikona Prieskumníka otvoria tiež Vaultage
+  cs: Win+E a ikona Průzkumníku souborů otevřou také Vaultage
 
 
 onboarding.background_needed:
-  en: "Needed to open folders in Arke"
-  zh-TW: "用 Arke 開啟資料夾時需要開著"
-  zh-CN: "用 Arke 打开文件夹时必须开启"
-  de: "Nötig, um Ordner in Arke zu öffnen"
-  es: "Necesario para abrir carpetas en Arke"
-  pt-BR: "Necessário para abrir pastas no Arke"
-  ja: "フォルダーを Arke で開くには必要です"
-  ru: "Нужно, чтобы открывать папки в Arke"
-  fr: "Nécessaire pour ouvrir les dossiers dans Arke"
-  ko: "Arke에서 폴더를 열려면 필요합니다"
-  th: "จำเป็นสำหรับการเปิดโฟลเดอร์ใน Arke"
-  vi: Cần có để mở thư mục bằng Arke
-  it: Necessario per aprire le cartelle in Arke
-  pl: Wymagane do otwierania folderów w Arke
-  uk: Потрібно для відкриття папок в Arke
-  sk: Potrebné na otváranie priečinkov v Arke
-  cs: Potřebné pro otevírání složek v Arke
+  en: "Needed to open folders in Vaultage"
+  zh-TW: "用 Vaultage 開啟資料夾時需要開著"
+  zh-CN: "用 Vaultage 打开文件夹时必须开启"
+  de: "Nötig, um Ordner in Vaultage zu öffnen"
+  es: "Necesario para abrir carpetas en Vaultage"
+  pt-BR: "Necessário para abrir pastas no Vaultage"
+  ja: "フォルダーを Vaultage で開くには必要です"
+  ru: "Нужно, чтобы открывать папки в Vaultage"
+  fr: "Nécessaire pour ouvrir les dossiers dans Vaultage"
+  ko: "Vaultage에서 폴더를 열려면 필요합니다"
+  th: "จำเป็นสำหรับการเปิดโฟลเดอร์ใน Vaultage"
+  vi: Cần có để mở thư mục bằng Vaultage
+  it: Necessario per aprire le cartelle in Vaultage
+  pl: Wymagane do otwierania folderów w Vaultage
+  uk: Потрібно для відкриття папок в Vaultage
+  sk: Potrebné na otváranie priečinkov v Vaultage
+  cs: Potřebné pro otevírání složek v Vaultage
 
 
 
@@ -1736,23 +1736,23 @@ onboarding.whats_new_title:
   sk: "Novinka: uvítacia stránka"
   cs: "Novinka: uvítací stránka"
 onboarding.whats_new_body:
-  en: "Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders."
-  zh-TW: "告訴 Arke 你之前用的檔案管理工具、選擇外觀與分頁位置，並決定是否用 Arke 開啟資料夾。"
-  zh-CN: "告诉 Arke 你之前用的文件管理器、选择外观与标签页位置，并决定是否用 Arke 打开文件夹。"
-  de: "Sagen Sie Arke, welchen Dateimanager Sie bisher benutzt haben, wählen Sie das Aussehen und die Position der Registerkarten und ob Arke Ihre Ordner öffnet."
-  es: "Indique a Arke qué administrador de archivos usaba, elija una apariencia y dónde van las pestañas, y decida si Arke abre sus carpetas."
-  pt-BR: "Diga ao Arke qual gerenciador de arquivos você usava, escolha a aparência e onde ficam as guias, e decida se o Arke abre suas pastas."
-  ja: "これまでのファイル マネージャーを選び、外観とタブの位置を決めて、フォルダーを Arke で開くかどうかを選べます。"
-  ru: "Укажите Arke, каким файловым менеджером вы пользовались раньше, выберите оформление и расположение вкладок и решите, будет ли Arke открывать ваши папки."
-  fr: "Indiquez à Arke quel gestionnaire de fichiers vous utilisiez, choisissez une apparence et l'emplacement des onglets, puis décidez si Arke ouvre vos dossiers."
-  ko: "이전에 사용하던 파일 관리자를 알려 주고, 모양과 탭 위치를 고르고, Arke에서 폴더를 열지 선택하세요."
-  th: "บอก Arke ว่าก่อนหน้านี้คุณใช้โปรแกรมจัดการไฟล์ใด เลือกรูปลักษณ์และตำแหน่งของแท็บ และเลือกว่าจะให้ Arke เปิดโฟลเดอร์ของคุณหรือไม่"
-  vi: Cho Arke biết trước đây bạn dùng trình quản lý tệp nào, chọn giao diện và vị trí của các thẻ, rồi chọn có để Arke mở thư mục của bạn hay không.
-  it: Indica ad Arke quale gestore file usavi prima, scegli l’aspetto e dove vanno le schede, e decidi se Arke deve aprire le tue cartelle.
-  pl: Powiedz Arke, z jakiego menedżera plików korzystano wcześniej, wybierz wygląd i miejsce kart oraz zdecyduj, czy Arke ma otwierać foldery.
-  uk: Скажіть Arke, яким файловим менеджером ви користувалися, виберіть вигляд і розташування вкладок та вирішіть, чи відкриватиме Arke ваші папки.
-  sk: Povedzte Arke, aký správca súborov ste používali predtým, vyberte vzhľad a umiestnenie kariet a rozhodnite, či má Arke otvárať vaše priečinky.
-  cs: Řekněte Arke, jaký správce souborů jste dříve používali, vyberte vzhled a umístění karet a rozhodněte, zda má Arke otevírat vaše složky.
+  en: "Tell Vaultage which file manager you used before, pick a look and where the tabs go, and choose whether Vaultage opens your folders."
+  zh-TW: "告訴 Vaultage 你之前用的檔案管理工具、選擇外觀與分頁位置，並決定是否用 Vaultage 開啟資料夾。"
+  zh-CN: "告诉 Vaultage 你之前用的文件管理器、选择外观与标签页位置，并决定是否用 Vaultage 打开文件夹。"
+  de: "Sagen Sie Vaultage, welchen Dateimanager Sie bisher benutzt haben, wählen Sie das Aussehen und die Position der Registerkarten und ob Vaultage Ihre Ordner öffnet."
+  es: "Indique a Vaultage qué administrador de archivos usaba, elija una apariencia y dónde van las pestañas, y decida si Vaultage abre sus carpetas."
+  pt-BR: "Diga ao Vaultage qual gerenciador de arquivos você usava, escolha a aparência e onde ficam as guias, e decida se o Vaultage abre suas pastas."
+  ja: "これまでのファイル マネージャーを選び、外観とタブの位置を決めて、フォルダーを Vaultage で開くかどうかを選べます。"
+  ru: "Укажите Vaultage, каким файловым менеджером вы пользовались раньше, выберите оформление и расположение вкладок и решите, будет ли Vaultage открывать ваши папки."
+  fr: "Indiquez à Vaultage quel gestionnaire de fichiers vous utilisiez, choisissez une apparence et l'emplacement des onglets, puis décidez si Vaultage ouvre vos dossiers."
+  ko: "이전에 사용하던 파일 관리자를 알려 주고, 모양과 탭 위치를 고르고, Vaultage에서 폴더를 열지 선택하세요."
+  th: "บอก Vaultage ว่าก่อนหน้านี้คุณใช้โปรแกรมจัดการไฟล์ใด เลือกรูปลักษณ์และตำแหน่งของแท็บ และเลือกว่าจะให้ Vaultage เปิดโฟลเดอร์ของคุณหรือไม่"
+  vi: Cho Vaultage biết trước đây bạn dùng trình quản lý tệp nào, chọn giao diện và vị trí của các thẻ, rồi chọn có để Vaultage mở thư mục của bạn hay không.
+  it: Indica ad Vaultage quale gestore file usavi prima, scegli l’aspetto e dove vanno le schede, e decidi se Vaultage deve aprire le tue cartelle.
+  pl: Powiedz Vaultage, z jakiego menedżera plików korzystano wcześniej, wybierz wygląd i miejsce kart oraz zdecyduj, czy Vaultage ma otwierać foldery.
+  uk: Скажіть Vaultage, яким файловим менеджером ви користувалися, виберіть вигляд і розташування вкладок та вирішіть, чи відкриватиме Vaultage ваші папки.
+  sk: Povedzte Vaultage, aký správca súborov ste používali predtým, vyberte vzhľad a umiestnenie kariet a rozhodnite, či má Vaultage otvárať vaše priečinky.
+  cs: Řekněte Vaultage, jaký správce souborů jste dříve používali, vyberte vzhled a umístění karet a rozhodněte, zda má Vaultage otevírat vaše složky.
 onboarding.whats_new_open:
   en: "Open the welcome page"
   zh-TW: "開啟歡迎頁"
@@ -1790,23 +1790,23 @@ onboarding.settings_title:
   sk: Uvítacia stránka
   cs: Uvítací stránka
 onboarding.settings_desc:
-  en: "Where you're coming from, the look, and how Arke opens folders"
-  zh-TW: "之前用的工具、外觀，以及 Arke 如何開啟資料夾"
-  zh-CN: "之前用的工具、外观，以及 Arke 如何打开文件夹"
-  de: "Bisheriger Dateimanager, Aussehen und wie Arke Ordner öffnet"
-  es: "De dónde viene, la apariencia y cómo abre Arke las carpetas"
-  pt-BR: "De onde você vem, a aparência e como o Arke abre pastas"
-  ja: "以前のツール、外観、Arke でフォルダーを開く方法"
-  ru: "Чем вы пользовались раньше, оформление и способ открытия папок в Arke"
-  fr: "D'où vous venez, l'apparence et la façon dont Arke ouvre les dossiers"
-  ko: "이전에 사용하던 도구, 모양, Arke에서 폴더를 여는 방법"
-  th: "โปรแกรมที่คุณย้ายมา รูปลักษณ์ และวิธีที่ Arke เปิดโฟลเดอร์"
-  vi: Công cụ bạn dùng trước đây, giao diện và cách Arke mở thư mục
-  it: Da dove arrivi, l’aspetto e come Arke apre le cartelle
-  pl: Skąd przychodzisz, wygląd i sposób otwierania folderów przez Arke
-  uk: Звідки ви прийшли, вигляд і спосіб відкриття папок в Arke
-  sk: Odkiaľ prichádzate, vzhľad a spôsob, akým Arke otvára priečinky
-  cs: Odkud přicházíte, vzhled a způsob, jakým Arke otevírá složky
+  en: "Where you're coming from, the look, and how Vaultage opens folders"
+  zh-TW: "之前用的工具、外觀，以及 Vaultage 如何開啟資料夾"
+  zh-CN: "之前用的工具、外观，以及 Vaultage 如何打开文件夹"
+  de: "Bisheriger Dateimanager, Aussehen und wie Vaultage Ordner öffnet"
+  es: "De dónde viene, la apariencia y cómo abre Vaultage las carpetas"
+  pt-BR: "De onde você vem, a aparência e como o Vaultage abre pastas"
+  ja: "以前のツール、外観、Vaultage でフォルダーを開く方法"
+  ru: "Чем вы пользовались раньше, оформление и способ открытия папок в Vaultage"
+  fr: "D'où vous venez, l'apparence et la façon dont Vaultage ouvre les dossiers"
+  ko: "이전에 사용하던 도구, 모양, Vaultage에서 폴더를 여는 방법"
+  th: "โปรแกรมที่คุณย้ายมา รูปลักษณ์ และวิธีที่ Vaultage เปิดโฟลเดอร์"
+  vi: Công cụ bạn dùng trước đây, giao diện và cách Vaultage mở thư mục
+  it: Da dove arrivi, l’aspetto e come Vaultage apre le cartelle
+  pl: Skąd przychodzisz, wygląd i sposób otwierania folderów przez Vaultage
+  uk: Звідки ви прийшли, вигляд і спосіб відкриття папок в Vaultage
+  sk: Odkiaľ prichádzate, vzhľad a spôsob, akým Vaultage otvára priečinky
+  cs: Odkud přicházíte, vzhled a způsob, jakým Vaultage otevírá složky
 onboarding.settings_open:
   en: "Reopen"
   zh-TW: "重新開啟"
@@ -1881,23 +1881,23 @@ welcome.step_habits:
   sk: "Zvyky"
   cs: "Zvyky"
 welcome.step_know:
-  en: "Get to know Arke"
-  zh-TW: "認識 Arke"
-  zh-CN: "认识 Arke"
-  de: "Arke kennenlernen"
-  es: "Conozca Arke"
-  pt-BR: "Conheça o Arke"
-  ja: "Arke を知る"
-  ru: "Знакомство с Arke"
-  fr: "Découvrir Arke"
-  ko: "Arke 알아보기"
-  th: "รู้จัก Arke"
-  vi: "Làm quen với Arke"
-  it: "Scopri Arke"
-  pl: "Poznaj Arke"
-  uk: "Знайомство з Arke"
-  sk: "Spoznajte Arke"
-  cs: "Poznejte Arke"
+  en: "Get to know Vaultage"
+  zh-TW: "認識 Vaultage"
+  zh-CN: "认识 Vaultage"
+  de: "Vaultage kennenlernen"
+  es: "Conozca Vaultage"
+  pt-BR: "Conheça o Vaultage"
+  ja: "Vaultage を知る"
+  ru: "Знакомство с Vaultage"
+  fr: "Découvrir Vaultage"
+  ko: "Vaultage 알아보기"
+  th: "รู้จัก Vaultage"
+  vi: "Làm quen với Vaultage"
+  it: "Scopri Vaultage"
+  pl: "Poznaj Vaultage"
+  uk: "Знайомство з Vaultage"
+  sk: "Spoznajte Vaultage"
+  cs: "Poznejte Vaultage"
 welcome.next:
   en: "Next"
   zh-TW: "下一步"
@@ -2388,41 +2388,41 @@ welcome.sum_connect:
   cs: Otevírání složek
 
 welcome.source_arke:
-  en: "Arke's own way"
-  zh-TW: "Arke 原本的樣子"
-  zh-CN: "Arke 原本的样子"
-  de: "Wie Arke von Haus aus ist"
-  es: "Tal como viene Arke"
-  pt-BR: "O jeito do Arke"
-  ja: "Arke の標準"
-  ru: "Как задумано в Arke"
-  fr: "Arke tel qu'il est conçu"
-  ko: "Arke 기본 방식"
-  th: "แบบของ Arke เอง"
-  vi: "Kiểu riêng của Arke"
-  it: "Lo stile di Arke"
-  pl: "Domyślny układ Arke"
-  uk: "Як задумано в Arke"
-  sk: "Pôvodný štýl Arke"
-  cs: "Původní styl Arke"
+  en: "Vaultage's own way"
+  zh-TW: "Vaultage 原本的樣子"
+  zh-CN: "Vaultage 原本的样子"
+  de: "Wie Vaultage von Haus aus ist"
+  es: "Tal como viene Vaultage"
+  pt-BR: "O jeito do Vaultage"
+  ja: "Vaultage の標準"
+  ru: "Как задумано в Vaultage"
+  fr: "Vaultage tel qu'il est conçu"
+  ko: "Vaultage 기본 방식"
+  th: "แบบของ Vaultage เอง"
+  vi: "Kiểu riêng của Vaultage"
+  it: "Lo stile di Vaultage"
+  pl: "Domyślny układ Vaultage"
+  uk: "Як задумано в Vaultage"
+  sk: "Pôvodný štýl Vaultage"
+  cs: "Původní styl Vaultage"
 welcome.source_keep:
-  en: "Arke's settings stay as they are."
-  zh-TW: "Arke 的設定維持不變。"
-  zh-CN: "Arke 的设置保持不变。"
-  de: "Die Einstellungen von Arke bleiben, wie sie sind."
-  es: "La configuración de Arke se queda como está."
-  pt-BR: "As configurações do Arke ficam como estão."
-  ja: "Arke の設定はそのままです。"
-  ru: "Параметры Arke остаются как есть."
-  fr: "Les paramètres d'Arke restent inchangés."
-  ko: "Arke의 설정은 그대로 유지됩니다."
-  th: "การตั้งค่าของ Arke จะไม่เปลี่ยนแปลง"
-  vi: Cài đặt của Arke được giữ nguyên.
-  it: Le impostazioni di Arke restano invariate.
-  pl: Ustawienia Arke pozostają bez zmian.
-  uk: Налаштування Arke лишаються без змін.
-  sk: Nastavenia Arke zostanú nezmenené.
-  cs: Nastavení Arke zůstanou beze změny.
+  en: "Vaultage's settings stay as they are."
+  zh-TW: "Vaultage 的設定維持不變。"
+  zh-CN: "Vaultage 的设置保持不变。"
+  de: "Die Einstellungen von Vaultage bleiben, wie sie sind."
+  es: "La configuración de Vaultage se queda como está."
+  pt-BR: "As configurações do Vaultage ficam como estão."
+  ja: "Vaultage の設定はそのままです。"
+  ru: "Параметры Vaultage остаются как есть."
+  fr: "Les paramètres d'Vaultage restent inchangés."
+  ko: "Vaultage의 설정은 그대로 유지됩니다."
+  th: "การตั้งค่าของ Vaultage จะไม่เปลี่ยนแปลง"
+  vi: Cài đặt của Vaultage được giữ nguyên.
+  it: Le impostazioni di Vaultage restano invariate.
+  pl: Ustawienia Vaultage pozostają bez zmian.
+  uk: Налаштування Vaultage лишаються без змін.
+  sk: Nastavenia Vaultage zostanú nezmenené.
+  cs: Nastavení Vaultage zůstanou beze změny.
 
 
 

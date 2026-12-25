@@ -190,7 +190,7 @@ fn about_header() -> AnyElement {
                     div()
                         .text_size(theme::fs_20())
                         .font_weight(theme::FW_STRONG)
-                        .child(readable("Arke")),
+                        .child(readable("Vaultage")),
                 )
                 .child(
                     div()
@@ -246,6 +246,15 @@ fn about_legal() -> AnyElement {
                 .debug_selector(|| "about-copyright".to_owned())
                 .w_full()
                 .child(readable(crate::build_info::COPYRIGHT)),
+        )
+        .child(
+            div()
+                .debug_selector(|| "about-vaultage".to_owned())
+                .w_full()
+                .child(readable(
+                    "Vaultage: a fork of Arke, AGPL-3.0-only, with additional terms under section 7 \
+                     (see NOTICE and TRADEMARK.md).",
+                )),
         )
         .child(
             div()

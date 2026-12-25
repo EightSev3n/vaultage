@@ -618,23 +618,23 @@ material.solid:
   sk: Plný
   cs: Plný
 accent.arke:
-  en: Arke orange
-  zh-TW: Arke 橘
-  zh-CN: Arke 橙
-  de: Arke-Orange
-  es: Naranja Arke
-  pt-BR: Laranja Arke
-  ja: Arke オレンジ
-  ru: "Оранжевый Arke"
-  fr: "Orange Arke"
-  ko: "Arke 주황"
-  th: "ส้ม Arke"
-  vi: Cam Arke
-  it: Arancione Arke
-  pl: Pomarańczowy Arke
-  uk: Помаранчевий Arke
-  sk: Oranžová Arke
-  cs: Oranžová Arke
+  en: Vaultage orange
+  zh-TW: Vaultage 橘
+  zh-CN: Vaultage 橙
+  de: Vaultage-Orange
+  es: Naranja Vaultage
+  pt-BR: Laranja Vaultage
+  ja: Vaultage オレンジ
+  ru: "Оранжевый Vaultage"
+  fr: "Orange Vaultage"
+  ko: "Vaultage 주황"
+  th: "ส้ม Vaultage"
+  vi: Cam Vaultage
+  it: Arancione Vaultage
+  pl: Pomarańczowy Vaultage
+  uk: Помаранчевий Vaultage
+  sk: Oranžová Vaultage
+  cs: Oranžová Vaultage
 accent.blue:
   en: Blue
   zh-TW: "藍色"
@@ -816,23 +816,23 @@ settings.font:
   sk: Písmo
   cs: Písmo
 settings.font_sample:
-  en: "Arke File Explorer Aa 123"
-  zh-TW: "Arke 檔案總管 Aa 123"
-  zh-CN: "Arke 文件管理器 Aa 123"
-  de: Arke Datei-Explorer Aa 123
-  es: Arke Explorador de archivos Aa 123
-  pt-BR: Arke Explorador de Arquivos Aa 123
-  ja: Arke エクスプローラー Aa 123
-  ru: "Arke Проводник Aa 123"
-  fr: "Arke Explorateur de fichiers Aa 123"
-  ko: "Arke 파일 탐색기 Aa 123"
-  th: "Arke File Explorer Aa 123"
-  vi: Arke File Explorer Aa 123
-  it: Arke Esplora file Aa 123
-  pl: Arke Eksplorator plików Aa 123
-  uk: Arke Файловий провідник Aa 123
-  sk: Arke Prieskumník Aa 123
-  cs: Arke Průzkumník souborů Aa 123
+  en: "Vaultage File Explorer Aa 123"
+  zh-TW: "Vaultage 檔案總管 Aa 123"
+  zh-CN: "Vaultage 文件管理器 Aa 123"
+  de: Vaultage Datei-Explorer Aa 123
+  es: Vaultage Explorador de archivos Aa 123
+  pt-BR: Vaultage Explorador de Arquivos Aa 123
+  ja: Vaultage エクスプローラー Aa 123
+  ru: "Vaultage Проводник Aa 123"
+  fr: "Vaultage Explorateur de fichiers Aa 123"
+  ko: "Vaultage 파일 탐색기 Aa 123"
+  th: "Vaultage File Explorer Aa 123"
+  vi: Vaultage File Explorer Aa 123
+  it: Vaultage Esplora file Aa 123
+  pl: Vaultage Eksplorator plików Aa 123
+  uk: Vaultage Файловий провідник Aa 123
+  sk: Vaultage Prieskumník Aa 123
+  cs: Vaultage Průzkumník souborů Aa 123
 settings.font_default:
   en: Default
   zh-TW: 預設
@@ -1086,23 +1086,23 @@ settings.background_preview:
   sk: "Ukážka vľavo: zoznam súborov nad obrázkom pri tejto nepriehľadnosti"
   cs: "Náhled vlevo: seznam souborů nad obrázkem při této neprůhlednosti"
 settings.background_hint:
-  en: "You can also right-click an image › Set as Arke background"
-  zh-TW: "也可以在圖片上按右鍵 →「設為 Arke 背景」"
-  zh-CN: "也可以右键单击图片 →“设为 Arke 背景”"
-  de: Sie können auch ein Bild mit der rechten Maustaste anklicken › Als Arke-Hintergrund festlegen
-  es: También puede hacer clic derecho en una imagen › Establecer como fondo de Arke
-  pt-BR: Você também pode clicar com o botão direito em uma imagem › Definir como plano de fundo do Arke
-  ja: 画像を右クリック › Arke の背景に設定 でも設定できます
-  ru: "Можно также щелкнуть изображение правой кнопкой › Сделать фоном Arke"
-  fr: "Vous pouvez aussi faire un clic droit sur une image › Définir comme arrière-plan d'Arke"
-  ko: "이미지를 마우스 오른쪽 단추로 클릭하고 'Arke 배경으로 설정'을 선택해도 됩니다"
-  th: "คุณยังสามารถคลิกขวาที่รูปภาพ › ตั้งเป็นพื้นหลัง Arke"
-  vi: Bạn cũng có thể bấm chuột phải vào hình ảnh › Đặt làm nền của Arke
-  it: Puoi anche fare clic con il pulsante destro su un’immagine › Imposta come sfondo di Arke
-  pl: Możesz też kliknąć obraz prawym przyciskiem › Ustaw jako tło Arke
-  uk: Також можна клацнути зображення правою кнопкою › Зробити фоном Arke
-  sk: Môžete tiež kliknúť pravým tlačidlom na obrázok › Nastaviť ako pozadie Arke
-  cs: Můžete také kliknout pravým tlačítkem na obrázek › Nastavit jako pozadí Arke
+  en: "You can also right-click an image › Set as Vaultage background"
+  zh-TW: "也可以在圖片上按右鍵 →「設為 Vaultage 背景」"
+  zh-CN: "也可以右键单击图片 →“设为 Vaultage 背景”"
+  de: Sie können auch ein Bild mit der rechten Maustaste anklicken › Als Vaultage-Hintergrund festlegen
+  es: También puede hacer clic derecho en una imagen › Establecer como fondo de Vaultage
+  pt-BR: Você também pode clicar com o botão direito em uma imagem › Definir como plano de fundo do Vaultage
+  ja: 画像を右クリック › Vaultage の背景に設定 でも設定できます
+  ru: "Можно также щелкнуть изображение правой кнопкой › Сделать фоном Vaultage"
+  fr: "Vous pouvez aussi faire un clic droit sur une image › Définir comme arrière-plan d'Vaultage"
+  ko: "이미지를 마우스 오른쪽 단추로 클릭하고 'Vaultage 배경으로 설정'을 선택해도 됩니다"
+  th: "คุณยังสามารถคลิกขวาที่รูปภาพ › ตั้งเป็นพื้นหลัง Vaultage"
+  vi: Bạn cũng có thể bấm chuột phải vào hình ảnh › Đặt làm nền của Vaultage
+  it: Puoi anche fare clic con il pulsante destro su un’immagine › Imposta come sfondo di Vaultage
+  pl: Możesz też kliknąć obraz prawym przyciskiem › Ustaw jako tło Vaultage
+  uk: Також можна клацнути зображення правою кнопкою › Зробити фоном Vaultage
+  sk: Môžete tiež kliknúť pravým tlačidlom na obrázok › Nastaviť ako pozadie Vaultage
+  cs: Můžete také kliknout pravým tlačítkem na obrázek › Nastavit jako pozadí Vaultage
 settings.checkboxes:
   en: Item check boxes
   zh-TW: 顯示核取方塊
@@ -2328,23 +2328,23 @@ report.saved:
   sk: "Uložené: %{path}"
   cs: "Uloženo: %{path}"
 report.file_stem:
-  en: Arke problem report
-  zh-TW: Arke 問題回報
-  zh-CN: Arke 问题反馈
-  de: Arke-Problembericht
-  es: Informe de problema de Arke
-  pt-BR: Relatório de problema do Arke
-  ja: Arke 問題レポート
-  ru: "Отчет о проблеме Arke"
-  fr: "Rapport de problème Arke"
-  ko: "Arke 문제 보고서"
-  th: "รายงานปัญหา Arke"
-  vi: Báo cáo sự cố Arke
-  it: Segnalazione problema Arke
-  pl: Zgłoszenie problemu Arke
-  uk: Звіт про проблему Arke
-  sk: Hlásenie problému Arke
-  cs: Hlášení problému Arke
+  en: Vaultage problem report
+  zh-TW: Vaultage 問題回報
+  zh-CN: Vaultage 问题反馈
+  de: Vaultage-Problembericht
+  es: Informe de problema de Vaultage
+  pt-BR: Relatório de problema do Vaultage
+  ja: Vaultage 問題レポート
+  ru: "Отчет о проблеме Vaultage"
+  fr: "Rapport de problème Vaultage"
+  ko: "Vaultage 문제 보고서"
+  th: "รายงานปัญหา Vaultage"
+  vi: Báo cáo sự cố Vaultage
+  it: Segnalazione problema Vaultage
+  pl: Zgłoszenie problemu Vaultage
+  uk: Звіт про проблему Vaultage
+  sk: Hlásenie problému Vaultage
+  cs: Hlášení problému Vaultage
 report.environment:
   en: Environment
   zh-TW: 環境
@@ -2382,23 +2382,23 @@ report.settings:
   sk: Nastavenia
   cs: Nastavení
 report.shell:
-  en: "Open folders in Arke and Win+E"
-  zh-TW: "用 Arke 開啟資料夾與 Win+E"
-  zh-CN: "用 Arke 打开文件夹与 Win+E"
-  de: Ordner in Arke öffnen und Win+E
-  es: Abrir carpetas en Arke y Win+E
-  pt-BR: Abrir pastas no Arke e Win+E
-  ja: Arke でフォルダーを開く / Win+E
-  ru: "Открывать папки в Arke и Win+E"
-  fr: "Ouvrir les dossiers dans Arke et Win+E"
-  ko: "Arke로 폴더 열기 / Win+E"
-  th: "เปิดโฟลเดอร์ใน Arke และ Win+E"
-  vi: Mở thư mục bằng Arke và Win+E
-  it: Apertura delle cartelle in Arke e Win+E
-  pl: Otwieranie folderów w Arke i Win+E
-  uk: Відкривати папки в Arke і Win+E
-  sk: Otváranie priečinkov v Arke a Win+E
-  cs: Otevírání složek v Arke a Win+E
+  en: "Open folders in Vaultage and Win+E"
+  zh-TW: "用 Vaultage 開啟資料夾與 Win+E"
+  zh-CN: "用 Vaultage 打开文件夹与 Win+E"
+  de: Ordner in Vaultage öffnen und Win+E
+  es: Abrir carpetas en Vaultage y Win+E
+  pt-BR: Abrir pastas no Vaultage e Win+E
+  ja: Vaultage でフォルダーを開く / Win+E
+  ru: "Открывать папки в Vaultage и Win+E"
+  fr: "Ouvrir les dossiers dans Vaultage et Win+E"
+  ko: "Vaultage로 폴더 열기 / Win+E"
+  th: "เปิดโฟลเดอร์ใน Vaultage และ Win+E"
+  vi: Mở thư mục bằng Vaultage và Win+E
+  it: Apertura delle cartelle in Vaultage e Win+E
+  pl: Otwieranie folderów w Vaultage i Win+E
+  uk: Відкривати папки в Vaultage і Win+E
+  sk: Otváranie priečinkov v Vaultage a Win+E
+  cs: Otevírání složek v Vaultage a Win+E
 report.security:
   en: Security software
   zh-TW: 安全性軟體
@@ -2670,59 +2670,59 @@ backup.import_title:
   sk: Importovať
   cs: Import
 backup.import_desc:
-  en: "Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Arke settings"
-  zh-TW: "瀏覽選擇 .json 檔，或貼上路徑後按 Enter；也可以在檔案上按右鍵 →「匯入 Arke 設定」"
-  zh-CN: "浏览选择 .json 文件，或粘贴路径后按 Enter；也可以右键单击该文件 →“导入 Arke 设置”"
-  de: Wählen Sie eine .json-Datei aus oder fügen Sie ihren Pfad ein und drücken Sie die Eingabetaste. Sie können auch mit der rechten Maustaste auf die Datei klicken › Als Arke-Einstellungen importieren
-  es: Busque un archivo .json o pegue su ruta y presione Intro. También puede hacer clic derecho en el archivo › Importar como configuración de Arke
-  pt-BR: Procure um arquivo .json ou cole o caminho e pressione Enter. Você também pode clicar com o botão direito no arquivo › Importar como configurações do Arke
-  ja: ".json ファイルを参照するか、パスを貼り付けて Enter を押してください。ファイルを右クリック › Arke の設定としてインポート でも可能です"
-  ru: "Выберите файл .json или вставьте путь к нему и нажмите Enter. Можно также щелкнуть файл правой кнопкой › Импортировать как параметры Arke"
-  fr: "Parcourez pour choisir un fichier .json ou collez son chemin et appuyez sur Entrée. Vous pouvez aussi faire un clic droit sur le fichier › Importer comme paramètres d'Arke"
-  ko: ".json 파일을 찾아보거나 경로를 붙여넣고 Enter 키를 누르세요. 파일을 마우스 오른쪽 단추로 클릭하고 'Arke 설정으로 가져오기'를 선택해도 됩니다"
-  th: "เรียกดูไฟล์ .json หรือวางพาธแล้วกด Enter คุณยังสามารถคลิกขวาที่ไฟล์ › นำเข้าเป็นการตั้งค่า Arke"
-  vi: Duyệt tìm tệp .json hoặc dán đường dẫn của nó rồi nhấn Enter. Bạn cũng có thể bấm chuột phải vào tệp › Nhập làm cài đặt Arke
-  it: Cerca un file .json o incolla il percorso e premi Invio. Puoi anche fare clic con il pulsante destro sul file › Importa come impostazioni di Arke
-  pl: Wskaż plik .json lub wklej jego ścieżkę i naciśnij Enter. Możesz też kliknąć plik prawym przyciskiem › Importuj jako ustawienia Arke
-  uk: Виберіть файл .json або вставте шлях і натисніть Enter. Також можна клацнути файл правою кнопкою › Імпортувати як налаштування Arke
-  sk: Vyhľadajte súbor .json alebo prilepte jeho cestu a stlačte Enter. Môžete tiež kliknúť pravým tlačidlom na súbor › Importovať ako nastavenia Arke
-  cs: Vyhledejte soubor .json nebo vložte jeho cestu a stiskněte Enter. Můžete také kliknout na soubor pravým tlačítkem › Importovat jako nastavení Arke
+  en: "Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Vaultage settings"
+  zh-TW: "瀏覽選擇 .json 檔，或貼上路徑後按 Enter；也可以在檔案上按右鍵 →「匯入 Vaultage 設定」"
+  zh-CN: "浏览选择 .json 文件，或粘贴路径后按 Enter；也可以右键单击该文件 →“导入 Vaultage 设置”"
+  de: Wählen Sie eine .json-Datei aus oder fügen Sie ihren Pfad ein und drücken Sie die Eingabetaste. Sie können auch mit der rechten Maustaste auf die Datei klicken › Als Vaultage-Einstellungen importieren
+  es: Busque un archivo .json o pegue su ruta y presione Intro. También puede hacer clic derecho en el archivo › Importar como configuración de Vaultage
+  pt-BR: Procure um arquivo .json ou cole o caminho e pressione Enter. Você também pode clicar com o botão direito no arquivo › Importar como configurações do Vaultage
+  ja: ".json ファイルを参照するか、パスを貼り付けて Enter を押してください。ファイルを右クリック › Vaultage の設定としてインポート でも可能です"
+  ru: "Выберите файл .json или вставьте путь к нему и нажмите Enter. Можно также щелкнуть файл правой кнопкой › Импортировать как параметры Vaultage"
+  fr: "Parcourez pour choisir un fichier .json ou collez son chemin et appuyez sur Entrée. Vous pouvez aussi faire un clic droit sur le fichier › Importer comme paramètres d'Vaultage"
+  ko: ".json 파일을 찾아보거나 경로를 붙여넣고 Enter 키를 누르세요. 파일을 마우스 오른쪽 단추로 클릭하고 'Vaultage 설정으로 가져오기'를 선택해도 됩니다"
+  th: "เรียกดูไฟล์ .json หรือวางพาธแล้วกด Enter คุณยังสามารถคลิกขวาที่ไฟล์ › นำเข้าเป็นการตั้งค่า Vaultage"
+  vi: Duyệt tìm tệp .json hoặc dán đường dẫn của nó rồi nhấn Enter. Bạn cũng có thể bấm chuột phải vào tệp › Nhập làm cài đặt Vaultage
+  it: Cerca un file .json o incolla il percorso e premi Invio. Puoi anche fare clic con il pulsante destro sul file › Importa come impostazioni di Vaultage
+  pl: Wskaż plik .json lub wklej jego ścieżkę i naciśnij Enter. Możesz też kliknąć plik prawym przyciskiem › Importuj jako ustawienia Vaultage
+  uk: Виберіть файл .json або вставте шлях і натисніть Enter. Також можна клацнути файл правою кнопкою › Імпортувати як налаштування Vaultage
+  sk: Vyhľadajte súbor .json alebo prilepte jeho cestu a stlačte Enter. Môžete tiež kliknúť pravým tlačidlom na súbor › Importovať ako nastavenia Vaultage
+  cs: Vyhledejte soubor .json nebo vložte jeho cestu a stiskněte Enter. Můžete také kliknout na soubor pravým tlačítkem › Importovat jako nastavení Vaultage
 backup.pick_title:
-  en: Choose an Arke settings file
-  zh-TW: 選擇 Arke 設定檔
-  zh-CN: 选择 Arke 设置文件
-  de: Arke-Einstellungsdatei auswählen
-  es: Elegir un archivo de configuración de Arke
-  pt-BR: Escolher um arquivo de configurações do Arke
-  ja: Arke の設定ファイルを選択
-  ru: "Выберите файл параметров Arke"
-  fr: "Choisir un fichier de paramètres Arke"
-  ko: "Arke 설정 파일 선택"
-  th: "เลือกไฟล์การตั้งค่า Arke"
-  vi: Chọn tệp cài đặt Arke
-  it: Scegli un file di impostazioni di Arke
-  pl: Wybierz plik ustawień Arke
-  uk: Виберіть файл налаштувань Arke
-  sk: Vyberte súbor nastavení Arke
-  cs: Vyberte soubor nastavení Arke
+  en: Choose an Vaultage settings file
+  zh-TW: 選擇 Vaultage 設定檔
+  zh-CN: 选择 Vaultage 设置文件
+  de: Vaultage-Einstellungsdatei auswählen
+  es: Elegir un archivo de configuración de Vaultage
+  pt-BR: Escolher um arquivo de configurações do Vaultage
+  ja: Vaultage の設定ファイルを選択
+  ru: "Выберите файл параметров Vaultage"
+  fr: "Choisir un fichier de paramètres Vaultage"
+  ko: "Vaultage 설정 파일 선택"
+  th: "เลือกไฟล์การตั้งค่า Vaultage"
+  vi: Chọn tệp cài đặt Vaultage
+  it: Scegli un file di impostazioni di Vaultage
+  pl: Wybierz plik ustawień Vaultage
+  uk: Виберіть файл налаштувань Vaultage
+  sk: Vyberte súbor nastavení Vaultage
+  cs: Vyberte soubor nastavení Vaultage
 backup.filter:
-  en: Arke settings (JSON)
-  zh-TW: Arke 設定（JSON）
-  zh-CN: Arke 设置（JSON）
-  de: Arke-Einstellungen (JSON)
-  es: Configuración de Arke (JSON)
-  pt-BR: Configurações do Arke (JSON)
-  ja: Arke の設定 (JSON)
-  ru: "Параметры Arke (JSON)"
-  fr: "Paramètres Arke (JSON)"
-  ko: "Arke 설정 (JSON)"
-  th: "การตั้งค่า Arke (JSON)"
-  vi: Cài đặt Arke (JSON)
-  it: Impostazioni di Arke (JSON)
-  pl: Ustawienia Arke (JSON)
-  uk: Налаштування Arke (JSON)
-  sk: Nastavenia Arke (JSON)
-  cs: Nastavení Arke (JSON)
+  en: Vaultage settings (JSON)
+  zh-TW: Vaultage 設定（JSON）
+  zh-CN: Vaultage 设置（JSON）
+  de: Vaultage-Einstellungen (JSON)
+  es: Configuración de Vaultage (JSON)
+  pt-BR: Configurações do Vaultage (JSON)
+  ja: Vaultage の設定 (JSON)
+  ru: "Параметры Vaultage (JSON)"
+  fr: "Paramètres Vaultage (JSON)"
+  ko: "Vaultage 설정 (JSON)"
+  th: "การตั้งค่า Vaultage (JSON)"
+  vi: Cài đặt Vaultage (JSON)
+  it: Impostazioni di Vaultage (JSON)
+  pl: Ustawienia Vaultage (JSON)
+  uk: Налаштування Vaultage (JSON)
+  sk: Nastavenia Vaultage (JSON)
+  cs: Nastavení Vaultage (JSON)
 backup.import_placeholder:
   en: Path to the .json file
   zh-TW: .json 檔的路徑
@@ -2742,41 +2742,41 @@ backup.import_placeholder:
   sk: Cesta k súboru .json
   cs: Cesta k souboru .json
 backup.file_stem:
-  en: Arke settings
-  zh-TW: Arke 設定
-  zh-CN: Arke 设置
-  de: Arke-Einstellungen
-  es: Configuración de Arke
-  pt-BR: Configurações do Arke
-  ja: Arke の設定
-  ru: "Параметры Arke"
-  fr: "Paramètres Arke"
-  ko: "Arke 설정"
-  th: "การตั้งค่า Arke"
-  vi: Cài đặt Arke
-  it: Impostazioni di Arke
-  pl: Ustawienia Arke
-  uk: Налаштування Arke
-  sk: Nastavenia Arke
-  cs: Nastavení Arke
+  en: Vaultage settings
+  zh-TW: Vaultage 設定
+  zh-CN: Vaultage 设置
+  de: Vaultage-Einstellungen
+  es: Configuración de Vaultage
+  pt-BR: Configurações do Vaultage
+  ja: Vaultage の設定
+  ru: "Параметры Vaultage"
+  fr: "Paramètres Vaultage"
+  ko: "Vaultage 설정"
+  th: "การตั้งค่า Vaultage"
+  vi: Cài đặt Vaultage
+  it: Impostazioni di Vaultage
+  pl: Ustawienia Vaultage
+  uk: Налаштування Vaultage
+  sk: Nastavenia Vaultage
+  cs: Nastavení Vaultage
 backup.file_stem_dated:
-  en: Arke settings %{date}
-  zh-TW: Arke 設定 %{date}
-  zh-CN: Arke 设置 %{date}
-  de: Arke-Einstellungen %{date}
-  es: Configuración de Arke %{date}
-  pt-BR: Configurações do Arke %{date}
-  ja: Arke の設定 %{date}
-  ru: "Параметры Arke %{date}"
-  fr: "Paramètres Arke %{date}"
-  ko: "Arke 설정 %{date}"
-  th: "การตั้งค่า Arke %{date}"
-  vi: Cài đặt Arke %{date}
-  it: Impostazioni di Arke %{date}
-  pl: Ustawienia Arke %{date}
-  uk: Налаштування Arke %{date}
-  sk: Nastavenia Arke %{date}
-  cs: Nastavení Arke %{date}
+  en: Vaultage settings %{date}
+  zh-TW: Vaultage 設定 %{date}
+  zh-CN: Vaultage 设置 %{date}
+  de: Vaultage-Einstellungen %{date}
+  es: Configuración de Vaultage %{date}
+  pt-BR: Configurações do Vaultage %{date}
+  ja: Vaultage の設定 %{date}
+  ru: "Параметры Vaultage %{date}"
+  fr: "Paramètres Vaultage %{date}"
+  ko: "Vaultage 설정 %{date}"
+  th: "การตั้งค่า Vaultage %{date}"
+  vi: Cài đặt Vaultage %{date}
+  it: Impostazioni di Vaultage %{date}
+  pl: Ustawienia Vaultage %{date}
+  uk: Налаштування Vaultage %{date}
+  sk: Nastavenia Vaultage %{date}
+  cs: Nastavení Vaultage %{date}
 backup.exported:
   en: "Exported: %{path}"
   zh-TW: 已匯出：%{path}
@@ -2796,23 +2796,23 @@ backup.exported:
   sk: "Exportované: %{path}"
   cs: "Exportováno: %{path}"
 backup.reveal:
-  en: Show in Arke
-  zh-TW: 在 Arke 裡顯示
-  zh-CN: 在 Arke 中显示
-  de: In Arke anzeigen
-  es: Mostrar en Arke
-  pt-BR: Mostrar no Arke
-  ja: Arke で表示
-  ru: "Показать в Arke"
-  fr: "Afficher dans Arke"
-  ko: "Arke에서 표시"
-  th: "แสดงใน Arke"
-  vi: Hiển thị trong Arke
-  it: Mostra in Arke
-  pl: Pokaż w Arke
-  uk: Показати в Arke
-  sk: Zobraziť v Arke
-  cs: Zobrazit v Arke
+  en: Show in Vaultage
+  zh-TW: 在 Vaultage 裡顯示
+  zh-CN: 在 Vaultage 中显示
+  de: In Vaultage anzeigen
+  es: Mostrar en Vaultage
+  pt-BR: Mostrar no Vaultage
+  ja: Vaultage で表示
+  ru: "Показать в Vaultage"
+  fr: "Afficher dans Vaultage"
+  ko: "Vaultage에서 표시"
+  th: "แสดงใน Vaultage"
+  vi: Hiển thị trong Vaultage
+  it: Mostra in Vaultage
+  pl: Pokaż w Vaultage
+  uk: Показати в Vaultage
+  sk: Zobraziť v Vaultage
+  cs: Zobrazit v Vaultage
 backup.imported:
   en: Imported settings from “%{name}”
   zh-TW: 已從「%{name}」匯入設定
@@ -2958,23 +2958,23 @@ backup.not_json:
   sk: toto nie je súbor JSON
   cs: toto není soubor JSON
 backup.not_arke:
-  en: this isn't an Arke settings backup
-  zh-TW: 這不是 Arke 的設定備份
-  zh-CN: 这不是 Arke 的设置备份
-  de: Dies ist keine Arke-Einstellungssicherung
-  es: no es una copia de seguridad de la configuración de Arke
-  pt-BR: isto não é um backup de configurações do Arke
-  ja: Arke の設定バックアップではありません
-  ru: "это не резервная копия параметров Arke"
-  fr: "ce n'est pas une sauvegarde de paramètres Arke"
-  ko: "Arke 설정 백업이 아닙니다"
-  th: "นี่ไม่ใช่ไฟล์สำรองการตั้งค่า Arke"
-  vi: đây không phải là bản sao lưu cài đặt Arke
-  it: questo non è un backup delle impostazioni di Arke
-  pl: to nie jest kopia zapasowa ustawień Arke
-  uk: це не резервна копія налаштувань Arke
-  sk: toto nie je záloha nastavení Arke
-  cs: toto není záloha nastavení Arke
+  en: this isn't an Vaultage settings backup
+  zh-TW: 這不是 Vaultage 的設定備份
+  zh-CN: 这不是 Vaultage 的设置备份
+  de: Dies ist keine Vaultage-Einstellungssicherung
+  es: no es una copia de seguridad de la configuración de Vaultage
+  pt-BR: isto não é um backup de configurações do Vaultage
+  ja: Vaultage の設定バックアップではありません
+  ru: "это не резервная копия параметров Vaultage"
+  fr: "ce n'est pas une sauvegarde de paramètres Vaultage"
+  ko: "Vaultage 설정 백업이 아닙니다"
+  th: "นี่ไม่ใช่ไฟล์สำรองการตั้งค่า Vaultage"
+  vi: đây không phải là bản sao lưu cài đặt Vaultage
+  it: questo non è un backup delle impostazioni di Vaultage
+  pl: to nie jest kopia zapasowa ustawień Vaultage
+  uk: це не резервна копія налаштувань Vaultage
+  sk: toto nie je záloha nastavení Vaultage
+  cs: toto není záloha nastavení Vaultage
 backup.broken:
   en: "the backup is damaged (%{error})"
   zh-TW: 備份的內容有問題（%{error}）
@@ -3768,23 +3768,23 @@ settings.start:
   sk: Nové okná sa otvoria v
   cs: Nová okna se otevírají v
 settings.keep_running_alone:
-  en: "Not while Arke runs as administrator or as another account: it then quits with its last window"
+  en: "Not while Vaultage runs as administrator or as another account: it then quits with its last window"
   zh-TW: "以系統管理員或其他帳號執行時不適用：關掉最後一個視窗就會結束"
   zh-CN: "以管理员或其他账户运行时不适用：关闭最后一个窗口就会退出"
-  de: "Nicht, solange Arke als Administrator oder unter einem anderen Konto läuft: Es beendet sich dann mit dem letzten Fenster"
-  es: "No mientras Arke se ejecute como administrador o con otra cuenta: entonces se cierra con su última ventana"
-  pt-BR: "Não enquanto o Arke roda como administrador ou com outra conta: ele fecha junto com a última janela"
+  de: "Nicht, solange Vaultage als Administrator oder unter einem anderen Konto läuft: Es beendet sich dann mit dem letzten Fenster"
+  es: "No mientras Vaultage se ejecute como administrador o con otra cuenta: entonces se cierra con su última ventana"
+  pt-BR: "Não enquanto o Vaultage roda como administrador ou com outra conta: ele fecha junto com a última janela"
   ja: "管理者または別のアカウントで実行中は使えません。最後のウィンドウを閉じると終了します"
-  ru: "Не работает, пока Arke запущен от имени администратора или другой учётной записи: он закрывается вместе с последним окном"
-  fr: "Pas tant qu'Arke s'exécute en tant qu'administrateur ou sous un autre compte : il se ferme alors avec sa dernière fenêtre"
+  ru: "Не работает, пока Vaultage запущен от имени администратора или другой учётной записи: он закрывается вместе с последним окном"
+  fr: "Pas tant qu'Vaultage s'exécute en tant qu'administrateur ou sous un autre compte : il se ferme alors avec sa dernière fenêtre"
   ko: "관리자나 다른 계정으로 실행 중일 때는 적용되지 않습니다. 마지막 창을 닫으면 종료됩니다"
-  th: "ไม่ใช้ขณะที่ Arke ทำงานในฐานะผู้ดูแลระบบหรือบัญชีอื่น: Arke จะออกพร้อมหน้าต่างสุดท้าย"
-  vi: "Không áp dụng khi Arke chạy với quyền quản trị viên hoặc dưới tài khoản khác: khi đó nó thoát cùng cửa sổ cuối cùng"
-  it: "Non vale quando Arke è eseguito come amministratore o con un altro account: in quel caso termina con la sua ultima finestra"
-  pl: "Nie dotyczy, gdy Arke działa jako administrator lub inne konto: wtedy kończy działanie wraz z ostatnim oknem"
-  uk: "Не діє, коли Arke працює від імені адміністратора чи іншого облікового запису: тоді він закривається разом з останнім вікном"
-  sk: "Neplatí, keď Arke beží ako správca alebo iný účet: vtedy sa ukončí spolu s posledným oknom"
-  cs: "Neplatí, když Arke běží jako správce nebo jako jiný účet: ukončí se spolu s posledním oknem"
+  th: "ไม่ใช้ขณะที่ Vaultage ทำงานในฐานะผู้ดูแลระบบหรือบัญชีอื่น: Vaultage จะออกพร้อมหน้าต่างสุดท้าย"
+  vi: "Không áp dụng khi Vaultage chạy với quyền quản trị viên hoặc dưới tài khoản khác: khi đó nó thoát cùng cửa sổ cuối cùng"
+  it: "Non vale quando Vaultage è eseguito come amministratore o con un altro account: in quel caso termina con la sua ultima finestra"
+  pl: "Nie dotyczy, gdy Vaultage działa jako administrator lub inne konto: wtedy kończy działanie wraz z ostatnim oknem"
+  uk: "Не діє, коли Vaultage працює від імені адміністратора чи іншого облікового запису: тоді він закривається разом з останнім вікном"
+  sk: "Neplatí, keď Vaultage beží ako správca alebo iný účet: vtedy sa ukončí spolu s posledným oknom"
+  cs: "Neplatí, když Vaultage běží jako správce nebo jako jiný účet: ukončí se spolu s posledním oknem"
 settings.start_words:
   en: "startup, session, restore, reopen, previous tabs, last tabs"
   zh-TW: "啟動, 開啟時, 工作階段, 還原, 恢復, 上次的分頁"
@@ -4830,23 +4830,23 @@ settings.autostart_linux:
   sk: Spustiť po prihlásení
   cs: Spustit po přihlášení
 settings.start_menu_linux:
-  en: "Show Arke in the application menu"
-  zh-TW: "在應用程式選單顯示 Arke"
-  zh-CN: "在应用程序菜单中显示 Arke"
-  de: Arke im Anwendungsmenü anzeigen
-  es: Mostrar Arke en el menú de aplicaciones
-  pt-BR: Mostrar o Arke no menu de aplicativos
-  ja: アプリケーション メニューに Arke を表示
-  ru: "Показывать Arke в меню приложений"
-  fr: "Afficher Arke dans le menu des applications"
-  ko: "애플리케이션 메뉴에 Arke 표시"
-  th: "แสดง Arke ในเมนูแอปพลิเคชัน"
-  vi: Hiển thị Arke trong menu ứng dụng
-  it: Mostra Arke nel menu delle applicazioni
-  pl: Pokaż Arke w menu aplikacji
-  uk: Показувати Arke в меню застосунків
-  sk: Zobraziť Arke v ponuke aplikácií
-  cs: Zobrazit Arke v nabídce aplikací
+  en: "Show Vaultage in the application menu"
+  zh-TW: "在應用程式選單顯示 Vaultage"
+  zh-CN: "在应用程序菜单中显示 Vaultage"
+  de: Vaultage im Anwendungsmenü anzeigen
+  es: Mostrar Vaultage en el menú de aplicaciones
+  pt-BR: Mostrar o Vaultage no menu de aplicativos
+  ja: アプリケーション メニューに Vaultage を表示
+  ru: "Показывать Vaultage в меню приложений"
+  fr: "Afficher Vaultage dans le menu des applications"
+  ko: "애플리케이션 메뉴에 Vaultage 표시"
+  th: "แสดง Vaultage ในเมนูแอปพลิเคชัน"
+  vi: Hiển thị Vaultage trong menu ứng dụng
+  it: Mostra Vaultage nel menu delle applicazioni
+  pl: Pokaż Vaultage w menu aplikacji
+  uk: Показувати Vaultage в меню застосунків
+  sk: Zobraziť Vaultage v ponuke aplikácií
+  cs: Zobrazit Vaultage v nabídce aplikací
 # Arke's entry in the Linux application menu (its desktop file): what kind of program it is, what
 # it does, and the action that opens a new window.
 settings.menu_entry_kind:
@@ -4958,23 +4958,23 @@ settings.keep_running:
   sk: Ponechať spustené po zavretí okien
   cs: Ponechat spuštěné po zavření oken
 settings.keep_running_takeover:
-  en: "Turning this off also stops opening folders in Arke"
-  zh-TW: "關閉後，也會停止用 Arke 開啟資料夾"
-  zh-CN: "关闭后，也会停止用 Arke 打开文件夹"
-  de: "Ohne diese Option werden Ordner auch nicht mehr in Arke geöffnet"
-  es: "Si lo desactiva, las carpetas también dejarán de abrirse en Arke"
-  pt-BR: "Ao desativar, as pastas também deixam de abrir no Arke"
-  ja: "オフにすると、フォルダーを Arke で開く機能もオフになります"
-  ru: "Если выключить, папки также перестанут открываться в Arke"
-  fr: "Si vous désactivez cette option, les dossiers ne s'ouvriront plus dans Arke"
-  ko: "끄면 폴더를 Arke에서 여는 기능도 꺼집니다"
-  th: "การปิดตัวเลือกนี้จะหยุดการเปิดโฟลเดอร์ใน Arke ด้วย"
-  vi: Tắt mục này cũng sẽ ngừng mở thư mục bằng Arke
-  it: Disattivandolo si smette anche di aprire le cartelle in Arke
-  pl: Wyłączenie tej opcji zatrzymuje także otwieranie folderów w Arke
-  uk: Вимкнення також припиняє відкривання папок в Arke
-  sk: Vypnutím sa zastaví aj otváranie priečinkov v Arke
-  cs: Vypnutím se zároveň přestanou otevírat složky v Arke
+  en: "Turning this off also stops opening folders in Vaultage"
+  zh-TW: "關閉後，也會停止用 Vaultage 開啟資料夾"
+  zh-CN: "关闭后，也会停止用 Vaultage 打开文件夹"
+  de: "Ohne diese Option werden Ordner auch nicht mehr in Vaultage geöffnet"
+  es: "Si lo desactiva, las carpetas también dejarán de abrirse en Vaultage"
+  pt-BR: "Ao desativar, as pastas também deixam de abrir no Vaultage"
+  ja: "オフにすると、フォルダーを Vaultage で開く機能もオフになります"
+  ru: "Если выключить, папки также перестанут открываться в Vaultage"
+  fr: "Si vous désactivez cette option, les dossiers ne s'ouvriront plus dans Vaultage"
+  ko: "끄면 폴더를 Vaultage에서 여는 기능도 꺼집니다"
+  th: "การปิดตัวเลือกนี้จะหยุดการเปิดโฟลเดอร์ใน Vaultage ด้วย"
+  vi: Tắt mục này cũng sẽ ngừng mở thư mục bằng Vaultage
+  it: Disattivandolo si smette anche di aprire le cartelle in Vaultage
+  pl: Wyłączenie tej opcji zatrzymuje także otwieranie folderów w Vaultage
+  uk: Вимкнення також припиняє відкривання папок в Vaultage
+  sk: Vypnutím sa zastaví aj otváranie priečinkov v Vaultage
+  cs: Vypnutím se zároveň přestanou otevírat složky v Vaultage
 settings.keep_running_desc:
   en: "Opens faster next time"
   zh-TW: "下次開啟更快"
@@ -5012,41 +5012,41 @@ settings.also_keeps_running:
   sk: Zapne aj „Ponechať spustené po zavretí okien“
   cs: Zapne také „Ponechat spuštěné po zavření oken“
 settings.takeover:
-  en: "Open folders in Arke"
-  zh-TW: "用 Arke 開啟資料夾"
-  zh-CN: "用 Arke 打开文件夹"
-  de: Ordner in Arke öffnen
-  es: Abrir carpetas en Arke
-  pt-BR: Abrir pastas no Arke
-  ja: フォルダーを Arke で開く
-  ru: "Открывать папки в Arke"
-  fr: "Ouvrir les dossiers dans Arke"
-  ko: "Arke에서 폴더 열기"
-  th: "เปิดโฟลเดอร์ใน Arke"
-  vi: Mở thư mục bằng Arke
-  it: Apri le cartelle in Arke
-  pl: Otwieraj foldery w Arke
-  uk: Відкривати папки в Arke
-  sk: Otvárať priečinky v Arke
-  cs: Otevírat složky v Arke
+  en: "Open folders in Vaultage"
+  zh-TW: "用 Vaultage 開啟資料夾"
+  zh-CN: "用 Vaultage 打开文件夹"
+  de: Ordner in Vaultage öffnen
+  es: Abrir carpetas en Vaultage
+  pt-BR: Abrir pastas no Vaultage
+  ja: フォルダーを Vaultage で開く
+  ru: "Открывать папки в Vaultage"
+  fr: "Ouvrir les dossiers dans Vaultage"
+  ko: "Vaultage에서 폴더 열기"
+  th: "เปิดโฟลเดอร์ใน Vaultage"
+  vi: Mở thư mục bằng Vaultage
+  it: Apri le cartelle in Vaultage
+  pl: Otwieraj foldery w Vaultage
+  uk: Відкривати папки в Vaultage
+  sk: Otvárať priečinky v Vaultage
+  cs: Otevírat složky v Vaultage
 settings.takeover_desc:
-  en: "Folders other apps open, \"Show in folder\" included, open in Arke; turn it off to undo it"
-  zh-TW: "其他程式開的資料夾（含「在資料夾中顯示」）也用 Arke；關閉即還原"
-  zh-CN: "其他程序打开的文件夹（含“在文件夹中显示”）也用 Arke；关闭即还原"
-  de: "Ordner aus anderen Apps, auch „Im Ordner anzeigen“, öffnen in Arke; zum Rückgängigmachen ausschalten"
-  es: "Las carpetas que abren otras aplicaciones, también «Mostrar en carpeta», se abren en Arke; desactívelo para deshacerlo"
-  pt-BR: "Pastas abertas por outros aplicativos, incluindo \"Mostrar na pasta\", abrem no Arke; desative para desfazer"
-  ja: "他のアプリが開くフォルダー（「フォルダーを開く」を含む）も Arke で開きます。オフで元に戻ります"
-  ru: "Папки, которые открывают другие приложения, включая «Показать в папке», открываются в Arke; отключите, чтобы отменить"
-  fr: "Les dossiers ouverts par d'autres applications, « Afficher dans le dossier » compris, s'ouvrent dans Arke ; désactivez l'option pour annuler"
-  ko: "다른 앱이 여는 폴더('폴더에서 보기' 포함)를 Arke에서 엽니다. 끄면 원래대로 돌아갑니다"
-  th: "โฟลเดอร์ที่แอปอื่นเปิด รวมถึง \"แสดงในโฟลเดอร์\" จะเปิดใน Arke ปิดตัวเลือกนี้เพื่อยกเลิก"
-  vi: Các thư mục mà ứng dụng khác mở, gồm cả “Hiển thị trong thư mục”, sẽ mở trong Arke; tắt đi để hoàn tác
-  it: Le cartelle aperte da altre app, “Mostra nella cartella” incluso, si aprono in Arke; disattivalo per annullare
-  pl: Foldery otwierane przez inne aplikacje, także „Pokaż w folderze”, otwierają się w Arke; wyłącz, aby to cofnąć
-  uk: Папки, які відкривають інші застосунки (зокрема «Показати в папці»), відкриваються в Arke; вимкніть, щоб скасувати
-  sk: Priečinky, ktoré otvárajú iné aplikácie, vrátane „Zobraziť v priečinku“, sa otvoria v Arke; vypnutím to vrátite späť
-  cs: Složky otevírané jinými aplikacemi, včetně příkazu „Zobrazit ve složce“, se otevřou v Arke; vypnutím to vrátíte zpět
+  en: "Folders other apps open, \"Show in folder\" included, open in Vaultage; turn it off to undo it"
+  zh-TW: "其他程式開的資料夾（含「在資料夾中顯示」）也用 Vaultage；關閉即還原"
+  zh-CN: "其他程序打开的文件夹（含“在文件夹中显示”）也用 Vaultage；关闭即还原"
+  de: "Ordner aus anderen Apps, auch „Im Ordner anzeigen“, öffnen in Vaultage; zum Rückgängigmachen ausschalten"
+  es: "Las carpetas que abren otras aplicaciones, también «Mostrar en carpeta», se abren en Vaultage; desactívelo para deshacerlo"
+  pt-BR: "Pastas abertas por outros aplicativos, incluindo \"Mostrar na pasta\", abrem no Vaultage; desative para desfazer"
+  ja: "他のアプリが開くフォルダー（「フォルダーを開く」を含む）も Vaultage で開きます。オフで元に戻ります"
+  ru: "Папки, которые открывают другие приложения, включая «Показать в папке», открываются в Vaultage; отключите, чтобы отменить"
+  fr: "Les dossiers ouverts par d'autres applications, « Afficher dans le dossier » compris, s'ouvrent dans Vaultage ; désactivez l'option pour annuler"
+  ko: "다른 앱이 여는 폴더('폴더에서 보기' 포함)를 Vaultage에서 엽니다. 끄면 원래대로 돌아갑니다"
+  th: "โฟลเดอร์ที่แอปอื่นเปิด รวมถึง \"แสดงในโฟลเดอร์\" จะเปิดใน Vaultage ปิดตัวเลือกนี้เพื่อยกเลิก"
+  vi: Các thư mục mà ứng dụng khác mở, gồm cả “Hiển thị trong thư mục”, sẽ mở trong Vaultage; tắt đi để hoàn tác
+  it: Le cartelle aperte da altre app, “Mostra nella cartella” incluso, si aprono in Vaultage; disattivalo per annullare
+  pl: Foldery otwierane przez inne aplikacje, także „Pokaż w folderze”, otwierają się w Vaultage; wyłącz, aby to cofnąć
+  uk: Папки, які відкривають інші застосунки (зокрема «Показати в папці»), відкриваються в Vaultage; вимкніть, щоб скасувати
+  sk: Priečinky, ktoré otvárajú iné aplikácie, vrátane „Zobraziť v priečinku“, sa otvoria v Vaultage; vypnutím to vrátite späť
+  cs: Složky otevírané jinými aplikacemi, včetně příkazu „Zobrazit ve složce“, se otevřou v Vaultage; vypnutím to vrátíte zpět
 settings.takeover_admin:
   en: "Programs run as administrator, like Task Manager, still open File Explorer"
   zh-TW: "工作管理員等以系統管理員執行的程式還會用檔案總管開"
@@ -5084,23 +5084,23 @@ settings.takeover_admin_fix:
   sk: Opraviť
   cs: Opravit
 settings.takeover_icon:
-  en: "On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Arke instead"
-  zh-TW: "這台電腦工作列上的檔案總管圖示仍會開啟檔案總管；可取消釘選它，改把 Arke 釘選到工作列"
-  zh-CN: "这台电脑任务栏上的文件资源管理器图标仍会打开文件资源管理器；可取消固定它，改把 Arke 固定到任务栏"
-  de: "Auf diesem PC öffnet das Datei-Explorer-Symbol der Taskleiste weiterhin den Datei-Explorer; lösen Sie es und heften Sie stattdessen Arke an"
-  es: "En este equipo el icono del Explorador de archivos de la barra de tareas sigue abriendo el Explorador de archivos; desancle ese icono y ancle Arke en su lugar"
-  pt-BR: "Neste PC, o ícone do Explorador de Arquivos na barra de tarefas ainda abre o Explorador de Arquivos; desafixe-o e fixe o Arke no lugar"
-  ja: "この PC では、タスク バーのエクスプローラーのアイコンは引き続きエクスプローラーを開きます。ピン留めを外し、代わりに Arke をピン留めしてください"
-  ru: "На этом ПК значок Проводника на панели задач по-прежнему открывает Проводник; открепите его и закрепите вместо него Arke"
-  fr: "Sur ce PC, l'icône de l'Explorateur de fichiers de la barre des tâches ouvre toujours l'Explorateur de fichiers ; détachez-la et épinglez Arke à la place"
-  ko: "이 PC에서는 작업 표시줄의 파일 탐색기 아이콘이 여전히 파일 탐색기를 엽니다. 고정을 해제하고 대신 Arke를 고정하세요"
-  th: "บนเครื่องนี้ ไอคอน File Explorer บนแถบงานยังเปิด File Explorer อยู่ ให้เลิกปักหมุดแล้วปักหมุด Arke แทน"
-  vi: Trên PC này, biểu tượng File Explorer trên thanh tác vụ vẫn mở File Explorer; hãy bỏ ghim nó và ghim Arke thay vào
-  it: Su questo PC l’icona di Esplora file nella barra delle applicazioni apre ancora Esplora file; rimuovila e fissa Arke al suo posto
-  pl: Na tym komputerze ikona Eksploratora plików na pasku zadań nadal otwiera Eksplorator plików; odepnij ją i przypnij Arke
-  uk: На цьому ПК значок Провідника на панелі завдань і далі відкриває Провідник; відкріпіть його й закріпіть Arke
-  sk: V tomto počítači ikona Prieskumníka na paneli úloh stále otvára Prieskumník; odopnite ju a pripnite namiesto nej Arke
-  cs: V tomto počítači ikona Průzkumníku souborů na hlavním panelu stále otevírá Průzkumník souborů; odepněte ji a připněte místo ní Arke
+  en: "On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Vaultage instead"
+  zh-TW: "這台電腦工作列上的檔案總管圖示仍會開啟檔案總管；可取消釘選它，改把 Vaultage 釘選到工作列"
+  zh-CN: "这台电脑任务栏上的文件资源管理器图标仍会打开文件资源管理器；可取消固定它，改把 Vaultage 固定到任务栏"
+  de: "Auf diesem PC öffnet das Datei-Explorer-Symbol der Taskleiste weiterhin den Datei-Explorer; lösen Sie es und heften Sie stattdessen Vaultage an"
+  es: "En este equipo el icono del Explorador de archivos de la barra de tareas sigue abriendo el Explorador de archivos; desancle ese icono y ancle Vaultage en su lugar"
+  pt-BR: "Neste PC, o ícone do Explorador de Arquivos na barra de tarefas ainda abre o Explorador de Arquivos; desafixe-o e fixe o Vaultage no lugar"
+  ja: "この PC では、タスク バーのエクスプローラーのアイコンは引き続きエクスプローラーを開きます。ピン留めを外し、代わりに Vaultage をピン留めしてください"
+  ru: "На этом ПК значок Проводника на панели задач по-прежнему открывает Проводник; открепите его и закрепите вместо него Vaultage"
+  fr: "Sur ce PC, l'icône de l'Explorateur de fichiers de la barre des tâches ouvre toujours l'Explorateur de fichiers ; détachez-la et épinglez Vaultage à la place"
+  ko: "이 PC에서는 작업 표시줄의 파일 탐색기 아이콘이 여전히 파일 탐색기를 엽니다. 고정을 해제하고 대신 Vaultage를 고정하세요"
+  th: "บนเครื่องนี้ ไอคอน File Explorer บนแถบงานยังเปิด File Explorer อยู่ ให้เลิกปักหมุดแล้วปักหมุด Vaultage แทน"
+  vi: Trên PC này, biểu tượng File Explorer trên thanh tác vụ vẫn mở File Explorer; hãy bỏ ghim nó và ghim Vaultage thay vào
+  it: Su questo PC l’icona di Esplora file nella barra delle applicazioni apre ancora Esplora file; rimuovila e fissa Vaultage al suo posto
+  pl: Na tym komputerze ikona Eksploratora plików na pasku zadań nadal otwiera Eksplorator plików; odepnij ją i przypnij Vaultage
+  uk: На цьому ПК значок Провідника на панелі завдань і далі відкриває Провідник; відкріпіть його й закріпіть Vaultage
+  sk: V tomto počítači ikona Prieskumníka na paneli úloh stále otvára Prieskumník; odopnite ju a pripnite namiesto nej Vaultage
+  cs: V tomto počítači ikona Průzkumníku souborů na hlavním panelu stále otevírá Průzkumník souborů; odepněte ji a připněte místo ní Vaultage
 settings.single_window:
   en: "Single window"
   zh-TW: "單一視窗"
@@ -5138,23 +5138,23 @@ settings.single_window_desc:
   sk: Priečinky otvorené z iných miest sa otvoria ako karty, nie ako nové okná
   cs: Složky otevřené z jiných míst se otevřou jako karty, ne jako nová okna
 settings.win_e:
-  en: "Win+E and the File Explorer icon open Arke too"
-  zh-TW: "Win+E 和檔案總管圖示也開 Arke"
-  zh-CN: "Win+E 和文件资源管理器图标也打开 Arke"
-  de: Win+E und das Datei-Explorer-Symbol öffnen ebenfalls Arke
-  es: Win+E y el icono del Explorador de archivos también abren Arke
-  pt-BR: Win+E e o ícone do Explorador de Arquivos também abrem o Arke
-  ja: Win+E とエクスプローラーのアイコンでも Arke を開く
-  ru: "Win+E и значок Проводника тоже открывают Arke"
-  fr: "Win+E et l'icône de l'Explorateur de fichiers ouvrent aussi Arke"
-  ko: "Win+E와 파일 탐색기 아이콘으로도 Arke 열기"
-  th: "Win+E และไอคอน File Explorer จะเปิด Arke ด้วย"
-  vi: Win+E và biểu tượng File Explorer cũng mở Arke
-  it: Win+E e l’icona di Esplora file aprono anche Arke
-  pl: Win+E i ikona Eksploratora plików również otwierają Arke
-  uk: Win+E і значок Провідника теж відкривають Arke
-  sk: Win+E a ikona Prieskumníka otvoria tiež Arke
-  cs: Win+E a ikona Průzkumníku souborů otevřou také Arke
+  en: "Win+E and the File Explorer icon open Vaultage too"
+  zh-TW: "Win+E 和檔案總管圖示也開 Vaultage"
+  zh-CN: "Win+E 和文件资源管理器图标也打开 Vaultage"
+  de: Win+E und das Datei-Explorer-Symbol öffnen ebenfalls Vaultage
+  es: Win+E y el icono del Explorador de archivos también abren Vaultage
+  pt-BR: Win+E e o ícone do Explorador de Arquivos também abrem o Vaultage
+  ja: Win+E とエクスプローラーのアイコンでも Vaultage を開く
+  ru: "Win+E и значок Проводника тоже открывают Vaultage"
+  fr: "Win+E et l'icône de l'Explorateur de fichiers ouvrent aussi Vaultage"
+  ko: "Win+E와 파일 탐색기 아이콘으로도 Vaultage 열기"
+  th: "Win+E และไอคอน File Explorer จะเปิด Vaultage ด้วย"
+  vi: Win+E và biểu tượng File Explorer cũng mở Vaultage
+  it: Win+E e l’icona di Esplora file aprono anche Vaultage
+  pl: Win+E i ikona Eksploratora plików również otwierają Vaultage
+  uk: Win+E і значок Провідника теж відкривають Vaultage
+  sk: Win+E a ikona Prieskumníka otvoria tiež Vaultage
+  cs: Win+E a ikona Průzkumníku souborů otevřou také Vaultage
 settings.win_e_desc:
   en: "Off: File Explorer you start yourself stays File Explorer"
   zh-TW: "關閉時，自己開的檔案總管仍是檔案總管"
@@ -5733,23 +5733,23 @@ settings.licenses:
   sk: Licencie
   cs: Licence
 settings.star_on_github:
-  en: "Star Arke on GitHub"
-  zh-TW: "到 GitHub 幫 Arke 點星"
-  zh-CN: "到 GitHub 给 Arke 点星"
-  de: Arke auf GitHub einen Stern geben
-  es: Dar una estrella a Arke en GitHub
-  pt-BR: Dar uma estrela ao Arke no GitHub
-  ja: GitHub で Arke にスターを付ける
-  ru: "Поставить звезду Arke на GitHub"
-  fr: "Mettre une étoile à Arke sur GitHub"
-  ko: "GitHub에서 Arke에 별 달기"
-  th: "ติดดาว Arke บน GitHub"
-  vi: Gắn sao cho Arke trên GitHub
-  it: Metti una stella ad Arke su GitHub
-  pl: Oznacz Arke gwiazdką na GitHubie
-  uk: Поставити зірку Arke на GitHub
-  sk: Ohodnotiť Arke hviezdičkou na GitHube
-  cs: Dát Arke hvězdičku na GitHubu
+  en: "Star Vaultage on GitHub"
+  zh-TW: "到 GitHub 幫 Vaultage 點星"
+  zh-CN: "到 GitHub 给 Vaultage 点星"
+  de: Vaultage auf GitHub einen Stern geben
+  es: Dar una estrella a Vaultage en GitHub
+  pt-BR: Dar uma estrela ao Vaultage no GitHub
+  ja: GitHub で Vaultage にスターを付ける
+  ru: "Поставить звезду Vaultage на GitHub"
+  fr: "Mettre une étoile à Vaultage sur GitHub"
+  ko: "GitHub에서 Vaultage에 별 달기"
+  th: "ติดดาว Vaultage บน GitHub"
+  vi: Gắn sao cho Vaultage trên GitHub
+  it: Metti una stella ad Vaultage su GitHub
+  pl: Oznacz Vaultage gwiazdką na GitHubie
+  uk: Поставити зірку Vaultage на GitHub
+  sk: Ohodnotiť Vaultage hviezdičkou na GitHube
+  cs: Dát Vaultage hvězdičku na GitHubu
 settings.settings_file:
   en: Settings file
   zh-TW: 設定檔
@@ -5769,23 +5769,23 @@ settings.settings_file:
   sk: Súbor nastavení
   cs: Soubor nastavení
 settings.version:
-  en: "Arke %{version}"
-  zh-TW: "Arke %{version}"
-  zh-CN: "Arke %{version}"
-  de: Arke %{version}
-  es: Arke %{version}
-  pt-BR: Arke %{version}
-  ja: Arke %{version}
-  ru: "Arke %{version}"
-  fr: "Arke %{version}"
-  ko: "Arke %{version}"
-  th: "Arke %{version}"
-  vi: Arke %{version}
-  it: Arke %{version}
-  pl: Arke %{version}
-  uk: Arke %{version}
-  sk: Arke %{version}
-  cs: Arke %{version}
+  en: "Vaultage %{version}"
+  zh-TW: "Vaultage %{version}"
+  zh-CN: "Vaultage %{version}"
+  de: Vaultage %{version}
+  es: Vaultage %{version}
+  pt-BR: Vaultage %{version}
+  ja: Vaultage %{version}
+  ru: "Vaultage %{version}"
+  fr: "Vaultage %{version}"
+  ko: "Vaultage %{version}"
+  th: "Vaultage %{version}"
+  vi: Vaultage %{version}
+  it: Vaultage %{version}
+  pl: Vaultage %{version}
+  uk: Vaultage %{version}
+  sk: Vaultage %{version}
+  cs: Vaultage %{version}
 settings.open_folder:
   en: Show settings file
   zh-TW: 開啟設定檔位置
@@ -5823,46 +5823,46 @@ settings.service:
   sk: Aktualizácie naživo (služba na pozadí)
   cs: Živé aktualizace (služba na pozadí)
 settings.service_desc:
-  en: "Changes made while Arke is closed are caught up too; needs administrator approval"
-  zh-TW: "Arke 關閉時的變更也會補上；需系統管理員同意"
-  zh-CN: "Arke 关闭时的更改也会补上；需要管理员批准"
-  de: "Auch Änderungen bei geschlossenem Arke werden nachgeholt; erfordert Administratorgenehmigung"
-  es: "También se ponen al día los cambios hechos con Arke cerrado; requiere aprobación de administrador"
-  pt-BR: "Alterações feitas com o Arke fechado também são recuperadas; requer aprovação de administrador"
-  ja: "Arke を閉じている間の変更も反映します。管理者の承認が必要です"
-  ru: "Изменения, сделанные при закрытом Arke, тоже учитываются; требуется разрешение администратора"
-  fr: "Les modifications effectuées pendant qu'Arke est fermé sont aussi rattrapées ; nécessite l'approbation d'un administrateur"
-  ko: "Arke가 닫혀 있는 동안의 변경 사항도 반영합니다. 관리자 승인이 필요합니다"
-  th: "การเปลี่ยนแปลงที่เกิดขึ้นขณะปิด Arke จะถูกตามให้ทันด้วย ต้องได้รับอนุมัติจากผู้ดูแลระบบ"
-  vi: Các thay đổi khi Arke đang đóng cũng được ghi nhận; cần quản trị viên phê duyệt
-  it: Vengono recuperate anche le modifiche fatte quando Arke è chiuso; richiede l’approvazione di un amministratore
-  pl: Uwzględnia także zmiany wprowadzone, gdy Arke jest zamknięty; wymaga zgody administratora
-  uk: Зміни, внесені, коли Arke закрито, теж наздоганяються; потрібне підтвердження адміністратора
-  sk: Zachytia sa aj zmeny vykonané, keď je Arke zatvorený; vyžaduje schválenie správcom
-  cs: Zachytí i změny provedené při zavřeném Arke; vyžaduje schválení správce
+  en: "Changes made while Vaultage is closed are caught up too; needs administrator approval"
+  zh-TW: "Vaultage 關閉時的變更也會補上；需系統管理員同意"
+  zh-CN: "Vaultage 关闭时的更改也会补上；需要管理员批准"
+  de: "Auch Änderungen bei geschlossenem Vaultage werden nachgeholt; erfordert Administratorgenehmigung"
+  es: "También se ponen al día los cambios hechos con Vaultage cerrado; requiere aprobación de administrador"
+  pt-BR: "Alterações feitas com o Vaultage fechado também são recuperadas; requer aprovação de administrador"
+  ja: "Vaultage を閉じている間の変更も反映します。管理者の承認が必要です"
+  ru: "Изменения, сделанные при закрытом Vaultage, тоже учитываются; требуется разрешение администратора"
+  fr: "Les modifications effectuées pendant qu'Vaultage est fermé sont aussi rattrapées ; nécessite l'approbation d'un administrateur"
+  ko: "Vaultage가 닫혀 있는 동안의 변경 사항도 반영합니다. 관리자 승인이 필요합니다"
+  th: "การเปลี่ยนแปลงที่เกิดขึ้นขณะปิด Vaultage จะถูกตามให้ทันด้วย ต้องได้รับอนุมัติจากผู้ดูแลระบบ"
+  vi: Các thay đổi khi Vaultage đang đóng cũng được ghi nhận; cần quản trị viên phê duyệt
+  it: Vengono recuperate anche le modifiche fatte quando Vaultage è chiuso; richiede l’approvazione di un amministratore
+  pl: Uwzględnia także zmiany wprowadzone, gdy Vaultage jest zamknięty; wymaga zgody administratora
+  uk: Зміни, внесені, коли Vaultage закрито, теж наздоганяються; потрібне підтвердження адміністратора
+  sk: Zachytia sa aj zmeny vykonané, keď je Vaultage zatvorený; vyžaduje schválenie správcom
+  cs: Zachytí i změny provedené při zavřeném Vaultage; vyžaduje schválení správce
 settings.service_outdated:
-  en: "Installed with another version of Arke, so it misses this version's improvements. Update it to match; needs administrator approval."
-  zh-TW: "是用另一個版本的 Arke 安裝的，沒有這個版本的改進。請更新成相同版本；需要系統管理員同意。"
-  zh-CN: "是用另一个版本的 Arke 安装的，没有这个版本的改进。请更新成相同版本；需要管理员批准。"
-  de: Mit einer anderen Arke-Version installiert und deshalb ohne die Verbesserungen dieser Version. Aktualisieren Sie ihn; erfordert Administratorgenehmigung.
-  es: Instalado con otra versión de Arke, por lo que no tiene las mejoras de esta versión. Actualícelo para que coincida; requiere aprobación de administrador.
-  pt-BR: Instalado com outra versão do Arke, por isso não tem as melhorias desta versão. Atualize para corresponder; requer aprovação de administrador.
-  ja: 別のバージョンの Arke でインストールされているため、このバージョンの改善が反映されません。更新して合わせてください。管理者の承認が必要です。
-  ru: "Установлена с другой версией Arke, поэтому в ней нет улучшений этой версии. Обновите ее; требуется разрешение администратора."
-  fr: "Installé avec une autre version d'Arke, il ne bénéficie donc pas des améliorations de cette version. Mettez-le à jour pour qu'il corresponde ; nécessite l'approbation d'un administrateur."
-  ko: "다른 버전의 Arke로 설치되어 이 버전의 개선 사항이 반영되지 않습니다. 업데이트하여 맞추세요. 관리자 승인이 필요합니다."
-  th: "ติดตั้งไว้กับ Arke คนละเวอร์ชัน จึงไม่ได้รับการปรับปรุงของเวอร์ชันนี้ อัปเดตให้ตรงกัน ต้องได้รับอนุมัติจากผู้ดูแลระบบ"
-  vi: Được cài đặt bằng một phiên bản Arke khác, nên thiếu các cải tiến của phiên bản này. Hãy cập nhật cho khớp; cần quản trị viên phê duyệt.
-  it: Installato con un’altra versione di Arke, quindi mancano i miglioramenti di questa versione. Aggiornalo per farlo corrispondere; richiede l’approvazione di un amministratore.
-  pl: Zainstalowano ją z inną wersją Arke, więc brakuje jej ulepszeń tej wersji. Zaktualizuj ją, aby się zgadzała; wymaga zgody administratora.
-  uk: Установлено з іншою версією Arke, тому не має покращень цієї версії. Оновіть її до тієї самої версії; потрібне підтвердження адміністратора.
-  sk: Nainštalovaná s inou verziou Arke, preto jej chýbajú vylepšenia tejto verzie. Aktualizujte ju, aby zodpovedala; vyžaduje schválenie správcom.
-  cs: Nainstalováno s jinou verzí Arke, proto jí chybí vylepšení této verze. Aktualizujte ji, aby odpovídala; vyžaduje schválení správce.
+  en: "Installed with another version of Vaultage, so it misses this version's improvements. Update it to match; needs administrator approval."
+  zh-TW: "是用另一個版本的 Vaultage 安裝的，沒有這個版本的改進。請更新成相同版本；需要系統管理員同意。"
+  zh-CN: "是用另一个版本的 Vaultage 安装的，没有这个版本的改进。请更新成相同版本；需要管理员批准。"
+  de: Mit einer anderen Vaultage-Version installiert und deshalb ohne die Verbesserungen dieser Version. Aktualisieren Sie ihn; erfordert Administratorgenehmigung.
+  es: Instalado con otra versión de Vaultage, por lo que no tiene las mejoras de esta versión. Actualícelo para que coincida; requiere aprobación de administrador.
+  pt-BR: Instalado com outra versão do Vaultage, por isso não tem as melhorias desta versão. Atualize para corresponder; requer aprovação de administrador.
+  ja: 別のバージョンの Vaultage でインストールされているため、このバージョンの改善が反映されません。更新して合わせてください。管理者の承認が必要です。
+  ru: "Установлена с другой версией Vaultage, поэтому в ней нет улучшений этой версии. Обновите ее; требуется разрешение администратора."
+  fr: "Installé avec une autre version d'Vaultage, il ne bénéficie donc pas des améliorations de cette version. Mettez-le à jour pour qu'il corresponde ; nécessite l'approbation d'un administrateur."
+  ko: "다른 버전의 Vaultage로 설치되어 이 버전의 개선 사항이 반영되지 않습니다. 업데이트하여 맞추세요. 관리자 승인이 필요합니다."
+  th: "ติดตั้งไว้กับ Vaultage คนละเวอร์ชัน จึงไม่ได้รับการปรับปรุงของเวอร์ชันนี้ อัปเดตให้ตรงกัน ต้องได้รับอนุมัติจากผู้ดูแลระบบ"
+  vi: Được cài đặt bằng một phiên bản Vaultage khác, nên thiếu các cải tiến của phiên bản này. Hãy cập nhật cho khớp; cần quản trị viên phê duyệt.
+  it: Installato con un’altra versione di Vaultage, quindi mancano i miglioramenti di questa versione. Aggiornalo per farlo corrispondere; richiede l’approvazione di un amministratore.
+  pl: Zainstalowano ją z inną wersją Vaultage, więc brakuje jej ulepszeń tej wersji. Zaktualizuj ją, aby się zgadzała; wymaga zgody administratora.
+  uk: Установлено з іншою версією Vaultage, тому не має покращень цієї версії. Оновіть її до тієї самої версії; потрібне підтвердження адміністратора.
+  sk: Nainštalovaná s inou verziou Vaultage, preto jej chýbajú vylepšenia tejto verzie. Aktualizujte ju, aby zodpovedala; vyžaduje schválenie správcom.
+  cs: Nainstalováno s jinou verzí Vaultage, proto jí chybí vylepšení této verze. Aktualizujte ji, aby odpovídala; vyžaduje schválení správce.
 settings.service_from_config:
-  en: "On NixOS, your system's configuration turns this on: import the NixOS module of Arke's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true."
+  en: "On NixOS, your system's configuration turns this on: import the NixOS module of Vaultage's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true."
   zh-TW: "在 NixOS 上，這要在系統設定裡開啟：匯入 Arke 的 flake（github:Koimsurai/arke-packages）的 NixOS 模組，並設定 programs.arke.searchService.enable = true。"
   zh-CN: "在 NixOS 上，这要在系统配置里开启：导入 Arke 的 flake（github:Koimsurai/arke-packages）的 NixOS 模块，并设置 programs.arke.searchService.enable = true。"
-  de: "Unter NixOS schaltet die Systemkonfiguration dies ein: Importieren Sie das NixOS-Modul von Arkes Flake (github:Koimsurai/arke-packages) und setzen Sie programs.arke.searchService.enable = true."
+  de: "Unter NixOS schaltet die Systemkonfiguration dies ein: Importieren Sie das NixOS-Modul von Vaultages Flake (github:Koimsurai/arke-packages) und setzen Sie programs.arke.searchService.enable = true."
   es: "En NixOS, esto se activa en la configuración del sistema: importe el módulo de NixOS del flake de Arke (github:Koimsurai/arke-packages) y establezca programs.arke.searchService.enable = true."
   pt-BR: "No NixOS, isto é ativado na configuração do sistema: importe o módulo NixOS do flake do Arke (github:Koimsurai/arke-packages) e defina programs.arke.searchService.enable = true."
   ja: "NixOS では、システムの設定でオンにします。Arke の flake（github:Koimsurai/arke-packages）の NixOS モジュールをインポートし、programs.arke.searchService.enable = true を設定してください。"
@@ -6743,42 +6743,42 @@ settings.copy_path_slash:
   cs: S lomítky / (C:/a/b)
 # ─── Start menu (Settings > Startup, first-run card)
 settings.start_menu:
-  en: "Show Arke in the Start menu"
-  zh-TW: "在開始功能表顯示 Arke"
-  zh-CN: "在开始菜单中显示 Arke"
-  de: Arke im Startmenü anzeigen
-  es: Mostrar Arke en el menú Inicio
-  pt-BR: Mostrar o Arke no menu Iniciar
-  ja: スタート メニューに Arke を表示
-  ru: "Показывать Arke в меню «Пуск»"
-  fr: "Afficher Arke dans le menu Démarrer"
-  ko: "시작 메뉴에 Arke 표시"
-  th: "แสดง Arke ในเมนูเริ่ม"
-  vi: Hiển thị Arke trong menu Bắt đầu
-  it: Mostra Arke nel menu Start
-  pl: Pokaż Arke w menu Start
-  uk: Показувати Arke в меню «Пуск»
-  sk: Zobraziť Arke v ponuke Štart
-  cs: Zobrazit Arke v nabídce Start
+  en: "Show Vaultage in the Start menu"
+  zh-TW: "在開始功能表顯示 Vaultage"
+  zh-CN: "在开始菜单中显示 Vaultage"
+  de: Vaultage im Startmenü anzeigen
+  es: Mostrar Vaultage en el menú Inicio
+  pt-BR: Mostrar o Vaultage no menu Iniciar
+  ja: スタート メニューに Vaultage を表示
+  ru: "Показывать Vaultage в меню «Пуск»"
+  fr: "Afficher Vaultage dans le menu Démarrer"
+  ko: "시작 메뉴에 Vaultage 표시"
+  th: "แสดง Vaultage ในเมนูเริ่ม"
+  vi: Hiển thị Vaultage trong menu Bắt đầu
+  it: Mostra Vaultage nel menu Start
+  pl: Pokaż Vaultage w menu Start
+  uk: Показувати Vaultage в меню «Пуск»
+  sk: Zobraziť Vaultage v ponuke Štart
+  cs: Zobrazit Vaultage v nabídce Start
 # ─── Uninstall (Settings > About, arke --uninstall)
 uninstall.title:
-  en: "Remove Arke from this PC"
-  zh-TW: "從這台電腦移除 Arke"
-  zh-CN: "从这台电脑卸载 Arke"
-  de: Arke von diesem PC entfernen
-  es: Quitar Arke de este equipo
-  pt-BR: Remover o Arke deste computador
-  ja: この PC から Arke を削除
-  ru: "Удалить Arke с этого компьютера"
-  fr: "Supprimer Arke de ce PC"
-  ko: "이 PC에서 Arke 제거"
-  th: "ถอด Arke ออกจากพีซีเครื่องนี้"
-  vi: Gỡ Arke khỏi PC này
-  it: Rimuovi Arke da questo PC
-  pl: Usuń Arke z tego komputera
-  uk: Вилучити Arke з цього ПК
-  sk: Odstrániť Arke z tohto počítača
-  cs: Odebrat Arke z tohoto počítače
+  en: "Remove Vaultage from this PC"
+  zh-TW: "從這台電腦移除 Vaultage"
+  zh-CN: "从这台电脑卸载 Vaultage"
+  de: Vaultage von diesem PC entfernen
+  es: Quitar Vaultage de este equipo
+  pt-BR: Remover o Vaultage deste computador
+  ja: この PC から Vaultage を削除
+  ru: "Удалить Vaultage с этого компьютера"
+  fr: "Supprimer Vaultage de ce PC"
+  ko: "이 PC에서 Vaultage 제거"
+  th: "ถอด Vaultage ออกจากพีซีเครื่องนี้"
+  vi: Gỡ Vaultage khỏi PC này
+  it: Rimuovi Vaultage da questo PC
+  pl: Usuń Vaultage z tego komputera
+  uk: Вилучити Vaultage з цього ПК
+  sk: Odstrániť Vaultage z tohto počítača
+  cs: Odebrat Vaultage z tohoto počítače
 uninstall.desc:
   en: "Removes the program, its shortcuts and everything it saved"
   zh-TW: "移除程式、捷徑和它存下的所有資料"
@@ -6816,23 +6816,23 @@ uninstall.button:
   sk: Odstrániť…
   cs: Odebrat…
 uninstall.confirm_title:
-  en: "Remove Arke from this PC?"
-  zh-TW: "要從這台電腦移除 Arke 嗎？"
-  zh-CN: "要从这台电脑卸载 Arke 吗？"
-  de: Arke von diesem PC entfernen?
-  es: "¿Quitar Arke de este equipo?"
-  pt-BR: Remover o Arke deste computador?
-  ja: この PC から Arke を削除しますか?
-  ru: "Удалить Arke с этого компьютера?"
-  fr: "Supprimer Arke de ce PC ?"
-  ko: "이 PC에서 Arke를 제거하시겠습니까?"
-  th: "ถอด Arke ออกจากพีซีเครื่องนี้ไหม"
-  vi: Gỡ Arke khỏi PC này?
-  it: Rimuovere Arke da questo PC?
-  pl: Usunąć Arke z tego komputera?
-  uk: Вилучити Arke з цього ПК?
-  sk: Odstrániť Arke z tohto počítača?
-  cs: Odebrat Arke z tohoto počítače?
+  en: "Remove Vaultage from this PC?"
+  zh-TW: "要從這台電腦移除 Vaultage 嗎？"
+  zh-CN: "要从这台电脑卸载 Vaultage 吗？"
+  de: Vaultage von diesem PC entfernen?
+  es: "¿Quitar Vaultage de este equipo?"
+  pt-BR: Remover o Vaultage deste computador?
+  ja: この PC から Vaultage を削除しますか?
+  ru: "Удалить Vaultage с этого компьютера?"
+  fr: "Supprimer Vaultage de ce PC ?"
+  ko: "이 PC에서 Vaultage를 제거하시겠습니까?"
+  th: "ถอด Vaultage ออกจากพีซีเครื่องนี้ไหม"
+  vi: Gỡ Vaultage khỏi PC này?
+  it: Rimuovere Vaultage da questo PC?
+  pl: Usunąć Vaultage z tego komputera?
+  uk: Вилучити Vaultage з цього ПК?
+  sk: Odstrániť Vaultage z tohto počítača?
+  cs: Odebrat Vaultage z tohoto počítače?
 uninstall.intro:
   en: "This removes:"
   zh-TW: "會移除："
@@ -6906,41 +6906,41 @@ uninstall.uac_note:
   sk: Windows požiada o schválenie správcom na odstránenie služby vyhľadávania.
   cs: Windows požádá o schválení správce k odebrání vyhledávací služby.
 uninstall.closes_note:
-  en: "Arke closes now, finishes in the background and then shows what was removed."
-  zh-TW: "Arke 會先關閉，在背景完成後顯示移除了哪些項目。"
-  zh-CN: "Arke 会先关闭，在后台完成后显示删除了哪些内容。"
-  de: Arke wird jetzt geschlossen, beendet den Vorgang im Hintergrund und zeigt dann an, was entfernt wurde.
-  es: Arke se cierra ahora, termina en segundo plano y luego muestra lo que se quitó.
-  pt-BR: O Arke fecha agora, termina em segundo plano e depois mostra o que foi removido.
-  ja: Arke は今すぐ閉じ、バックグラウンドで処理を完了してから、削除した内容を表示します。
-  ru: "Arke закроется, завершит удаление в фоне и затем покажет, что было удалено."
-  fr: "Arke se ferme maintenant, termine en arrière-plan puis affiche ce qui a été supprimé."
-  ko: "Arke가 지금 닫히고 백그라운드에서 작업을 마친 다음 제거된 항목을 표시합니다."
-  th: "Arke จะปิดตอนนี้ ดำเนินการต่อให้เสร็จในเบื้องหลัง แล้วแสดงสิ่งที่ถูกลบ"
-  vi: Arke đóng ngay bây giờ, hoàn tất trong nền rồi hiển thị những gì đã được gỡ.
-  it: Arke si chiude ora, termina in background e poi mostra cosa è stato rimosso.
-  pl: Arke zamknie się teraz, dokończy w tle, a potem pokaże, co usunięto.
-  uk: Arke закриється зараз, завершить роботу у фоновому режимі й покаже, що було вилучено.
-  sk: Arke sa teraz zavrie, dokončí odstránenie na pozadí a potom zobrazí, čo sa odstránilo.
-  cs: Arke se nyní zavře, dokončí odebrání na pozadí a poté zobrazí, co bylo odebráno.
+  en: "Vaultage closes now, finishes in the background and then shows what was removed."
+  zh-TW: "Vaultage 會先關閉，在背景完成後顯示移除了哪些項目。"
+  zh-CN: "Vaultage 会先关闭，在后台完成后显示删除了哪些内容。"
+  de: Vaultage wird jetzt geschlossen, beendet den Vorgang im Hintergrund und zeigt dann an, was entfernt wurde.
+  es: Vaultage se cierra ahora, termina en segundo plano y luego muestra lo que se quitó.
+  pt-BR: O Vaultage fecha agora, termina em segundo plano e depois mostra o que foi removido.
+  ja: Vaultage は今すぐ閉じ、バックグラウンドで処理を完了してから、削除した内容を表示します。
+  ru: "Vaultage закроется, завершит удаление в фоне и затем покажет, что было удалено."
+  fr: "Vaultage se ferme maintenant, termine en arrière-plan puis affiche ce qui a été supprimé."
+  ko: "Vaultage가 지금 닫히고 백그라운드에서 작업을 마친 다음 제거된 항목을 표시합니다."
+  th: "Vaultage จะปิดตอนนี้ ดำเนินการต่อให้เสร็จในเบื้องหลัง แล้วแสดงสิ่งที่ถูกลบ"
+  vi: Vaultage đóng ngay bây giờ, hoàn tất trong nền rồi hiển thị những gì đã được gỡ.
+  it: Vaultage si chiude ora, termina in background e poi mostra cosa è stato rimosso.
+  pl: Vaultage zamknie się teraz, dokończy w tle, a potem pokaże, co usunięto.
+  uk: Vaultage закриється зараз, завершить роботу у фоновому режимі й покаже, що було вилучено.
+  sk: Vaultage sa teraz zavrie, dokončí odstránenie na pozadí a potom zobrazí, čo sa odstránilo.
+  cs: Vaultage se nyní zavře, dokončí odebrání na pozadí a poté zobrazí, co bylo odebráno.
 uninstall.ok:
-  en: "Remove Arke"
-  zh-TW: "移除 Arke"
-  zh-CN: "卸载 Arke"
-  de: Arke entfernen
-  es: Quitar Arke
-  pt-BR: Remover o Arke
-  ja: Arke を削除
-  ru: "Удалить Arke"
-  fr: "Supprimer Arke"
-  ko: "Arke 제거"
-  th: "ถอด Arke ออก"
-  vi: Gỡ Arke
-  it: Rimuovi Arke
-  pl: Usuń Arke
-  uk: Вилучити Arke
-  sk: Odstrániť Arke
-  cs: Odebrat Arke
+  en: "Remove Vaultage"
+  zh-TW: "移除 Vaultage"
+  zh-CN: "卸载 Vaultage"
+  de: Vaultage entfernen
+  es: Quitar Vaultage
+  pt-BR: Remover o Vaultage
+  ja: Vaultage を削除
+  ru: "Удалить Vaultage"
+  fr: "Supprimer Vaultage"
+  ko: "Vaultage 제거"
+  th: "ถอด Vaultage ออก"
+  vi: Gỡ Vaultage
+  it: Rimuovi Vaultage
+  pl: Usuń Vaultage
+  uk: Вилучити Vaultage
+  sk: Odstrániť Vaultage
+  cs: Odebrat Vaultage
 uninstall.start_failed:
   en: "Couldn't start the removal: %{error}"
   zh-TW: "無法開始移除：%{error}"
@@ -6960,23 +6960,23 @@ uninstall.start_failed:
   sk: "Odstránenie sa nepodarilo spustiť: %{error}"
   cs: "Odebírání se nepodařilo spustit: %{error}"
 uninstall.step_quit:
-  en: "Close Arke"
-  zh-TW: "關閉 Arke"
-  zh-CN: "关闭 Arke"
-  de: Arke schließen
-  es: Cerrar Arke
-  pt-BR: Fechar o Arke
-  ja: Arke を閉じる
-  ru: "Закрытие Arke"
-  fr: "Fermer Arke"
-  ko: "Arke 닫기"
-  th: "ปิด Arke"
-  vi: Đóng Arke
-  it: Chiudi Arke
-  pl: Zamknięcie Arke
-  uk: Закрити Arke
-  sk: Zavretie Arke
-  cs: Zavření Arke
+  en: "Close Vaultage"
+  zh-TW: "關閉 Vaultage"
+  zh-CN: "关闭 Vaultage"
+  de: Vaultage schließen
+  es: Cerrar Vaultage
+  pt-BR: Fechar o Vaultage
+  ja: Vaultage を閉じる
+  ru: "Закрытие Vaultage"
+  fr: "Fermer Vaultage"
+  ko: "Vaultage 닫기"
+  th: "ปิด Vaultage"
+  vi: Đóng Vaultage
+  it: Chiudi Vaultage
+  pl: Zamknięcie Vaultage
+  uk: Закрити Vaultage
+  sk: Zavretie Vaultage
+  cs: Zavření Vaultage
 uninstall.step_service:
   en: "The search service"
   zh-TW: "搜尋服務"
@@ -6996,23 +6996,23 @@ uninstall.step_service:
   sk: Služba vyhľadávania
   cs: Vyhledávací služba
 uninstall.step_takeover:
-  en: "\"Open folders in Arke\" (folders open in File Explorer again)"
-  zh-TW: "「在 Arke 開啟資料夾」（資料夾改回由檔案總管開啟）"
-  zh-CN: "“在 Arke 中打开文件夹”（文件夹改回由文件资源管理器打开）"
-  de: "„Ordner in Arke öffnen“ (Ordner öffnen sich wieder im Datei-Explorer)"
-  es: "«Abrir carpetas en Arke» (las carpetas vuelven a abrirse en el Explorador de archivos)"
-  pt-BR: "\"Abrir pastas no Arke\" (as pastas voltam a abrir no Explorador de Arquivos)"
-  ja: "「フォルダーを Arke で開く」（フォルダーは再びエクスプローラーで開きます）"
-  ru: "«Открывать папки в Arke» (папки снова будут открываться в Проводнике)"
-  fr: "« Ouvrir les dossiers dans Arke » (les dossiers s'ouvrent à nouveau dans l'Explorateur de fichiers)"
-  ko: "'Arke에서 폴더 열기'(폴더가 다시 파일 탐색기에서 열립니다)"
-  th: "\"เปิดโฟลเดอร์ใน Arke\" (โฟลเดอร์จะเปิดใน File Explorer เหมือนเดิม)"
-  vi: "“Mở thư mục bằng Arke” (thư mục sẽ lại mở trong File Explorer)"
-  it: "“Apri le cartelle in Arke” (le cartelle si aprono di nuovo in Esplora file)"
-  pl: "„Otwieraj foldery w Arke” (foldery znów otwierają się w Eksploratorze plików)"
-  uk: "«Відкривати папки в Arke» (папки знову відкриватиме Провідник)"
-  sk: "„Otvárať priečinky v Arke“ (priečinky sa opäť otvoria v Prieskumníkovi)"
-  cs: Volba „Otevírat složky v Arke“ (složky se opět otevírají v Průzkumníku souborů)
+  en: "\"Open folders in Vaultage\" (folders open in File Explorer again)"
+  zh-TW: "「在 Vaultage 開啟資料夾」（資料夾改回由檔案總管開啟）"
+  zh-CN: "“在 Vaultage 中打开文件夹”（文件夹改回由文件资源管理器打开）"
+  de: "„Ordner in Vaultage öffnen“ (Ordner öffnen sich wieder im Datei-Explorer)"
+  es: "«Abrir carpetas en Vaultage» (las carpetas vuelven a abrirse en el Explorador de archivos)"
+  pt-BR: "\"Abrir pastas no Vaultage\" (as pastas voltam a abrir no Explorador de Arquivos)"
+  ja: "「フォルダーを Vaultage で開く」（フォルダーは再びエクスプローラーで開きます）"
+  ru: "«Открывать папки в Vaultage» (папки снова будут открываться в Проводнике)"
+  fr: "« Ouvrir les dossiers dans Vaultage » (les dossiers s'ouvrent à nouveau dans l'Explorateur de fichiers)"
+  ko: "'Vaultage에서 폴더 열기'(폴더가 다시 파일 탐색기에서 열립니다)"
+  th: "\"เปิดโฟลเดอร์ใน Vaultage\" (โฟลเดอร์จะเปิดใน File Explorer เหมือนเดิม)"
+  vi: "“Mở thư mục bằng Vaultage” (thư mục sẽ lại mở trong File Explorer)"
+  it: "“Apri le cartelle in Vaultage” (le cartelle si aprono di nuovo in Esplora file)"
+  pl: "„Otwieraj foldery w Vaultage” (foldery znów otwierają się w Eksploratorze plików)"
+  uk: "«Відкривати папки в Vaultage» (папки знову відкриватиме Провідник)"
+  sk: "„Otvárať priečinky v Vaultage“ (priečinky sa opäť otvoria v Prieskumníkovi)"
+  cs: Volba „Otevírat složky v Vaultage“ (složky se opět otevírají v Průzkumníku souborů)
 uninstall.step_start_menu:
   en: "The Start menu shortcut"
   zh-TW: "開始功能表的捷徑"
@@ -7032,23 +7032,23 @@ uninstall.step_start_menu:
   sk: Odkaz v ponuke Štart
   cs: Zástupce v nabídce Start
 uninstall.step_startup:
-  en: "The shortcut that starts Arke when you sign in"
-  zh-TW: "登入時啟動 Arke 的捷徑"
-  zh-CN: "登录时启动 Arke 的快捷方式"
-  de: Die Verknüpfung, die Arke bei der Anmeldung startet
-  es: El acceso directo que inicia Arke al iniciar sesión
-  pt-BR: O atalho que inicia o Arke ao entrar no Windows
-  ja: サインイン時に Arke を起動するショートカット
-  ru: "Ярлык, запускающий Arke при входе в систему"
-  fr: "Le raccourci qui lance Arke à l'ouverture de session"
-  ko: "로그인할 때 Arke를 시작하는 바로 가기"
-  th: "ทางลัดที่เริ่ม Arke เมื่อคุณลงชื่อเข้าใช้"
-  vi: Lối tắt khởi động Arke khi bạn đăng nhập
-  it: Il collegamento che avvia Arke all’accesso
-  pl: Skrót uruchamiający Arke po zalogowaniu
-  uk: Ярлик, що запускає Arke під час входу
-  sk: Odkaz, ktorý spúšťa Arke po prihlásení
-  cs: Zástupce, který spouští Arke po přihlášení
+  en: "The shortcut that starts Vaultage when you sign in"
+  zh-TW: "登入時啟動 Vaultage 的捷徑"
+  zh-CN: "登录时启动 Vaultage 的快捷方式"
+  de: Die Verknüpfung, die Vaultage bei der Anmeldung startet
+  es: El acceso directo que inicia Vaultage al iniciar sesión
+  pt-BR: O atalho que inicia o Vaultage ao entrar no Windows
+  ja: サインイン時に Vaultage を起動するショートカット
+  ru: "Ярлык, запускающий Vaultage при входе в систему"
+  fr: "Le raccourci qui lance Vaultage à l'ouverture de session"
+  ko: "로그인할 때 Vaultage를 시작하는 바로 가기"
+  th: "ทางลัดที่เริ่ม Vaultage เมื่อคุณลงชื่อเข้าใช้"
+  vi: Lối tắt khởi động Vaultage khi bạn đăng nhập
+  it: Il collegamento che avvia Vaultage all’accesso
+  pl: Skrót uruchamiający Vaultage po zalogowaniu
+  uk: Ярлик, що запускає Vaultage під час входу
+  sk: Odkaz, ktorý spúšťa Vaultage po prihlásení
+  cs: Zástupce, který spouští Vaultage po přihlášení
 uninstall.step_passwords:
   en: "Saved SFTP, WebDAV and FTP passwords"
   zh-TW: "記住的 SFTP、WebDAV 與 FTP 密碼"
@@ -7212,59 +7212,59 @@ uninstall.step_keep_exe:
   sk: "Program zostane, pretože ho nainštaloval %{manager}: odstráňte ho príkazom %{command}"
   cs: "Program zůstane, protože ho nainstaloval %{manager}: odeberte ho příkazem %{command}"
 uninstall.step_leave_to_setup:
-  en: "The program files, Start menu shortcut and entry in Settings › Apps go with Arke's uninstaller"
-  zh-TW: "程式檔案、開始功能表捷徑和「設定 › 應用程式」裡的項目，由 Arke 的解除安裝程式移除"
-  zh-CN: "程序文件、开始菜单快捷方式和“设置 › 应用”中的条目，由 Arke 的卸载程序移除"
-  de: Die Programmdateien, die Startmenü-Verknüpfung und der Eintrag unter Einstellungen › Apps werden vom Deinstallationsprogramm von Arke entfernt
-  es: Los archivos del programa, el acceso directo del menú Inicio y la entrada en Configuración › Aplicaciones se quitan con el desinstalador de Arke
-  pt-BR: Os arquivos do programa, o atalho do menu Iniciar e a entrada em Configurações › Aplicativos saem com o desinstalador do Arke
-  ja: プログラム ファイル、スタート メニューのショートカット、[設定] › [アプリ] の項目は、Arke のアンインストーラーで削除されます
-  ru: "Файлы программы, ярлык в меню «Пуск» и запись в Параметры › Приложения удаляются деинсталлятором Arke"
-  fr: "Les fichiers du programme, le raccourci du menu Démarrer et l'entrée dans Paramètres › Applications sont supprimés avec le désinstallateur d'Arke"
-  ko: "프로그램 파일, 시작 메뉴 바로 가기, 설정 › 앱의 항목은 Arke 제거 프로그램에서 제거됩니다"
-  th: "ไฟล์โปรแกรม ทางลัดในเมนูเริ่ม และรายการในการตั้งค่า › แอป จะถูกลบไปพร้อมกับตัวถอนการติดตั้งของ Arke"
-  vi: Các tệp chương trình, lối tắt menu Bắt đầu và mục trong Cài đặt › Ứng dụng sẽ được trình gỡ cài đặt của Arke gỡ cùng
-  it: I file del programma, il collegamento nel menu Start e la voce in Impostazioni › App vengono rimossi dal programma di disinstallazione di Arke
-  pl: Pliki programu, skrót w menu Start i wpis w obszarze Ustawienia › Aplikacje usuwa dezinstalator Arke
-  uk: Файли програми, ярлик у меню «Пуск» і запис у розділі Налаштування › Застосунки вилучить програма видалення Arke
-  sk: Súbory programu, odkaz v ponuke Štart a položku v Nastaveniach › Aplikácie odstráni odinštalátor Arke
-  cs: Soubory programu, zástupce v nabídce Start a položku v Nastavení › Aplikace odebere odinstalační program Arke
+  en: "The program files, Start menu shortcut and entry in Settings › Apps go with Vaultage's uninstaller"
+  zh-TW: "程式檔案、開始功能表捷徑和「設定 › 應用程式」裡的項目，由 Vaultage 的解除安裝程式移除"
+  zh-CN: "程序文件、开始菜单快捷方式和“设置 › 应用”中的条目，由 Vaultage 的卸载程序移除"
+  de: Die Programmdateien, die Startmenü-Verknüpfung und der Eintrag unter Einstellungen › Apps werden vom Deinstallationsprogramm von Vaultage entfernt
+  es: Los archivos del programa, el acceso directo del menú Inicio y la entrada en Configuración › Aplicaciones se quitan con el desinstalador de Vaultage
+  pt-BR: Os arquivos do programa, o atalho do menu Iniciar e a entrada em Configurações › Aplicativos saem com o desinstalador do Vaultage
+  ja: プログラム ファイル、スタート メニューのショートカット、[設定] › [アプリ] の項目は、Vaultage のアンインストーラーで削除されます
+  ru: "Файлы программы, ярлык в меню «Пуск» и запись в Параметры › Приложения удаляются деинсталлятором Vaultage"
+  fr: "Les fichiers du programme, le raccourci du menu Démarrer et l'entrée dans Paramètres › Applications sont supprimés avec le désinstallateur d'Vaultage"
+  ko: "프로그램 파일, 시작 메뉴 바로 가기, 설정 › 앱의 항목은 Vaultage 제거 프로그램에서 제거됩니다"
+  th: "ไฟล์โปรแกรม ทางลัดในเมนูเริ่ม และรายการในการตั้งค่า › แอป จะถูกลบไปพร้อมกับตัวถอนการติดตั้งของ Vaultage"
+  vi: Các tệp chương trình, lối tắt menu Bắt đầu và mục trong Cài đặt › Ứng dụng sẽ được trình gỡ cài đặt của Vaultage gỡ cùng
+  it: I file del programma, il collegamento nel menu Start e la voce in Impostazioni › App vengono rimossi dal programma di disinstallazione di Vaultage
+  pl: Pliki programu, skrót w menu Start i wpis w obszarze Ustawienia › Aplikacje usuwa dezinstalator Vaultage
+  uk: Файли програми, ярлик у меню «Пуск» і запис у розділі Налаштування › Застосунки вилучить програма видалення Vaultage
+  sk: Súbory programu, odkaz v ponuke Štart a položku v Nastaveniach › Aplikácie odstráni odinštalátor Vaultage
+  cs: Soubory programu, zástupce v nabídce Start a položku v Nastavení › Aplikace odebere odinstalační program Vaultage
 uninstall.step_keep_shared:
-  en: "Another Arke stays at %{path}, so the search service, settings, saved passwords and index are kept for it"
-  zh-TW: "另一份 Arke 還在（%{path}），所以搜尋服務、設定、儲存的密碼和索引都留給它"
-  zh-CN: "另一份 Arke 还在（%{path}），所以搜索服务、设置、保存的密码和索引都留给它"
-  de: Ein anderes Arke bleibt unter %{path}, daher werden Suchdienst, Einstellungen, gespeicherte Kennwörter und Index dafür beibehalten
-  es: Otro Arke permanece en %{path}, por lo que se conservan para él el servicio de búsqueda, la configuración, las contraseñas guardadas y el índice
-  pt-BR: Outro Arke permanece em %{path}, então o serviço de pesquisa, as configurações, as senhas salvas e o índice são mantidos para ele
-  ja: 別の Arke が %{path} に残っているため、検索サービス、設定、保存したパスワード、インデックスはそちら用に残します
-  ru: "Другая копия Arke остается в %{path}, поэтому служба поиска, параметры, сохраненные пароли и индекс сохраняются для нее"
-  fr: "Un autre Arke reste dans %{path} ; le service de recherche, les paramètres, les mots de passe enregistrés et l'index sont donc conservés pour lui"
-  ko: "다른 Arke가 %{path}에 남아 있으므로 검색 서비스, 설정, 저장된 암호, 인덱스는 그쪽을 위해 남겨 둡니다"
-  th: "มี Arke อีกชุดอยู่ที่ %{path} จึงเก็บบริการค้นหา การตั้งค่า รหัสผ่านที่บันทึกไว้ และดัชนีไว้ให้ชุดนั้น"
-  vi: Một Arke khác vẫn còn ở %{path}, nên dịch vụ tìm kiếm, cài đặt, mật khẩu đã lưu và chỉ mục được giữ lại cho nó
-  it: Un’altra copia di Arke resta in %{path}, quindi servizio di ricerca, impostazioni, password salvate e indice vengono mantenuti per essa
-  pl: Inny Arke pozostaje w %{path}, więc usługa wyszukiwania, ustawienia, zapisane hasła i indeks są zachowane dla niego
-  uk: Інша копія Arke залишається в %{path}, тому для неї збережено службу пошуку, налаштування, збережені паролі та індекс
-  sk: Ďalší Arke zostáva v %{path}, preto sa pre neho zachová služba vyhľadávania, nastavenia, uložené heslá a index
-  cs: Jiné Arke zůstává v %{path}, proto se pro něj ponechá vyhledávací služba, nastavení, uložená hesla a index
+  en: "Another Vaultage stays at %{path}, so the search service, settings, saved passwords and index are kept for it"
+  zh-TW: "另一份 Vaultage 還在（%{path}），所以搜尋服務、設定、儲存的密碼和索引都留給它"
+  zh-CN: "另一份 Vaultage 还在（%{path}），所以搜索服务、设置、保存的密码和索引都留给它"
+  de: Ein anderes Vaultage bleibt unter %{path}, daher werden Suchdienst, Einstellungen, gespeicherte Kennwörter und Index dafür beibehalten
+  es: Otro Vaultage permanece en %{path}, por lo que se conservan para él el servicio de búsqueda, la configuración, las contraseñas guardadas y el índice
+  pt-BR: Outro Vaultage permanece em %{path}, então o serviço de pesquisa, as configurações, as senhas salvas e o índice são mantidos para ele
+  ja: 別の Vaultage が %{path} に残っているため、検索サービス、設定、保存したパスワード、インデックスはそちら用に残します
+  ru: "Другая копия Vaultage остается в %{path}, поэтому служба поиска, параметры, сохраненные пароли и индекс сохраняются для нее"
+  fr: "Un autre Vaultage reste dans %{path} ; le service de recherche, les paramètres, les mots de passe enregistrés et l'index sont donc conservés pour lui"
+  ko: "다른 Vaultage가 %{path}에 남아 있으므로 검색 서비스, 설정, 저장된 암호, 인덱스는 그쪽을 위해 남겨 둡니다"
+  th: "มี Vaultage อีกชุดอยู่ที่ %{path} จึงเก็บบริการค้นหา การตั้งค่า รหัสผ่านที่บันทึกไว้ และดัชนีไว้ให้ชุดนั้น"
+  vi: Một Vaultage khác vẫn còn ở %{path}, nên dịch vụ tìm kiếm, cài đặt, mật khẩu đã lưu và chỉ mục được giữ lại cho nó
+  it: Un’altra copia di Vaultage resta in %{path}, quindi servizio di ricerca, impostazioni, password salvate e indice vengono mantenuti per essa
+  pl: Inny Vaultage pozostaje w %{path}, więc usługa wyszukiwania, ustawienia, zapisane hasła i indeks są zachowane dla niego
+  uk: Інша копія Vaultage залишається в %{path}, тому для неї збережено службу пошуку, налаштування, збережені паролі та індекс
+  sk: Ďalší Vaultage zostáva v %{path}, preto sa pre neho zachová služba vyhľadávania, nastavenia, uložené heslá a index
+  cs: Jiné Vaultage zůstává v %{path}, proto se pro něj ponechá vyhledávací služba, nastavení, uložená hesla a index
 uninstall.other_running:
-  en: "the Arke running now is another copy (%{path}), left open"
-  zh-TW: "正在執行的是另一份 Arke（%{path}），保持開著"
-  zh-CN: "正在运行的是另一份 Arke（%{path}），保持打开"
-  de: Das jetzt laufende Arke ist eine andere Kopie (%{path}) und bleibt geöffnet
-  es: el Arke en ejecución es otra copia (%{path}), se deja abierto
-  pt-BR: o Arke em execução agora é outra cópia (%{path}), deixada aberta
-  ja: 現在実行中の Arke は別のコピー (%{path}) のため、開いたままにします
-  ru: "сейчас запущена другая копия Arke (%{path}), она оставлена открытой"
-  fr: "l'Arke en cours d'exécution est une autre copie (%{path}), laissée ouverte"
-  ko: "현재 실행 중인 Arke는 다른 복사본(%{path})이므로 열어 둡니다"
-  th: "Arke ที่กำลังทำงานอยู่ตอนนี้เป็นอีกสำเนาหนึ่ง (%{path}) จึงปล่อยให้เปิดอยู่"
-  vi: Arke đang chạy là một bản khác (%{path}), được để mở
-  it: l’Arke in esecuzione ora è un’altra copia (%{path}), lasciata aperta
-  pl: obecnie uruchomiony Arke to inna kopia (%{path}), pozostawiona otwartą
-  uk: Arke, що працює зараз, — інша копія (%{path}), її залишено відкритою
-  sk: práve spustený Arke je iná kópia (%{path}), ponechaná otvorená
-  cs: právě spuštěné Arke je jiná kopie (%{path}), ponechaná otevřenou
+  en: "the Vaultage running now is another copy (%{path}), left open"
+  zh-TW: "正在執行的是另一份 Vaultage（%{path}），保持開著"
+  zh-CN: "正在运行的是另一份 Vaultage（%{path}），保持打开"
+  de: Das jetzt laufende Vaultage ist eine andere Kopie (%{path}) und bleibt geöffnet
+  es: el Vaultage en ejecución es otra copia (%{path}), se deja abierto
+  pt-BR: o Vaultage em execução agora é outra cópia (%{path}), deixada aberta
+  ja: 現在実行中の Vaultage は別のコピー (%{path}) のため、開いたままにします
+  ru: "сейчас запущена другая копия Vaultage (%{path}), она оставлена открытой"
+  fr: "l'Vaultage en cours d'exécution est une autre copie (%{path}), laissée ouverte"
+  ko: "현재 실행 중인 Vaultage는 다른 복사본(%{path})이므로 열어 둡니다"
+  th: "Vaultage ที่กำลังทำงานอยู่ตอนนี้เป็นอีกสำเนาหนึ่ง (%{path}) จึงปล่อยให้เปิดอยู่"
+  vi: Vaultage đang chạy là một bản khác (%{path}), được để mở
+  it: l’Vaultage in esecuzione ora è un’altra copia (%{path}), lasciata aperta
+  pl: obecnie uruchomiony Vaultage to inna kopia (%{path}), pozostawiona otwartą
+  uk: Vaultage, що працює зараз, — інша копія (%{path}), її залишено відкритою
+  sk: práve spustený Vaultage je iná kópia (%{path}), ponechaná otvorená
+  cs: právě spuštěné Vaultage je jiná kopie (%{path}), ponechaná otevřenou
 uninstall.none:
   en: "nothing to remove"
   zh-TW: "沒有需要移除的"
@@ -7320,41 +7320,41 @@ uninstall.passwords_removed_other:
   sk: "odstránené: %{count}"
   cs: "odebráno: %{count}"
 uninstall.exe_later:
-  en: "deleted as soon as Arke has closed"
-  zh-TW: "Arke 關閉後就會刪除"
-  zh-CN: "Arke 关闭后即删除"
-  de: wird gelöscht, sobald Arke geschlossen ist
-  es: se elimina en cuanto Arke se cierre
-  pt-BR: excluído assim que o Arke fechar
-  ja: Arke を閉じた後すぐに削除されます
-  ru: "будет удалено сразу после закрытия Arke"
-  fr: "supprimé dès qu'Arke sera fermé"
-  ko: "Arke를 닫는 즉시 삭제됩니다"
-  th: "จะลบทันทีที่ Arke ปิด"
-  vi: sẽ bị xóa ngay khi Arke đóng
-  it: eliminato non appena Arke si chiude
-  pl: zostanie usunięty zaraz po zamknięciu Arke
-  uk: буде видалено одразу після закриття Arke
-  sk: odstráni sa hneď po zavretí Arke
-  cs: bude odstraněn ihned po zavření Arke
+  en: "deleted as soon as Vaultage has closed"
+  zh-TW: "Vaultage 關閉後就會刪除"
+  zh-CN: "Vaultage 关闭后即删除"
+  de: wird gelöscht, sobald Vaultage geschlossen ist
+  es: se elimina en cuanto Vaultage se cierre
+  pt-BR: excluído assim que o Vaultage fechar
+  ja: Vaultage を閉じた後すぐに削除されます
+  ru: "будет удалено сразу после закрытия Vaultage"
+  fr: "supprimé dès qu'Vaultage sera fermé"
+  ko: "Vaultage를 닫는 즉시 삭제됩니다"
+  th: "จะลบทันทีที่ Vaultage ปิด"
+  vi: sẽ bị xóa ngay khi Vaultage đóng
+  it: eliminato non appena Vaultage si chiude
+  pl: zostanie usunięty zaraz po zamknięciu Vaultage
+  uk: буде видалено одразу після закриття Vaultage
+  sk: odstráni sa hneď po zavretí Vaultage
+  cs: bude odstraněn ihned po zavření Vaultage
 uninstall.still_running:
-  en: "Arke is still running; close it and try again"
-  zh-TW: "Arke 還在執行，請關閉後再試一次"
-  zh-CN: "Arke 仍在运行，请关闭后再试一次"
-  de: Arke läuft noch; schließen Sie es und versuchen Sie es erneut
-  es: Arke sigue en ejecución; ciérrelo y vuelva a intentarlo
-  pt-BR: O Arke ainda está em execução; feche-o e tente novamente
-  ja: Arke がまだ実行中です。閉じてからもう一度お試しください
-  ru: "Arke еще работает; закройте его и повторите попытку"
-  fr: "Arke est toujours en cours d'exécution ; fermez-le et réessayez"
-  ko: "Arke가 아직 실행 중입니다. 닫은 다음 다시 시도하세요"
-  th: "Arke ยังทำงานอยู่ ปิดแล้วลองอีกครั้ง"
-  vi: Arke vẫn đang chạy; hãy đóng nó rồi thử lại
-  it: "Arke è ancora in esecuzione: chiudilo e riprova"
-  pl: Arke nadal działa; zamknij go i spróbuj ponownie
-  uk: Arke ще працює; закрийте його й повторіть спробу
-  sk: Arke stále beží; zavrite ho a skúste to znova
-  cs: Arke stále běží; zavřete ho a zkuste to znovu
+  en: "Vaultage is still running; close it and try again"
+  zh-TW: "Vaultage 還在執行，請關閉後再試一次"
+  zh-CN: "Vaultage 仍在运行，请关闭后再试一次"
+  de: Vaultage läuft noch; schließen Sie es und versuchen Sie es erneut
+  es: Vaultage sigue en ejecución; ciérrelo y vuelva a intentarlo
+  pt-BR: O Vaultage ainda está em execução; feche-o e tente novamente
+  ja: Vaultage がまだ実行中です。閉じてからもう一度お試しください
+  ru: "Vaultage еще работает; закройте его и повторите попытку"
+  fr: "Vaultage est toujours en cours d'exécution ; fermez-le et réessayez"
+  ko: "Vaultage가 아직 실행 중입니다. 닫은 다음 다시 시도하세요"
+  th: "Vaultage ยังทำงานอยู่ ปิดแล้วลองอีกครั้ง"
+  vi: Vaultage vẫn đang chạy; hãy đóng nó rồi thử lại
+  it: "Vaultage è ancora in esecuzione: chiudilo e riprova"
+  pl: Vaultage nadal działa; zamknij go i spróbuj ponownie
+  uk: Vaultage ще працює; закрийте його й повторіть спробу
+  sk: Vaultage stále beží; zavrite ho a skúste to znova
+  cs: Vaultage stále běží; zavřete ho a zkuste to znovu
 uninstall.exit_code:
   en: "not removed (exit code %{code})"
   zh-TW: "沒有移除（結束代碼 %{code}）"
@@ -7392,59 +7392,59 @@ uninstall.settings_unreadable:
   sk: súbor nastavení sa nepodarilo prečítať, preto nastavenie zostalo nezmenené
   cs: soubor nastavení se nepodařilo přečíst, proto zůstalo nastavení beze změny
 uninstall.refused:
-  en: "not deleted, %{path} is not Arke's own folder"
-  zh-TW: "沒有刪除，%{path} 不是 Arke 自己的資料夾"
-  zh-CN: "未删除，%{path} 不是 Arke 自己的文件夹"
-  de: nicht gelöscht, %{path} ist nicht der eigene Ordner von Arke
-  es: no se eliminó, %{path} no es la carpeta propia de Arke
-  pt-BR: não excluído, %{path} não é a pasta própria do Arke
-  ja: "%{path} は Arke 自身のフォルダーではないため、削除しませんでした"
-  ru: "не удалено, %{path} — не собственная папка Arke"
-  fr: "non supprimé, %{path} n'est pas le dossier d'Arke"
-  ko: "%{path}은(는) Arke 자체의 폴더가 아니므로 삭제하지 않았습니다"
-  th: "ไม่ได้ลบ เพราะ %{path} ไม่ใช่โฟลเดอร์ของ Arke"
-  vi: không xóa, %{path} không phải thư mục của chính Arke
-  it: non eliminato, %{path} non è una cartella di Arke
-  pl: nie usunięto, %{path} nie jest własnym folderem Arke
-  uk: не видалено, %{path} не є власною папкою Arke
-  sk: neodstránené, %{path} nie je vlastný priečinok Arke
-  cs: neodstraněno, %{path} není vlastní složka Arke
+  en: "not deleted, %{path} is not Vaultage's own folder"
+  zh-TW: "沒有刪除，%{path} 不是 Vaultage 自己的資料夾"
+  zh-CN: "未删除，%{path} 不是 Vaultage 自己的文件夹"
+  de: nicht gelöscht, %{path} ist nicht der eigene Ordner von Vaultage
+  es: no se eliminó, %{path} no es la carpeta propia de Vaultage
+  pt-BR: não excluído, %{path} não é a pasta própria do Vaultage
+  ja: "%{path} は Vaultage 自身のフォルダーではないため、削除しませんでした"
+  ru: "не удалено, %{path} — не собственная папка Vaultage"
+  fr: "non supprimé, %{path} n'est pas le dossier d'Vaultage"
+  ko: "%{path}은(는) Vaultage 자체의 폴더가 아니므로 삭제하지 않았습니다"
+  th: "ไม่ได้ลบ เพราะ %{path} ไม่ใช่โฟลเดอร์ของ Vaultage"
+  vi: không xóa, %{path} không phải thư mục của chính Vaultage
+  it: non eliminato, %{path} non è una cartella di Vaultage
+  pl: nie usunięto, %{path} nie jest własnym folderem Vaultage
+  uk: не видалено, %{path} не є власною папкою Vaultage
+  sk: neodstránené, %{path} nie je vlastný priečinok Vaultage
+  cs: neodstraněno, %{path} není vlastní složka Vaultage
 uninstall.summary_ok:
-  en: "Arke was removed from this PC."
-  zh-TW: "已從這台電腦移除 Arke。"
-  zh-CN: "已从这台电脑卸载 Arke。"
-  de: Arke wurde von diesem PC entfernt.
-  es: Arke se quitó de este equipo.
-  pt-BR: O Arke foi removido deste computador.
-  ja: この PC から Arke を削除しました。
-  ru: "Arke удален с этого компьютера."
-  fr: "Arke a été supprimé de ce PC."
-  ko: "이 PC에서 Arke를 제거했습니다."
-  th: "ถอด Arke ออกจากพีซีเครื่องนี้แล้ว"
-  vi: Đã gỡ Arke khỏi PC này.
-  it: Arke è stato rimosso da questo PC.
-  pl: Arke został usunięty z tego komputera.
-  uk: Arke вилучено з цього ПК.
-  sk: Arke bol odstránený z tohto počítača.
-  cs: Arke byl odebrán z tohoto počítače.
+  en: "Vaultage was removed from this PC."
+  zh-TW: "已從這台電腦移除 Vaultage。"
+  zh-CN: "已从这台电脑卸载 Vaultage。"
+  de: Vaultage wurde von diesem PC entfernt.
+  es: Vaultage se quitó de este equipo.
+  pt-BR: O Vaultage foi removido deste computador.
+  ja: この PC から Vaultage を削除しました。
+  ru: "Vaultage удален с этого компьютера."
+  fr: "Vaultage a été supprimé de ce PC."
+  ko: "이 PC에서 Vaultage를 제거했습니다."
+  th: "ถอด Vaultage ออกจากพีซีเครื่องนี้แล้ว"
+  vi: Đã gỡ Vaultage khỏi PC này.
+  it: Vaultage è stato rimosso da questo PC.
+  pl: Vaultage został usunięty z tego komputera.
+  uk: Vaultage вилучено з цього ПК.
+  sk: Vaultage bol odstránený z tohto počítača.
+  cs: Vaultage byl odebrán z tohoto počítače.
 uninstall.summary_failed:
-  en: "Arke was removed, but some steps didn't go through:"
-  zh-TW: "Arke 已移除，但有些步驟沒有完成："
-  zh-CN: "Arke 已卸载，但有些步骤没有完成："
-  de: "Arke wurde entfernt, aber einige Schritte sind fehlgeschlagen:"
-  es: "Arke se quitó, pero algunos pasos no se completaron:"
-  pt-BR: "O Arke foi removido, mas algumas etapas não foram concluídas:"
-  ja: "Arke を削除しましたが、完了しなかった手順があります:"
-  ru: "Arke удален, но некоторые шаги не выполнены:"
-  fr: "Arke a été supprimé, mais certaines étapes n'ont pas abouti :"
-  ko: "Arke를 제거했지만 일부 단계는 완료되지 않았습니다:"
-  th: "ถอด Arke ออกแล้ว แต่บางขั้นตอนไม่สำเร็จ:"
-  vi: "Arke đã được gỡ, nhưng một số bước không thành công:"
-  it: "Arke è stato rimosso, ma alcuni passaggi non sono riusciti:"
-  pl: "Arke został usunięty, ale niektóre kroki się nie powiodły:"
-  uk: "Arke вилучено, але деякі кроки не виконано:"
-  sk: "Arke bol odstránený, ale niektoré kroky sa nepodarili:"
-  cs: "Arke byl odebrán, ale některé kroky se nezdařily:"
+  en: "Vaultage was removed, but some steps didn't go through:"
+  zh-TW: "Vaultage 已移除，但有些步驟沒有完成："
+  zh-CN: "Vaultage 已卸载，但有些步骤没有完成："
+  de: "Vaultage wurde entfernt, aber einige Schritte sind fehlgeschlagen:"
+  es: "Vaultage se quitó, pero algunos pasos no se completaron:"
+  pt-BR: "O Vaultage foi removido, mas algumas etapas não foram concluídas:"
+  ja: "Vaultage を削除しましたが、完了しなかった手順があります:"
+  ru: "Vaultage удален, но некоторые шаги не выполнены:"
+  fr: "Vaultage a été supprimé, mais certaines étapes n'ont pas abouti :"
+  ko: "Vaultage를 제거했지만 일부 단계는 완료되지 않았습니다:"
+  th: "ถอด Vaultage ออกแล้ว แต่บางขั้นตอนไม่สำเร็จ:"
+  vi: "Vaultage đã được gỡ, nhưng một số bước không thành công:"
+  it: "Vaultage è stato rimosso, ma alcuni passaggi non sono riusciti:"
+  pl: "Vaultage został usunięty, ale niektóre kroki się nie powiodły:"
+  uk: "Vaultage вилучено, але деякі кроки не виконано:"
+  sk: "Vaultage bol odstránený, ale niektoré kroky sa nepodarili:"
+  cs: "Vaultage byl odebrán, ale některé kroky se nezdařily:"
 # ─── Report a problem: privacy
 report.mask_names:
   en: "Hide file and folder names"
@@ -8421,23 +8421,23 @@ settings.reset_all_title_other:
   sk: "Obnoviť predvolené hodnoty nastavení (počet: %{count})?"
   cs: Obnovit výchozí hodnoty nastavení (%{count})?
 settings.reset_all_message:
-  en: "Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Arke works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are."
+  en: "Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Vaultage works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are."
   zh-TW: "外觀、瀏覽、分頁等設定會回到預設。最愛、右鍵選單、快速鍵、搜尋排除的資料夾，以及與 Windows 的整合（開啟資料夾、Win+E、開始功能表、登入時啟動、背景執行）不會變。"
   zh-CN: "外观、浏览、标签页等设置会恢复默认。收藏夹、右键菜单、快捷键、搜索排除的文件夹，以及与 Windows 的集成（打开文件夹、Win+E、开始菜单、登录时启动、后台运行）不会变。"
   de: "Darstellung, Durchsuchen, Registerkarten und die übrigen Einstellungen werden zurückgesetzt. Favoriten, Kontextmenü, Tastenkombinationen, die von der Suche ausgeschlossenen Ordner und die Einbindung in Windows (Ordner öffnen, Win+E, Startmenü, Start bei der Anmeldung, Ausführung im Hintergrund) bleiben, wie sie sind."
   es: "La apariencia, la exploración, las pestañas y los demás ajustes vuelven a sus valores predeterminados. Sus favoritos, el menú contextual, los métodos abreviados, las carpetas excluidas de la búsqueda y la integración con Windows (abrir carpetas, Win+E, el menú Inicio, iniciar al iniciar sesión, ejecutarse en segundo plano) no cambian."
   pt-BR: "Aparência, navegação, guias e as demais configurações voltam ao padrão. Seus favoritos, o menu de contexto, os atalhos de teclado, as pastas excluídas da pesquisa e a integração com o Windows (abrir pastas, Win+E, menu Iniciar, iniciar ao entrar, executar em segundo plano) continuam como estão."
   ja: "外観、閲覧、タブなどの設定が既定に戻ります。お気に入り、コンテキスト メニュー、キーボード ショートカット、検索から除外したフォルダー、Windows との統合（フォルダーを開く、Win+E、スタート メニュー、サインイン時に起動、バックグラウンドで実行）は変わりません。"
-  ru: "Оформление, просмотр, вкладки и остальные параметры вернутся к значениям по умолчанию. Избранное, контекстное меню, сочетания клавиш, папки, исключенные из поиска, и способ работы Arke с Windows (открытие папок, Win+E, меню «Пуск», запуск при входе, работа в фоне) останутся как есть."
-  fr: "L'apparence, la navigation, les onglets et les autres paramètres reviennent à leurs valeurs par défaut. Vos favoris, le menu contextuel, les raccourcis clavier, les dossiers exclus de la recherche et la façon dont Arke fonctionne avec Windows (ouverture des dossiers, Win+E, menu Démarrer, démarrage à l'ouverture de session, exécution en arrière-plan) restent tels quels."
+  ru: "Оформление, просмотр, вкладки и остальные параметры вернутся к значениям по умолчанию. Избранное, контекстное меню, сочетания клавиш, папки, исключенные из поиска, и способ работы Vaultage с Windows (открытие папок, Win+E, меню «Пуск», запуск при входе, работа в фоне) останутся как есть."
+  fr: "L'apparence, la navigation, les onglets et les autres paramètres reviennent à leurs valeurs par défaut. Vos favoris, le menu contextuel, les raccourcis clavier, les dossiers exclus de la recherche et la façon dont Vaultage fonctionne avec Windows (ouverture des dossiers, Win+E, menu Démarrer, démarrage à l'ouverture de session, exécution en arrière-plan) restent tels quels."
   ko: "모양, 탐색, 탭 등의 설정이 기본값으로 돌아갑니다. 즐겨찾기, 바로 가기 메뉴, 키보드 바로 가기, 검색에서 제외한 폴더, Windows와의 연동 방식(폴더 열기, Win+E, 시작 메뉴, 로그인할 때 시작, 백그라운드 실행)은 그대로 유지됩니다."
-  th: "รูปลักษณ์ การเรียกดู แท็บ และการตั้งค่าอื่น ๆ จะกลับเป็นค่าเริ่มต้น รายการโปรด เมนูบริบท แป้นพิมพ์ลัด โฟลเดอร์ที่ยกเว้นจากการค้นหา และวิธีที่ Arke ทำงานร่วมกับ Windows (การเปิดโฟลเดอร์ Win+E เมนูเริ่ม การเริ่มทำงานเมื่อลงชื่อเข้าใช้ การทำงานเบื้องหลัง) จะคงไว้ตามเดิม"
-  vi: Giao diện, duyệt, thẻ và các cài đặt khác sẽ trở về mặc định. Mục yêu thích, menu ngữ cảnh, phím tắt, các thư mục bị loại khỏi tìm kiếm và cách Arke làm việc với Windows (mở thư mục, Win+E, menu Bắt đầu, khởi động khi đăng nhập, chạy trong nền) được giữ nguyên.
-  it: Aspetto, esplorazione, schede e le altre impostazioni tornano ai valori predefiniti. Preferiti, menu di scelta rapida, scorciatoie da tastiera, cartelle escluse dalla ricerca e modo in cui Arke lavora con Windows (apertura delle cartelle, Win+E, menu Start, avvio all’accesso, esecuzione in background) restano invariati.
-  pl: Wygląd, przeglądanie, karty i pozostałe ustawienia wrócą do wartości domyślnych. Ulubione, menu kontekstowe, skróty klawiaturowe, foldery wykluczone z wyszukiwania i sposób współpracy Arke z systemem Windows (otwieranie folderów, Win+E, menu Start, uruchamianie po zalogowaniu, działanie w tle) pozostaną bez zmian.
-  uk: Зовнішній вигляд, перегляд, вкладки та інші налаштування повернуться до значень за замовчуванням. Ваше вибране, контекстне меню, комбінації клавіш, папки, виключені з пошуку, і взаємодія Arke з Windows (відкриття папок, Win+E, меню «Пуск», запуск під час входу, фонова робота) не зміняться.
-  sk: Vzhľad, prehliadanie, karty a ostatné nastavenia sa vrátia na predvolené hodnoty. Vaše obľúbené, kontextová ponuka, klávesové skratky, priečinky vylúčené z vyhľadávania a spôsob spolupráce Arke s Windows (otváranie priečinkov, Win+E, ponuka Štart, spúšťanie po prihlásení, beh na pozadí) zostanú nezmenené.
-  cs: Vzhled, procházení, karty a další nastavení se vrátí na výchozí hodnoty. Oblíbené, místní nabídka, klávesové zkratky, složky vyloučené z hledání a způsob, jakým Arke spolupracuje s Windows (otevírání složek, Win+E, nabídka Start, spuštění po přihlášení, běh na pozadí), zůstanou beze změny.
+  th: "รูปลักษณ์ การเรียกดู แท็บ และการตั้งค่าอื่น ๆ จะกลับเป็นค่าเริ่มต้น รายการโปรด เมนูบริบท แป้นพิมพ์ลัด โฟลเดอร์ที่ยกเว้นจากการค้นหา และวิธีที่ Vaultage ทำงานร่วมกับ Windows (การเปิดโฟลเดอร์ Win+E เมนูเริ่ม การเริ่มทำงานเมื่อลงชื่อเข้าใช้ การทำงานเบื้องหลัง) จะคงไว้ตามเดิม"
+  vi: Giao diện, duyệt, thẻ và các cài đặt khác sẽ trở về mặc định. Mục yêu thích, menu ngữ cảnh, phím tắt, các thư mục bị loại khỏi tìm kiếm và cách Vaultage làm việc với Windows (mở thư mục, Win+E, menu Bắt đầu, khởi động khi đăng nhập, chạy trong nền) được giữ nguyên.
+  it: Aspetto, esplorazione, schede e le altre impostazioni tornano ai valori predefiniti. Preferiti, menu di scelta rapida, scorciatoie da tastiera, cartelle escluse dalla ricerca e modo in cui Vaultage lavora con Windows (apertura delle cartelle, Win+E, menu Start, avvio all’accesso, esecuzione in background) restano invariati.
+  pl: Wygląd, przeglądanie, karty i pozostałe ustawienia wrócą do wartości domyślnych. Ulubione, menu kontekstowe, skróty klawiaturowe, foldery wykluczone z wyszukiwania i sposób współpracy Vaultage z systemem Windows (otwieranie folderów, Win+E, menu Start, uruchamianie po zalogowaniu, działanie w tle) pozostaną bez zmian.
+  uk: Зовнішній вигляд, перегляд, вкладки та інші налаштування повернуться до значень за замовчуванням. Ваше вибране, контекстне меню, комбінації клавіш, папки, виключені з пошуку, і взаємодія Vaultage з Windows (відкриття папок, Win+E, меню «Пуск», запуск під час входу, фонова робота) не зміняться.
+  sk: Vzhľad, prehliadanie, karty a ostatné nastavenia sa vrátia na predvolené hodnoty. Vaše obľúbené, kontextová ponuka, klávesové skratky, priečinky vylúčené z vyhľadávania a spôsob spolupráce Vaultage s Windows (otváranie priečinkov, Win+E, ponuka Štart, spúšťanie po prihlásení, beh na pozadí) zostanú nezmenené.
+  cs: Vzhled, procházení, karty a další nastavení se vrátí na výchozí hodnoty. Oblíbené, místní nabídka, klávesové zkratky, složky vyloučené z hledání a způsob, jakým Vaultage spolupracuje s Windows (otevírání složek, Win+E, nabídka Start, spuštění po přihlášení, běh na pozadí), zůstanou beze změny.
 settings.reset_page_one:
   en: "Reset this page (1 changed)"
   zh-TW: "重設這頁（%{count} 項已變更）"
@@ -8961,20 +8961,20 @@ settings.unsaved_note:
   sk: "Súbor nastavení sa momentálne nedá prečítať, preto sa zmeny nastavení neukladajú."
   cs: "Soubor nastavení teď nelze přečíst, proto se změny nastavení neukládají."
 settings.search_default_arke:
-  en: Arke's own files
-  zh-TW: Arke 自己的檔案
-  zh-CN: Arke 自己的文件
-  de: Arkes eigene Dateien
-  es: Archivos propios de Arke
-  pt-BR: Arquivos do próprio Arke
-  ja: Arke 自身のファイル
-  ru: Собственные файлы Arke
-  fr: Fichiers d'Arke
-  ko: Arke 자체 파일
-  th: ไฟล์ของ Arke เอง
-  vi: Tệp riêng của Arke
-  it: File di Arke
-  pl: Pliki samego Arke
-  uk: Власні файли Arke
-  sk: Vlastné súbory Arke
-  cs: Vlastní soubory Arke
+  en: Vaultage's own files
+  zh-TW: Vaultage 自己的檔案
+  zh-CN: Vaultage 自己的文件
+  de: Vaultages eigene Dateien
+  es: Archivos propios de Vaultage
+  pt-BR: Arquivos do próprio Vaultage
+  ja: Vaultage 自身のファイル
+  ru: Собственные файлы Vaultage
+  fr: Fichiers d'Vaultage
+  ko: Vaultage 자체 파일
+  th: ไฟล์ของ Vaultage เอง
+  vi: Tệp riêng của Vaultage
+  it: File di Vaultage
+  pl: Pliki samego Vaultage
+  uk: Власні файли Vaultage
+  sk: Vlastné súbory Vaultage
+  cs: Vlastní soubory Vaultage

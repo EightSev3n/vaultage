@@ -510,23 +510,23 @@ net.proto_smb:
   sk: Zdieľaný priečinok
   cs: Sdílená složka
 net.smb_unsupported:
-  en: "Arke can't open SMB shares on this system yet. A share your system has mounted shows up under Network."
-  zh-TW: "Arke 目前還不能在這個系統上開啟 SMB 共用。系統已掛載的共用會顯示在「網路」下。"
-  zh-CN: "Arke 目前还不能在此系统上打开 SMB 共享。系统已挂载的共享会显示在“网络”下。"
-  de: "Arke kann auf diesem System noch keine SMB-Freigaben öffnen. Eine vom System eingebundene Freigabe erscheint unter „Netzwerk“."
-  es: "Arke aún no puede abrir recursos compartidos SMB en este sistema. Un recurso montado por el sistema aparece en «Red»."
-  pt-BR: "O Arke ainda não consegue abrir compartilhamentos SMB neste sistema. Um compartilhamento montado pelo sistema aparece em “Rede”."
-  ja: "このシステムでは、Arke はまだ SMB 共有を開けません。システムがマウントした共有は「ネットワーク」に表示されます。"
-  ru: "Arke пока не может открывать SMB-ресурсы в этой системе. Ресурс, подключённый системой, появится в разделе «Сеть»."
-  fr: "Arke ne peut pas encore ouvrir de partages SMB sur ce système. Un partage monté par le système apparaît sous « Réseau »."
-  ko: "이 시스템에서는 Arke가 아직 SMB 공유를 열 수 없습니다. 시스템이 마운트한 공유는 ‘네트워크’ 아래에 표시됩니다."
-  th: "Arke ยังเปิดโฟลเดอร์แชร์ SMB บนระบบนี้ไม่ได้ โฟลเดอร์แชร์ที่ระบบเมานต์ไว้จะแสดงใน “เครือข่าย”"
-  vi: "Arke chưa thể mở thư mục chia sẻ SMB trên hệ thống này. Thư mục chia sẻ do hệ thống gắn kết sẽ hiện trong “Mạng”."
-  it: "Arke non può ancora aprire condivisioni SMB su questo sistema. Una condivisione montata dal sistema appare in «Rete»."
-  pl: "Arke nie potrafi jeszcze otwierać udziałów SMB w tym systemie. Udział zamontowany przez system pojawia się w sekcji „Sieć”."
-  uk: "Arke поки не може відкривати ресурси SMB у цій системі. Ресурс, змонтований системою, з’явиться в розділі «Мережа»."
-  sk: Arke zatiaľ nevie otvárať zdieľania SMB v tomto systéme. Zdieľanie pripojené systémom sa zobrazí v časti Sieť.
-  cs: Arke zatím neumí v tomto systému otevírat sdílení SMB. Sdílení připojené systémem se zobrazí v části Síť.
+  en: "Vaultage can't open SMB shares on this system yet. A share your system has mounted shows up under Network."
+  zh-TW: "Vaultage 目前還不能在這個系統上開啟 SMB 共用。系統已掛載的共用會顯示在「網路」下。"
+  zh-CN: "Vaultage 目前还不能在此系统上打开 SMB 共享。系统已挂载的共享会显示在“网络”下。"
+  de: "Vaultage kann auf diesem System noch keine SMB-Freigaben öffnen. Eine vom System eingebundene Freigabe erscheint unter „Netzwerk“."
+  es: "Vaultage aún no puede abrir recursos compartidos SMB en este sistema. Un recurso montado por el sistema aparece en «Red»."
+  pt-BR: "O Vaultage ainda não consegue abrir compartilhamentos SMB neste sistema. Um compartilhamento montado pelo sistema aparece em “Rede”."
+  ja: "このシステムでは、Vaultage はまだ SMB 共有を開けません。システムがマウントした共有は「ネットワーク」に表示されます。"
+  ru: "Vaultage пока не может открывать SMB-ресурсы в этой системе. Ресурс, подключённый системой, появится в разделе «Сеть»."
+  fr: "Vaultage ne peut pas encore ouvrir de partages SMB sur ce système. Un partage monté par le système apparaît sous « Réseau »."
+  ko: "이 시스템에서는 Vaultage가 아직 SMB 공유를 열 수 없습니다. 시스템이 마운트한 공유는 ‘네트워크’ 아래에 표시됩니다."
+  th: "Vaultage ยังเปิดโฟลเดอร์แชร์ SMB บนระบบนี้ไม่ได้ โฟลเดอร์แชร์ที่ระบบเมานต์ไว้จะแสดงใน “เครือข่าย”"
+  vi: "Vaultage chưa thể mở thư mục chia sẻ SMB trên hệ thống này. Thư mục chia sẻ do hệ thống gắn kết sẽ hiện trong “Mạng”."
+  it: "Vaultage non può ancora aprire condivisioni SMB su questo sistema. Una condivisione montata dal sistema appare in «Rete»."
+  pl: "Vaultage nie potrafi jeszcze otwierać udziałów SMB w tym systemie. Udział zamontowany przez system pojawia się w sekcji „Sieć”."
+  uk: "Vaultage поки не може відкривати ресурси SMB у цій системі. Ресурс, змонтований системою, з’явиться в розділі «Мережа»."
+  sk: Vaultage zatiaľ nevie otvárať zdieľania SMB v tomto systéme. Zdieľanie pripojené systémom sa zobrazí v časti Sieť.
+  cs: Vaultage zatím neumí v tomto systému otevírat sdílení SMB. Sdílení připojené systémem se zobrazí v části Síť.
 net.proto_sftp:
   en: SFTP
   zh-TW: SFTP
@@ -996,23 +996,23 @@ net.key_changed_title:
   sk: "Upozornenie: kľúč servera sa zmenil"
   cs: "Upozornění: klíč serveru se změnil"
 net.key_changed_body:
-  en: "%{host} no longer has the key Arke saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced."
-  zh-TW: "%{host} 的金鑰和 Arke 先前看到的不同，可能有人在攔截連線。只有確定伺服器重灌或換過金鑰時才繼續。"
-  zh-CN: "%{host} 的密钥与 Arke 之前看到的不同，可能有人在拦截连接。只有确定服务器重装或更换过密钥时才继续。"
-  de: "%{host} hat nicht mehr den Schlüssel, den Arke zuvor gesehen hat. Möglicherweise fängt jemand die Verbindung ab. Fahren Sie nur fort, wenn Sie wissen, dass der Server neu installiert oder sein Schlüssel ersetzt wurde."
-  es: "%{host} ya no tiene la clave que Arke vio antes. Es posible que alguien esté interceptando la conexión. Continúe solo si sabe que el servidor se reinstaló o que su clave se reemplazó."
-  pt-BR: "%{host} não tem mais a chave que o Arke viu antes. Alguém pode estar interceptando a conexão. Continue somente se souber que o servidor foi reinstalado ou que a chave foi substituída."
-  ja: "%{host} は、Arke が以前確認したキーを使っていません。接続が傍受されている可能性があります。サーバーを再インストールした、またはキーを入れ替えたと分かっている場合のみ続行してください。"
-  ru: "У %{host} больше нет ключа, который Arke видел раньше. Возможно, кто-то перехватывает подключение. Продолжайте, только если знаете, что сервер переустановили или его ключ заменили."
-  fr: "%{host} n'a plus la clé qu'Arke avait vue auparavant. Quelqu'un intercepte peut-être la connexion. Ne continuez que si vous savez que le serveur a été réinstallé ou que sa clé a été remplacée."
-  ko: "%{host}에서 Arke가 이전에 확인한 키가 더 이상 사용되지 않습니다. 누군가 연결을 가로채고 있을 수 있습니다. 서버를 다시 설치했거나 키를 교체한 것을 알고 있는 경우에만 계속하세요."
-  th: "%{host} ไม่มีคีย์ที่ Arke เคยเห็นอีกต่อไป อาจมีผู้แอบดักการเชื่อมต่อ ดำเนินการต่อเมื่อคุณทราบว่ามีการติดตั้งเซิร์ฟเวอร์ใหม่หรือเปลี่ยนคีย์เท่านั้น"
-  vi: "%{host} không còn khóa mà Arke đã thấy trước đây. Có thể ai đó đang chặn kết nối. Chỉ tiếp tục nếu bạn biết máy chủ đã được cài đặt lại hoặc khóa của nó đã được thay."
-  it: "%{host} non ha più la chiave vista in precedenza da Arke. Qualcuno potrebbe intercettare la connessione. Continua solo se sai che il server è stato reinstallato o che la sua chiave è stata sostituita."
-  pl: Serwer %{host} nie ma już klucza, który Arke widział wcześniej. Ktoś może przechwytywać połączenie. Kontynuuj tylko wtedy, gdy wiesz, że serwer został zainstalowany ponownie lub jego klucz został wymieniony.
-  uk: Сервер %{host} більше не має ключа, який Arke бачив раніше. Підключення могли перехопити. Продовжуйте, лише якщо знаєте, що сервер перевстановлено або його ключ замінено.
-  sk: Server %{host} už nemá kľúč, ktorý Arke videl predtým. Niekto môže zachytávať pripojenie. Pokračujte, iba ak viete, že server bol nainštalovaný znova alebo mu bol vymenený kľúč.
-  cs: Server %{host} už nemá klíč, který Arke viděl dříve. Připojení může někdo odposlouchávat. Pokračujte, pouze pokud víte, že byl server přeinstalován nebo že byl jeho klíč vyměněn.
+  en: "%{host} no longer has the key Vaultage saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced."
+  zh-TW: "%{host} 的金鑰和 Vaultage 先前看到的不同，可能有人在攔截連線。只有確定伺服器重灌或換過金鑰時才繼續。"
+  zh-CN: "%{host} 的密钥与 Vaultage 之前看到的不同，可能有人在拦截连接。只有确定服务器重装或更换过密钥时才继续。"
+  de: "%{host} hat nicht mehr den Schlüssel, den Vaultage zuvor gesehen hat. Möglicherweise fängt jemand die Verbindung ab. Fahren Sie nur fort, wenn Sie wissen, dass der Server neu installiert oder sein Schlüssel ersetzt wurde."
+  es: "%{host} ya no tiene la clave que Vaultage vio antes. Es posible que alguien esté interceptando la conexión. Continúe solo si sabe que el servidor se reinstaló o que su clave se reemplazó."
+  pt-BR: "%{host} não tem mais a chave que o Vaultage viu antes. Alguém pode estar interceptando a conexão. Continue somente se souber que o servidor foi reinstalado ou que a chave foi substituída."
+  ja: "%{host} は、Vaultage が以前確認したキーを使っていません。接続が傍受されている可能性があります。サーバーを再インストールした、またはキーを入れ替えたと分かっている場合のみ続行してください。"
+  ru: "У %{host} больше нет ключа, который Vaultage видел раньше. Возможно, кто-то перехватывает подключение. Продолжайте, только если знаете, что сервер переустановили или его ключ заменили."
+  fr: "%{host} n'a plus la clé qu'Vaultage avait vue auparavant. Quelqu'un intercepte peut-être la connexion. Ne continuez que si vous savez que le serveur a été réinstallé ou que sa clé a été remplacée."
+  ko: "%{host}에서 Vaultage가 이전에 확인한 키가 더 이상 사용되지 않습니다. 누군가 연결을 가로채고 있을 수 있습니다. 서버를 다시 설치했거나 키를 교체한 것을 알고 있는 경우에만 계속하세요."
+  th: "%{host} ไม่มีคีย์ที่ Vaultage เคยเห็นอีกต่อไป อาจมีผู้แอบดักการเชื่อมต่อ ดำเนินการต่อเมื่อคุณทราบว่ามีการติดตั้งเซิร์ฟเวอร์ใหม่หรือเปลี่ยนคีย์เท่านั้น"
+  vi: "%{host} không còn khóa mà Vaultage đã thấy trước đây. Có thể ai đó đang chặn kết nối. Chỉ tiếp tục nếu bạn biết máy chủ đã được cài đặt lại hoặc khóa của nó đã được thay."
+  it: "%{host} non ha più la chiave vista in precedenza da Vaultage. Qualcuno potrebbe intercettare la connessione. Continua solo se sai che il server è stato reinstallato o che la sua chiave è stata sostituita."
+  pl: Serwer %{host} nie ma już klucza, który Vaultage widział wcześniej. Ktoś może przechwytywać połączenie. Kontynuuj tylko wtedy, gdy wiesz, że serwer został zainstalowany ponownie lub jego klucz został wymieniony.
+  uk: Сервер %{host} більше не має ключа, який Vaultage бачив раніше. Підключення могли перехопити. Продовжуйте, лише якщо знаєте, що сервер перевстановлено або його ключ замінено.
+  sk: Server %{host} už nemá kľúč, ktorý Vaultage videl predtým. Niekto môže zachytávať pripojenie. Pokračujte, iba ak viete, že server bol nainštalovaný znova alebo mu bol vymenený kľúč.
+  cs: Server %{host} už nemá klíč, který Vaultage viděl dříve. Připojení může někdo odposlouchávat. Pokračujte, pouze pokud víte, že byl server přeinstalován nebo že byl jeho klíč vyměněn.
 net.key_replace:
   en: Replace key and connect
   zh-TW: 取代金鑰並連線
@@ -1104,41 +1104,41 @@ redirect.title:
   sk: Získať z iného servera?
   cs: Získat z jiného serveru?
 redirect.body:
-  en: "The server sends “%{name}” on to %{host}. Arke goes there without your user name and password, and won't ask again for this location."
+  en: "The server sends “%{name}” on to %{host}. Vaultage goes there without your user name and password, and won't ask again for this location."
   zh-TW: "伺服器把「%{name}」轉到 %{host}。前往時不會帶上你的帳號密碼，這個位置之後不會再問。"
   zh-CN: "服务器把「%{name}」转到 %{host}。前往时不会带上你的账号密码，此位置之后不会再问。"
-  de: "Der Server leitet „%{name}“ an %{host} weiter. Arke ruft es dort ohne Ihren Benutzernamen und Ihr Kennwort ab und fragt für diesen Ort nicht erneut."
-  es: "El servidor envía «%{name}» a %{host}. Arke irá allí sin su nombre de usuario ni contraseña y no volverá a preguntar para esta ubicación."
-  pt-BR: "O servidor encaminha “%{name}” para %{host}. O Arke vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
-  ja: "サーバーが「%{name}」を %{host} に転送しています。Arke はユーザー名とパスワードを送らずにそこから取得し、この場所では今後確認しません。"
-  ru: "Сервер перенаправляет «%{name}» на %{host}. Arke перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
-  fr: "Le serveur renvoie « %{name} » vers %{host}. Arke s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
-  ko: "서버가 “%{name}”을(를) %{host}(으)로 보냅니다. Arke는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
-  th: "เซิร์ฟเวอร์ส่งต่อ “%{name}” ไปยัง %{host} Arke จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
-  vi: Máy chủ chuyển “%{name}” sang %{host}. Arke sẽ đến đó mà không kèm tên người dùng và mật khẩu của bạn, và sẽ không hỏi lại cho vị trí này.
-  it: Il server inoltra “%{name}” a %{host}. Arke vi accede senza il tuo nome utente e la tua password e non lo chiederà più per questa posizione.
-  pl: "Serwer przekierowuje „%{name}” do: %{host}. Arke przejdzie tam bez Twojej nazwy użytkownika i hasła i nie zapyta ponownie o tę lokalizację."
-  uk: Сервер перенаправляє «%{name}» на %{host}. Arke перейде туди без вашого імені користувача й пароля й не питатиме про це розташування знову.
-  sk: Server presmeruje „%{name}“ na %{host}. Arke tam prejde bez vášho používateľského mena a hesla a už sa na toto umiestnenie nespýta.
-  cs: Server přesměrovává „%{name}“ na %{host}. Arke tam přejde bez vašeho uživatelského jména a hesla a pro toto umístění se již nezeptá.
+  de: "Der Server leitet „%{name}“ an %{host} weiter. Vaultage ruft es dort ohne Ihren Benutzernamen und Ihr Kennwort ab und fragt für diesen Ort nicht erneut."
+  es: "El servidor envía «%{name}» a %{host}. Vaultage irá allí sin su nombre de usuario ni contraseña y no volverá a preguntar para esta ubicación."
+  pt-BR: "O servidor encaminha “%{name}” para %{host}. O Vaultage vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
+  ja: "サーバーが「%{name}」を %{host} に転送しています。Vaultage はユーザー名とパスワードを送らずにそこから取得し、この場所では今後確認しません。"
+  ru: "Сервер перенаправляет «%{name}» на %{host}. Vaultage перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
+  fr: "Le serveur renvoie « %{name} » vers %{host}. Vaultage s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
+  ko: "서버가 “%{name}”을(를) %{host}(으)로 보냅니다. Vaultage는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
+  th: "เซิร์ฟเวอร์ส่งต่อ “%{name}” ไปยัง %{host} Vaultage จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
+  vi: Máy chủ chuyển “%{name}” sang %{host}. Vaultage sẽ đến đó mà không kèm tên người dùng và mật khẩu của bạn, và sẽ không hỏi lại cho vị trí này.
+  it: Il server inoltra “%{name}” a %{host}. Vaultage vi accede senza il tuo nome utente e la tua password e non lo chiederà più per questa posizione.
+  pl: "Serwer przekierowuje „%{name}” do: %{host}. Vaultage przejdzie tam bez Twojej nazwy użytkownika i hasła i nie zapyta ponownie o tę lokalizację."
+  uk: Сервер перенаправляє «%{name}» на %{host}. Vaultage перейде туди без вашого імені користувача й пароля й не питатиме про це розташування знову.
+  sk: Server presmeruje „%{name}“ na %{host}. Vaultage tam prejde bez vášho používateľského mena a hesla a už sa na toto umiestnenie nespýta.
+  cs: Server přesměrovává „%{name}“ na %{host}. Vaultage tam přejde bez vašeho uživatelského jména a hesla a pro toto umístění se již nezeptá.
 redirect.sign_in_body:
-  en: "This location sends Arke on to %{host}. Arke goes there without your user name and password, and won't ask again for this location."
-  zh-TW: "這個位置把 Arke 轉到 %{host}。前往時不會帶上你的帳號密碼，這個位置之後不會再問。"
-  zh-CN: "此位置把 Arke 转到 %{host}。前往时不会带上你的账号密码，此位置之后不会再问。"
-  de: "Dieser Ort leitet Arke an %{host} weiter. Arke wechselt ohne Ihren Benutzernamen und Ihr Kennwort dorthin und fragt für diesen Ort nicht erneut."
-  es: "Esta ubicación envía Arke a %{host}. Arke irá allí sin su nombre de usuario ni contraseña y no volverá a preguntar para esta ubicación."
-  pt-BR: "Este local encaminha o Arke para %{host}. O Arke vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
-  ja: "この場所は Arke を %{host} に転送しています。Arke はユーザー名とパスワードを送らずにそこへ移動し、この場所では今後確認しません。"
-  ru: "Это расположение перенаправляет Arke на %{host}. Arke перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
-  fr: "Cet emplacement renvoie Arke vers %{host}. Arke s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
-  ko: "이 위치는 Arke를 %{host}(으)로 보냅니다. Arke는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
-  th: "ตำแหน่งนี้ส่ง Arke ต่อไปยัง %{host} Arke จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
-  vi: Vị trí này chuyển Arke sang %{host}. Arke sẽ đến đó mà không kèm tên người dùng và mật khẩu của bạn, và sẽ không hỏi lại cho vị trí này.
-  it: Questa posizione indirizza Arke a %{host}. Arke vi accede senza il tuo nome utente e la tua password e non lo chiederà più per questa posizione.
-  pl: "Ta lokalizacja przekierowuje Arke do: %{host}. Arke przejdzie tam bez Twojej nazwy użytkownika i hasła i nie zapyta ponownie o tę lokalizację."
-  uk: Це розташування перенаправляє Arke на %{host}. Arke перейде туди без вашого імені користувача й пароля й не питатиме про це розташування знову.
-  sk: Toto umiestnenie presmeruje Arke na %{host}. Arke tam prejde bez vášho používateľského mena a hesla a už sa na toto umiestnenie nespýta.
-  cs: Toto umístění přesměrovává Arke na %{host}. Arke tam přejde bez vašeho uživatelského jména a hesla a pro toto umístění se již nezeptá.
+  en: "This location sends Vaultage on to %{host}. Vaultage goes there without your user name and password, and won't ask again for this location."
+  zh-TW: "這個位置把 Vaultage 轉到 %{host}。前往時不會帶上你的帳號密碼，這個位置之後不會再問。"
+  zh-CN: "此位置把 Vaultage 转到 %{host}。前往时不会带上你的账号密码，此位置之后不会再问。"
+  de: "Dieser Ort leitet Vaultage an %{host} weiter. Vaultage wechselt ohne Ihren Benutzernamen und Ihr Kennwort dorthin und fragt für diesen Ort nicht erneut."
+  es: "Esta ubicación envía Vaultage a %{host}. Vaultage irá allí sin su nombre de usuario ni contraseña y no volverá a preguntar para esta ubicación."
+  pt-BR: "Este local encaminha o Vaultage para %{host}. O Vaultage vai até lá sem seu nome de usuário e senha e não perguntará de novo para este local."
+  ja: "この場所は Vaultage を %{host} に転送しています。Vaultage はユーザー名とパスワードを送らずにそこへ移動し、この場所では今後確認しません。"
+  ru: "Это расположение перенаправляет Vaultage на %{host}. Vaultage перейдет туда без вашего имени пользователя и пароля и больше не будет спрашивать для этого расположения."
+  fr: "Cet emplacement renvoie Vaultage vers %{host}. Vaultage s'y rend sans votre nom d'utilisateur ni votre mot de passe et ne redemandera pas pour cet emplacement."
+  ko: "이 위치는 Vaultage를 %{host}(으)로 보냅니다. Vaultage는 사용자 이름과 암호 없이 그곳으로 이동하며, 이 위치에서는 다시 묻지 않습니다."
+  th: "ตำแหน่งนี้ส่ง Vaultage ต่อไปยัง %{host} Vaultage จะไปที่นั่นโดยไม่ส่งชื่อผู้ใช้และรหัสผ่านของคุณ และจะไม่ถามอีกสำหรับตำแหน่งนี้"
+  vi: Vị trí này chuyển Vaultage sang %{host}. Vaultage sẽ đến đó mà không kèm tên người dùng và mật khẩu của bạn, và sẽ không hỏi lại cho vị trí này.
+  it: Questa posizione indirizza Vaultage a %{host}. Vaultage vi accede senza il tuo nome utente e la tua password e non lo chiederà più per questa posizione.
+  pl: "Ta lokalizacja przekierowuje Vaultage do: %{host}. Vaultage przejdzie tam bez Twojej nazwy użytkownika i hasła i nie zapyta ponownie o tę lokalizację."
+  uk: Це розташування перенаправляє Vaultage на %{host}. Vaultage перейде туди без вашого імені користувача й пароля й не питатиме про це розташування знову.
+  sk: Toto umiestnenie presmeruje Vaultage na %{host}. Vaultage tam prejde bez vášho používateľského mena a hesla a už sa na toto umiestnenie nespýta.
+  cs: Toto umístění přesměrovává Vaultage na %{host}. Vaultage tam přejde bez vašeho uživatelského jména a hesla a pro toto umístění se již nezeptá.
 redirect.go:
   en: "Go there"
   zh-TW: "前往"
