@@ -84,6 +84,7 @@ mod caption;
 #[cfg(windows)]
 mod check_listing;
 mod child_hosts;
+mod constellation_host;
 mod cli;
 #[cfg_attr(
     all(not(windows), not(test)),
@@ -372,7 +373,8 @@ fn hand_to_explorer(target: &str) {
     reason = "Startup order (args, handoff to the resident process, window, settings-driven pieces) reads best top to bottom in one place"
 )]
 fn app_main(mut args: Args) {
-    if run_shell_host()
+    if constellation_host::run_host()
+        || run_shell_host()
         || run_thumb_host()
         || run_video_host()
         || run_phone_host()

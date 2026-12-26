@@ -469,6 +469,9 @@ pub(crate) use arke_platform::windows::video::{
 pub(crate) use arke_platform::windows::video::{
     close_shared_handle, precise_timer as precise_video_timer,
 };
+/// The Constellation's GPU host (`constellation_host.rs`): the renderer it runs, and one bar.
+#[cfg(all(windows, not(test)))]
+pub(crate) use arke_platform::windows::constellation::{Bar as ConstellationBar, Host as ConstellationHost};
 
 // Arke's own pipe: the resident process listens on it, later launches send it what to open
 #[cfg(not(windows))]

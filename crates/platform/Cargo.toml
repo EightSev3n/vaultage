@@ -75,6 +75,8 @@ features = [
     # (windows/video.rs)
     "Win32_Graphics_Direct3D",
     "Win32_Graphics_Direct3D11",
+    # The Constellation host compiles its shaders with D3DCompile (windows/constellation.rs)
+    "Win32_Graphics_Direct3D_Fxc",
     # Whether Windows has the text drawing Arke's windows need (IDWriteFactory5)
     "Win32_Graphics_DirectWrite",
     "Win32_Graphics_Dwm",

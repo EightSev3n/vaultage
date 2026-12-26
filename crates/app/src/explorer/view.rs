@@ -33,6 +33,7 @@ use crate::theme::{self, UiFont as _};
 pub(super) mod buttons;
 pub(super) mod cells;
 mod constellation;
+pub(crate) mod constellation_gpu;
 pub(crate) use constellation::Constellation;
 mod context_bar;
 pub(super) mod decor;

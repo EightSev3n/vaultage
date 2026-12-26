@@ -1214,6 +1214,8 @@ pub(crate) struct Explorer {
     photos: photos::PhotoWall,
     /// The constellation's view: where the field is turned, what is under the pointer.
     constellation: view::Constellation,
+    /// The constellation's GPU host (None until the field has something to draw).
+    constellation_gpu: Option<view::constellation_gpu::ConstellationGpu>,
     /// The List view: its geometry as last laid out and its column width (`flow.rs`).
     list_flow: flow::FlowState,
     /// The view options flyout (`viewopts.rs` keeps it).
@@ -1688,6 +1690,7 @@ impl Explorer {
             icons: icons::IconZoom::at(defaults.2),
             photos: photos::PhotoWall::default(),
             constellation: view::Constellation::default(),
+            constellation_gpu: None,
             list_flow: flow::FlowState::default(),
             view_options: viewopts::ViewOptions::new(),
             sort_options: sortopts::SortOptions::new(),

@@ -19,10 +19,9 @@ use std::rc::Rc;
 
 use arke_core::Entry;
 use arke_core::filetype::{FileKind, file_kind};
-use arke_core::format::format_size;
 use gpui::{
-    AnyElement, Bounds, Context, MouseButton, MouseDownEvent, MouseMoveEvent, Pixels, SharedString,
-    Window, canvas, div, fill, prelude::*, px, size,
+    Animation, AnyElement, Bounds, Context, ElementId, MouseButton, MouseDownEvent, MouseMoveEvent, PathBuilder, Pixels, SharedString, TextRun, Window,
+    canvas, div, fill, point, prelude::*, px, size,
 };
 use rust_i18n::t;
 
@@ -67,6 +66,8 @@ pub(crate) struct Bar {
     pub(crate) z: f32,
     pub(crate) height: f32,
     pub(crate) color: gpui::Rgba,
+    /// The item's name, painted on the face of its slab.
+    pub(crate) label: String,
 }
 
 /// The colour of a kind, as the picture's palette: amber towers for folders, violet for
@@ -87,8 +88,9 @@ fn bar_color(entry: &Entry) -> gpui::Rgba {
 /// The height of a bar: the item's size, eased so one huge file does not flatten the rest.
 fn bar_height(entry: &Entry) -> f32 {
     if entry.is_dir_like() {
-        // A folder has no size of its own: it is a tower by its place, not its weight.
-        return 0.42;
+        // A folder has no size of its own: it is a tower by its place, not its weight. Twice
+        // the old height, so folders stand clearly above the files around them.
+        return 0.84;
     }
     let bytes = entry.size as f32;
     if bytes <= 0. {
@@ -123,6 +125,7 @@ impl Explorer {
                 z,
                 height: bar_height(entry),
                 color: bar_color(entry),
+                label: entry.name.to_string(),
             });
         }
         // Tallest in the middle: sorting by height, then placing from the centre out, gives the
@@ -147,6 +150,34 @@ impl Explorer {
         };
         let bars = Rc::new(self.constellation_bars(&entries));
         let view = *self.constellation.view.borrow();
+
+        // The field's GPU host: started once there is something to draw, and kept while the
+        // view lasts. Its texture is drawn as a surface; without it the field is painted.
+        if !bars.is_empty() {
+            if self.constellation_gpu.is_none() {
+                let (w, h) = (crate::explorer::view::constellation_gpu::WIDTH,
+                              crate::explorer::view::constellation_gpu::HEIGHT);
+                self.constellation_gpu = super::constellation_gpu::ConstellationGpu::start(w, h);
+            }
+            if let Some(gpu) = self.constellation_gpu.as_mut() {
+                let host_bars: Vec<super::constellation_gpu::HostBar> = bars
+                    .iter()
+                    .map(|b| super::constellation_gpu::HostBar {
+                        x: b.x,
+                        z: b.z,
+                        height: b.height,
+                        color: b.color,
+                    })
+                    .collect();
+                gpu.set_bars(&host_bars);
+                gpu.set_view(view.yaw, view.pitch);
+            }
+        }
+        if self.constellation_gpu.as_ref().is_some_and(|gpu| !gpu.alive()) {
+            self.constellation_gpu = None;
+        }
+        let gpu_texture = self.constellation_gpu.as_ref().map(|gpu| gpu.texture());
+
         let hovered = *self.constellation.hovered.borrow();
         let cursor = self.cursor;
         let selected: std::collections::HashSet<usize> = entries
@@ -161,6 +192,14 @@ impl Explorer {
             t!("view.constellation_count", count = count).into_owned(),
         );
 
+        // Whether the field is drawn by the GPU host (its texture is in `gpu_paint`) or painted.
+        let gpu_paint = Rc::new(std::cell::RefCell::new(gpu_texture.clone()));
+        let gpu_paint_c = Rc::clone(&gpu_paint);
+        let gpu_paint_draw = Rc::clone(&gpu_paint);
+        // The host draws a frame for the surface on every draw of the field.
+        if let Some(gpu) = self.constellation_gpu.as_mut() {
+            gpu.frame(0.0);
+        }
         let canvas_bars = Rc::clone(&bars);
         let selected_c = Rc::clone(&selected);
         let hovered_c = hovered;
@@ -168,6 +207,10 @@ impl Explorer {
 
         // The field's own bounds, from the canvas that draws it, so a press can be hit-tested.
         let bounds_rc = Rc::clone(&self.constellation.bounds);
+        // The wind's phase, written by the animation each frame and read by the paint.
+        let phase_c = Rc::new(std::cell::Cell::new(0.0_f32));
+        let phase_paint = Rc::clone(&phase_c);
+        let phase_anim = Rc::clone(&phase_c);
 
         div()
             .debug_selector(|| "constellation".to_owned())
@@ -198,18 +241,49 @@ impl Explorer {
                     .min_w_0()
                     .relative()
                     .child(
-                        canvas(
-                            move |bounds, _window, _cx| {
-                                *bounds_rc.borrow_mut() = Some(bounds);
-                                (bounds, view, hovered_c, selected_c.clone(), canvas_bars.clone())
+                        // The ground's grass sways: the field is drawn inside a looping
+                        // animation whose progress is the wind's phase.
+                        gpui::AnimationExt::with_animation(
+                            canvas(
+                                move |bounds, _window, _cx| {
+                                    *bounds_rc.borrow_mut() = Some(bounds);
+                                    let gpu = gpu_paint_c.borrow().is_some();
+                                    (bounds, view, hovered_c, selected_c.clone(), canvas_bars.clone(), gpu)
+                                },
+                                move |_bounds, state, window, cx| {
+                                    let (bounds, view, hovered, selected, bars, gpu) = state;
+                                    let phase = phase_paint.get();
+                                    if !gpu {
+                                        paint_field(
+                                            bounds, view, hovered, cursor_c, &selected, &bars,
+                                            phase, window, cx,
+                                        );
+                                    }
+                                },
+                            )
+                            .size_full(),
+                            ElementId::Name("constellation-field".into()),
+                            Animation::new(std::time::Duration::from_secs(6)).repeat(),
+                            move |el, t| {
+                                phase_anim.set(t);
+                                el
                             },
-                            move |_bounds, state, window, cx| {
-                                let (bounds, view, hovered, selected, bars) = state;
-                                paint_field(bounds, view, hovered, cursor_c, &selected, &bars, window, cx);
-                            },
-                        )
-                        .size_full(),
+                        ),
                     )
+                    .children(gpu_paint_draw.borrow().as_ref().map(|texture| {
+                        div()
+                            .absolute()
+                            .left_0()
+                            .top_0()
+                            .size_full()
+                            .child(
+                                gpui::surface(texture.clone())
+                                    .absolute()
+                                    .left_0()
+                                    .top_0()
+                                    .size_full(),
+                            )
+                    }))
                     .child(
                         div()
                             .absolute()
@@ -342,7 +416,8 @@ impl FieldGeom {
             bounds,
             view,
             cell,
-            base: px(cell * 0.62),
+            // Twice the old width: the bars read as slabs with room for a name on their face.
+            base: px(cell * 1.24),
             cx: f32::from(bounds.origin.x) + f32::from(bounds.size.width) / 2.,
             cy: f32::from(bounds.origin.y) + f32::from(bounds.size.height) / 2. + cell * 0.5,
         }
@@ -385,7 +460,9 @@ impl FieldGeom {
 /// How tall the tallest bar is, in lattice cells.
 pub(super) const BAR_SCALE: f32 = 3.2;
 
-/// Paints the field: the floor of the lattice, then the bars, the far ones first.
+/// Paints the field: the ground, then the bars, the far ones first.
+///
+/// `phase` is the loop's progress, 0..1, used to make the ground grass sway.
 #[allow(clippy::too_many_arguments)]
 fn paint_field(
     bounds: Bounds<Pixels>,
@@ -394,8 +471,9 @@ fn paint_field(
     cursor: Option<usize>,
     selected: &std::collections::HashSet<usize>,
     bars: &[Bar],
+    phase: f32,
     window: &mut Window,
-    _cx: &mut gpui::App,
+    cx: &mut gpui::App,
 ) {
     if bars.is_empty() {
         return;
@@ -405,37 +483,17 @@ fn paint_field(
 
     // A dark slab behind the field: the bars are light on light and need something to stand on.
     window.paint_quad(fill(
-        Bounds::new(
-            bounds.origin,
-            bounds.size,
-        ),
+        Bounds::new(bounds.origin, bounds.size),
         gpui::hsla(0.72, 0.25, 0.07, 1.0),
     ));
 
-    // The floor: a faint slab under the field, so the bars stand on something.
-    let corners = [
-        geom.point(-half - 0.6, 0., -half - 0.6),
-        geom.point(half + 0.6, 0., -half - 0.6),
-        geom.point(half + 0.6, 0., half + 0.6),
-        geom.point(-half - 0.6, 0., half + 0.6),
-    ];
-    for pair in [[0, 1], [1, 2], [2, 3], [3, 0]] {
-        let (ax, ay) = corners[pair[0]];
-        let (bx, by) = corners[pair[1]];
-        let len = ((bx - ax).powi(2) + (by - ay).powi(2)).sqrt();
-        if len < 0.5 {
-            continue;
-        }
-        // A thin quad along the edge, at the same angle as the edge itself.
-        let mid = gpui::point(px((ax + bx) / 2.), px((ay + by) / 2.));
-        let quad = Bounds::new(mid - gpui::point(px(len) / 2., px(1.) / 2.), size(px(len), px(1.)));
-        window.paint_quad(fill(quad, gpui::hsla(0.72, 0.35, 0.38, 0.10)));
-    }
+    paint_ground(&geom, bounds, view, half, phase, window, cx);
 
     // Far bars first, so near ones cover them.
     let mut order: Vec<usize> = (0..bars.len()).collect();
     order.sort_by(|&a, &b| geom.depth(bars[a].x, bars[a].z).total_cmp(&geom.depth(bars[b].x, bars[b].z)));
 
+    let text_size = (f32::from(geom.base) * 0.30).clamp(7., 13.);
     for ix in order {
         let bar = &bars[ix];
         let Some((tx, ty)) = geom.top(bar.x, bar.height, bar.z) else {
@@ -453,25 +511,43 @@ fn paint_field(
         if hot {
             color = mix(color, gpui::rgb(0xFFFFFF), 0.50);
         }
-        let alpha = if lit || hot { 1.0 } else { 0.88 };
+        // Solid, never see-through: the bars stand in front of one another and each must hide
+        // what is behind it.
         let w = f32::from(geom.base);
-        let column = Bounds::new(
-            gpui::point(px(tx - w / 2.), px(ty)),
-            size(geom.base, px((by - ty).max(1.))),
-        );
+        let x0 = tx - w / 2.;
+        let top_y = ty;
+        let bottom_y = by;
+        let h = (bottom_y - top_y).max(1.);
+
+        // The column: a gradient, bright at the top and deep at the foot, built from a few
+        // bands so no band has to be translucent.
+        const BANDS: usize = 14;
+        for band in 0..BANDS {
+            let t = band as f32 / (BANDS - 1) as f32;
+            // A gentle fall-off: the top of the slab stays bright enough to carry its name, and
+            // only the foot goes deep.
+            let shade = mix(color, gpui::rgb(0x0A1018), t * t * 0.55);
+            let y0 = top_y + h * band as f32 / BANDS as f32;
+            let y1 = if band + 1 == BANDS {
+                bottom_y
+            } else {
+                top_y + h * (band + 1) as f32 / BANDS as f32
+            };
+            window.paint_quad(fill(
+                Bounds::new(point(px(x0), px(y0)), size(px(w), px((y1 - y0).max(1.)))),
+                shade,
+            ));
+        }
+        // The shaded right edge: the side of the slab, a touch darker than its face.
+        let side_w = (w * 0.16).max(2.);
         window.paint_quad(fill(
-            column,
-            gpui::hsla(
-                rgba_hue(color),
-                rgba_sat(color),
-                rgba_light(color),
-                alpha,
-            ),
+            Bounds::new(point(px(x0 + w - side_w), px(top_y)), size(px(side_w), px(h))),
+            mix(color, gpui::rgb(0x05080C), 0.45),
         ));
         // The cap: a small square on top, a little brighter.
         let cap = Bounds::new(
-            gpui::point(px(tx - w / 2.), px(ty - w * 0.16)),
-            size(geom.base, px(w * 0.32)),
+            point(px(x0), px(top_y - w * 0.16)),
+            size(px(w), px(w * 0.32)),
         );
         window.paint_quad(fill(
             cap,
@@ -479,10 +555,146 @@ fn paint_field(
                 rgba_hue(color),
                 rgba_sat(color),
                 (rgba_light(color) + 0.12).min(0.95),
-                alpha,
+                1.0,
             ),
         ));
+
+        // The item's name on the face of its slab, cut off with an ellipsis when it is longer
+        // than the slab is wide.
+        let name = bar.label.clone();
+        if !name.is_empty() && w > 10. {
+            paint_label(&name, x0, top_y, w, text_size, window, cx);
+        }
     }
+}
+
+/// The ground: a dark green field under the lattice, with grass blades that sway.
+///
+/// The blades are a fixed scatter of positions; only the bend changes with `phase`, so the
+/// ground moves without the field being re-laid out each frame.
+#[allow(clippy::too_many_arguments)]
+fn paint_ground(
+    geom: &FieldGeom,
+    bounds: Bounds<Pixels>,
+    view: View,
+    half: f32,
+    phase: f32,
+    window: &mut Window,
+    cx: &mut gpui::App,
+) {
+    let corners = [
+        geom.point(-half - 0.6, 0., -half - 0.6),
+        geom.point(half + 0.6, 0., -half - 0.6),
+        geom.point(half + 0.6, 0., half + 0.6),
+        geom.point(-half - 0.6, 0., half + 0.6),
+    ];
+    // The field itself: a filled polygon, so the ground is a surface and not a wire frame.
+    let mut path = PathBuilder::fill();
+    path.move_to(point(px(corners[0].0), px(corners[0].1)));
+    for c in &corners[1..] {
+        path.line_to(point(px(c.0), px(c.1)));
+    }
+    path.close();
+    if let Ok(path) = path.build() {
+        window.paint_path(path, gpui::hsla(0.34, 0.55, 0.14, 1.0));
+    }
+    // The edge of the field, a shade lighter, so the slab has a rim.
+    for pair in [[0, 1], [1, 2], [2, 3], [3, 0]] {
+        let (ax, ay) = corners[pair[0]];
+        let (bx, by) = corners[pair[1]];
+        let len = ((bx - ax).powi(2) + (by - ay).powi(2)).sqrt();
+        if len < 0.5 {
+            continue;
+        }
+        let mid = gpui::point(px((ax + bx) / 2.), px((ay + by) / 2.));
+        let quad = Bounds::new(mid - gpui::point(px(len) / 2., px(1.) / 2.), size(px(len), px(1.)));
+        window.paint_quad(fill(quad, gpui::hsla(0.30, 0.45, 0.30, 1.0)));
+    }
+
+    // The blades: a scatter of points across the field, each a thin stroke that leans with
+    // the wind. Only the ones inside the canvas are drawn.
+    let count = 420usize;
+    for i in 0..count {
+        // A cheap, repeatable scatter: no RNG needed, and the same blade stays in the same
+        // place every frame.
+        let h1 = ((i as f32) * 0.6180339).fract();
+        let h2 = ((i as f32) * 0.7548776 + 0.31).fract();
+        let lx = (h1 - 0.5) * (half * 2. + 0.8);
+        let lz = (h2 - 0.5) * (half * 2. + 0.8);
+        let (gx, gy) = geom.point(lx, 0., lz);
+        if gx < f32::from(bounds.origin.x) - 20.
+            || gx > f32::from(bounds.origin.x + bounds.size.width) + 20.
+            || gy < f32::from(bounds.origin.y) - 20.
+            || gy > f32::from(bounds.origin.y + bounds.size.height) + 20.
+        {
+            continue;
+        }
+        // The blade's own sway: its place in the field and the phase decide how far it leans.
+        let sway = ((lx * 0.9 + lz * 0.7 + phase * std::f32::consts::TAU).sin() * 0.5 + 0.5) * 2. - 1.;
+        let lean = sway * 2.6;
+        let tall = 3.5 + h1 * 3.5;
+        let mut blade = PathBuilder::fill();
+        let base_x = gx;
+        let tip_x = gx + lean;
+        let tip_y = gy - tall;
+        blade.move_to(point(px(base_x - 0.9), px(gy)));
+        blade.line_to(point(px(base_x + 0.9), px(gy)));
+        blade.line_to(point(px(tip_x), px(tip_y)));
+        blade.close();
+        if let Ok(path) = blade.build() {
+            let light = 0.22 + 0.10 * sway.abs();
+            window.paint_path(path, gpui::hsla(0.32, 0.50, light, 1.0));
+        }
+    }
+    // The ground's own shade: a soft dark wash at the far edge, so the field falls away.
+    let _ = view;
+    let _ = cx;
+}
+
+/// A name on a bar's face, in white, clipped to the slab's width.
+fn paint_label(
+    text: &str,
+    x0: f32,
+    top_y: f32,
+    w: f32,
+    size: f32,
+    window: &mut Window,
+    cx: &mut gpui::App,
+) {
+    // The slab's face is narrow: cut the name down to what fits at this size.
+    let max_chars = ((w / (size * 0.55)).floor() as usize).max(1);
+    let mut shown: String = text.chars().take(max_chars).collect();
+    if text.chars().count() > max_chars {
+        shown.pop();
+        shown.push('…');
+    }
+    // The colour has to be the text's own: the shape line carries it into the run and the
+    // painter starts from black, so a default colour paints nothing visible on a dark slab.
+    let run = TextRun {
+        len: shown.len(),
+        font: theme::ui_font_at(theme::FW_STRONG),
+        color: gpui::Hsla::from(gpui::rgb(0xFFFFFF)),
+        background_color: None,
+        underline: None,
+        strikethrough: None,
+    };
+    let line = window.text_system().shape_line(
+        SharedString::from(shown),
+        px(size),
+        &[run],
+        None,
+    );
+    // Vertically on the top third of the face, where the gradient is still light.
+    let line_h = px(size * 1.2);
+    let _ = cx;
+    let _ = line.paint(
+        point(px(x0 + w * 0.06), px(top_y + size * 0.45)),
+        line_h,
+        gpui::TextAlign::Left,
+        None,
+        window,
+        cx,
+    );
 }
 
 fn mix(a: gpui::Rgba, b: gpui::Rgba, t: f32) -> gpui::Rgba {
