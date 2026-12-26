@@ -1863,6 +1863,11 @@ impl Explorer {
             }
         } else {
             let view_len = self.view().map(|v| v.len());
+            // The constellation draws its own field and heading; it needs no rows, so it comes
+            // before the loading and empty states that would otherwise hide it.
+            if self.model.is_some() && self.view_mode == ViewMode::Constellation {
+                return self.constellation_view(cx);
+            }
             let body = match &self.model {
                 _ if self.blank_disc.is_some() && view_len.unwrap_or(0) == 0 => {
                     Self::blank_disc_page(cx)
@@ -1904,7 +1909,6 @@ impl Explorer {
                     Some(super::super::facts::empty_hint(cx)),
                 ),
                 Some(_) if view_len == Some(0) => message(t!("info.loading").to_string().into()),
-                Some(_) if self.view_mode == ViewMode::Constellation => self.constellation_view(cx),
                 Some(_) if self.view_mode == ViewMode::Photos => {
                     let wall = self.photos_list(focused, cx);
                     self.with_similar_below(wall, focused, cx)

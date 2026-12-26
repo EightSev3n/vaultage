@@ -31,7 +31,7 @@ use crate::theme;
 
 /// How the field is turned: yaw (about the vertical axis) and pitch (how far it is tipped
 /// toward the viewer), in radians.
-#[derive(Clone, Copy)]
+#[derive(Clone, Copy, Debug)]
 pub(crate) struct View {
     pub(crate) yaw: f32,
     pub(crate) pitch: f32,
@@ -111,10 +111,12 @@ impl Explorer {
         let half = (side as f32 - 1.) / 2.;
         let mut bars = Vec::with_capacity(n);
         for (ix, entry) in entries.iter().enumerate() {
+            // Centred in the cell: without the half-step the bars bunch in one corner and leave
+            // the field's far edge empty.
             let col = ix % side;
             let row = ix / side;
-            let x = col as f32 - half;
-            let z = row as f32 - half;
+            let x = col as f32 - half + 0.5;
+            let z = row as f32 - half + 0.5;
             bars.push(Bar {
                 ix,
                 x,
